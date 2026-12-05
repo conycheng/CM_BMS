@@ -1,5 +1,7 @@
 # BMS 业务管理系统归档仓库
 
+> **归档状态（2026-12-05）**：本 GitHub 仓库已设为归档，只读保存，不再接受代码更新。完整历史与 bundle 归档包见 `dist/`。
+
 1995–2003 年润迅（China Motion）传呼 / GSM 营业支撑系统（BMS）的归档。
 基线取 **2001–2003 年的 `gsm/sales` 前端** + **`post/post.pc`（async_hook）与 `post_mupp.pc`（MUPP）双通道后台**，
 另收录同期并行的 **2003 年内部应用系统 Oracle PL/SQL 脚本**（短信、VMS、IP 电话、电子商务），
