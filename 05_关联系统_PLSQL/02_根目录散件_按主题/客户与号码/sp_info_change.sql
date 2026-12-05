@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /************************************************************
 CREATE BY WINDY 2000/09/11
 输入参数：台号、传呼号、(汇讯CP866)信息商、(快译通)操作、操作人

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --该过程为SLT交费存盘处理
 --name sp_dms_receipt
 --create by kevin 98.8.17

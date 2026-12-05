@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /******************************************************
 *
 *	数据业务管理系统Table  Descript

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*******************************************
 Check data illegality of the GLOBAL CALL
 CREATED BY Windy 2001.04.16

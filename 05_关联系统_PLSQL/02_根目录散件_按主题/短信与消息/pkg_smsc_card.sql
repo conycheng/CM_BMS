@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PACKAGE pkg_smsc_card AS
   PROCEDURE sp_smsc_card_open(
 	in_cardid	IN	varchar2,

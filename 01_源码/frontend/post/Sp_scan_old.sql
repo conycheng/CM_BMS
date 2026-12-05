@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_SCAN*    Created by: Pony  96.10.7
 *    Last Updated: 96.10.15* Usage:

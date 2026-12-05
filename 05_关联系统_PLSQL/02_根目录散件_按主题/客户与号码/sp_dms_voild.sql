@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --this procedure is used for get back old value when the tran is cancellation
 --name sp_dms_tran_back
 --create by kevin 98.8.12

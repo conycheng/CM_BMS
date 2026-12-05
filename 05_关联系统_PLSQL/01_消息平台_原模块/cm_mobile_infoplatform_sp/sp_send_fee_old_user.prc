@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_send_fee_old_user
  is
  -- 游标：用来从m_fee_user里取出用户的信息。

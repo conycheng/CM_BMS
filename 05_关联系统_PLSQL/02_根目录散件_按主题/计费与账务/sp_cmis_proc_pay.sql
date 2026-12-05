@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*   ***************************************8
      * 该过程被119.237的sms_server 9000进程调用
      * 完成代收费的信息处理

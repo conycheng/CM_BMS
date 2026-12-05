@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_GSM_HIGH_FEE_INPORT
 *    Created by: Robert  98.05.11

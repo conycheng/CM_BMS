@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  *  sp_call_info 接收从呼叫中心传入的信息
  *  完成用户登录验证和数据存储

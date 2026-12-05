@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE TABLE xmitype(
 	typeid			varchar2(10)	not null,
 	serviceid		varchar2(10),

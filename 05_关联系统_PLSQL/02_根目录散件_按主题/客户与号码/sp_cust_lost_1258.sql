@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*********************************************
 * 1258客户流失分析
 * sp_cust_lost_1258

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --this procedure is use for dms open cust
 --create by kevin 98.8.10
 --last modify by kevin 98.9.12

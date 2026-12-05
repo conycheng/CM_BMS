@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --过期回收BP机号码,规定时间内回收
 -- 1998.02.24 by kevin created
 -- last modify at 1998.08.20 (将回收的号码存入temp_num)

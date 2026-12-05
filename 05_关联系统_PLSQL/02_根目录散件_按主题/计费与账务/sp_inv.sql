@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_volid
 (v_b_inv   IN VARCHAR2,
  v_e_inv   IN VARCHAR2,

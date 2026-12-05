@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_check_capcode
 IS
   ls_desc   varchar2(100);

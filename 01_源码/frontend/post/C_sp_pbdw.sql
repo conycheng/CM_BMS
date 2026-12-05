@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 connect bms/bms;
 create or replace procedure sp_pbdw
 is

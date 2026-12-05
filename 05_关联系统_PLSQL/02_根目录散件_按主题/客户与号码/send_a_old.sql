@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE send_all_call (
                 send_num OUT NUMBER )IS
  v_cust_id  VARCHAR2(12);

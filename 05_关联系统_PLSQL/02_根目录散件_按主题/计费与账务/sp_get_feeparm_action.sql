@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  * sp_get_feeparm_action 该过程通过给出操作码，
  * 返回代收费所需要的参数

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 INSERT INTO m_cust VALUES (
 	'10000003',

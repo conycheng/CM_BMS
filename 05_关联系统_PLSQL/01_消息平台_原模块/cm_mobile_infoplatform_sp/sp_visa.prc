@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_visa
 (in_contents in varchar2,user in varchar2,pass in varchar2,out_ret out varchar2,out_errstr out varchar2)
 as

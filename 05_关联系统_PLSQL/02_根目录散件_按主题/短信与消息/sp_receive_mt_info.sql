@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *****************************************************
  * sp_receive_mt_info 该过程给业务前置机接收下行信息用
  * 存于p_smsswitch表中，等待处理

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_open_mt
 ( v_gsm_nodest_terminal_id  IN   VARCHAR2,--接受短信的手机号码
   v_dst_no   IN   VARCHAR2,--源号码，SP的服务代码或长号码

@@ -1,3 +1,4 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 # 
 # $Header: proc.mk.pp 1.16 94/09/30 13:36:54 hkurup Osd<unix> $ proc.mk.pp
 # 

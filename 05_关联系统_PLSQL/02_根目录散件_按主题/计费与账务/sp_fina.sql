@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 -- 后台进程,催D台(股票台)台费, 不停机
 -- CREATED DATE: 97.3.21
 -- MODIFIED DATE: 97.8.18

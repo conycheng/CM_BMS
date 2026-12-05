@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*
       dbms_output.put_line('reg_sys_tmp:['||reg_sys_tmp||']');
       dbms_output.put_line('reg_sys_str:['||reg_sys_str||']');

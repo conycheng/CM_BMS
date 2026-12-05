@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace trigger tr_ay_news
    after insert on mlogic_ay_new_info
    for each row

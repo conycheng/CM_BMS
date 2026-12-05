@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 alter table dms_cust modify cert_no varchar2(30) ;
 alter table gsm modify cert_no varchar2(30) ;
 alter table gsm_cust modify cert_no varchar2(30) ;

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
  CREATE TABLE with_set (
  SET_NO                           VARCHAR2(10) NOT NULL,
  TRAN_SITE                        VARCHAR2(3) NOT NULL,

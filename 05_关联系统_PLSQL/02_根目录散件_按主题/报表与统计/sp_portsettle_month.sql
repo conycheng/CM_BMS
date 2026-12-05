@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 /* ***************************************
  *   该过程将m_portsettle_daily中的数据每月按端口，业务类型，

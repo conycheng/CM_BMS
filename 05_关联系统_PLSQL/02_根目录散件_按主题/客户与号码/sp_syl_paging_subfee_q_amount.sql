@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    查询台费应缴金额
 *    SP_SYL_PAGING_SUBFEE_Q_AMOUNT

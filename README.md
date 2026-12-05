@@ -125,3 +125,13 @@
 - 179 项在移动前与留存副本 MD5 全部一致，按每批 10 个移动并逐批复验；无删除操作。
 - `01_源码/frontend/sales/` 现为空目录骨架，作为历史路径占位保留。
 - 分析详见树外 `01.01.CM_BMS_代码整理分析报告.html`；本目录内说明见 `00_总览/归并说明_20261118.md`。
+
+## Git 仓库与版权约定（2026-12-05）
+
+- 本目录已初始化 Git 仓库（分支 `main`），**全部文件含二进制资产一并跟踪**；`.gitignore` 仅排除操作系统元数据与本工具会话数据。
+- `.gitattributes` 设置 `* -text` 并将 `.pbl/.pbd/.exe/.dll/.o/.bmp/.doc/.xls` 等标记为 binary，保证 GBK 源码与 CRLF/LF 原样保留， checkout 不做换行转换。
+- 统一版权声明：`Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.`（根目录 `COPYRIGHT` 文件同源）。
+  - C / Pro*C / RPC 语言：块注释 `/* ... */`；SQL / PL/SQL / `.prc`：行注释 `--`；Shell / Makefile / Python：`#`；BAT / CMD：`@REM`。
+  - 已写入 **1014 份文本代码文件**（含 13 个无扩展名脚本）；已有 Oracle 等第三方版权声明的 3 份文件**保留原声明并追加**。
+  - 无法写入声明的资产：PowerBuilder `.pbl/.pbd`、`.exe/.dll/.o/.bmp` 等二进制，以及空文件 `01_源码/frontend/post/Gzpost.pc`。
+- Git 历史：先提交未改动的原始基线，再单独提交版权头变更，可用 `git diff <基线提交>` 审计全部改动。

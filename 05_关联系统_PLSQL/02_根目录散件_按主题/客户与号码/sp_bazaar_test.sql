@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 set verify off
 set serveroutput on
 accept p_sin_id     prompt 'Enter stn_id:'

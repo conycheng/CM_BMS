@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_check_fee_user
 (
  in_sid               in varchar2,

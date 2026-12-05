@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE trigger Tr_m_infosend_afterrow
      AFTER INSERT OF m_info_send
      FOR EACH ROW

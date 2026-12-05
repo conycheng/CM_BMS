@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /***********************************************
 * Created by Windy 2001.04.30
 * Paging and Mobile call at the same time

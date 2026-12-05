@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 ORACLE_HOME=/usr/users/oracle
 LD_LIBRARY_PATH=/usr/users/oracle/lib
 export ORACLE_HOME

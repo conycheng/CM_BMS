@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_get_sh_info
  (v_gsmno      in varchar2,
   v_destno     in varchar2,

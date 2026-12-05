@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 var v_socket     varchar2(90);
 var v_menu      varchar2(1000);
 var v_comid    varchar2(10);

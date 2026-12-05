@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE trigger Tr_ip_all_list
      AFTER INSERT ON ip_all_list
      FOR EACH ROW

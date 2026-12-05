@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --   create by kevin 99.4.14 for ers
 
 CREATE OR REPLACE PROCEDURE sp_ers_site_data

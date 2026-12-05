@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_chinagame
 (	in_gsm_no                 IN   VARCHAR2,
   --用户输入移动号码

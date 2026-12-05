@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_sendin_callmsg1
 (
      as_input_string     IN   varchar2,

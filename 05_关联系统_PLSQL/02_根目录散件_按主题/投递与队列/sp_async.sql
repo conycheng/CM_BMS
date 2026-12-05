@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_ASYNC
 *    Created by: Pony  96.3.28

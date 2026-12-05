@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  * sp_dueto_dy 该过程给sp_get_game_info调用，完成
  * 用户操作输入订阅信息时用

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *******************************************************************
  * sp_lossfee_alarm 该SP当用户的费用除于押金《10%时报警给相关人员
  * JOB调用

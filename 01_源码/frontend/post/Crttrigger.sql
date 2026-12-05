@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*异地交台费的客户资料重传和客户交台费出CALL
 
    Create this trigger for '异地交台费'

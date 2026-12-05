@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /* is_login.c
    CGI program for internet secretary login process
    Modified History:

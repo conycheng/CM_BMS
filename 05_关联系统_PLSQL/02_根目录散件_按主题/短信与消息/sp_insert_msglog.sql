@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  *  sp_insert_msglog 该过程隔15分钟
  *  将119.237的m_msglog中的数据移到

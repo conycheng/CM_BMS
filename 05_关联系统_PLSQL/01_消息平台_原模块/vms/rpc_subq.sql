@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    查询缴台费结果
 *    SP_PAGING_SUB_FEE_QUERY_RESULT

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*
 CREATE TABLE smsc_tran_log(
 	log_date	date,

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*************************************************
 *	FOR SOCKET -- SYL	--深圳银行联合会 
 *	CALL OTHER SUB_SP

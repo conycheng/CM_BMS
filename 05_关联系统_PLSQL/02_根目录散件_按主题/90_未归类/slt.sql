@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 DROP TABLE slt_internet;
 CREATE TABLE slt_internet (
 request_id         VARCHAR2(10)    NOT NULL,       //…Í«Î±‡∫≈   PK(”Îrequest_internetπ´”√sequence)

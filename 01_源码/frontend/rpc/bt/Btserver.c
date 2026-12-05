@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /*
 	BTServer.C	Bank Transaction Server
 	Created: 	Pony Ma	98.07.24

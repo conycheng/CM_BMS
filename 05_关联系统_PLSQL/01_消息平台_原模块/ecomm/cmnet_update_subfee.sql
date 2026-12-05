@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    Õ¯…œΩ…Ã®∑—
 *    SP_CMNET_UPDATE_SUBFEE

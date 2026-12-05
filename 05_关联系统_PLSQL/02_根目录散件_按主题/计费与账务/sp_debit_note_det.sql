@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --该过程求每年一月到目前月的应收话费，实收话费，还欠话费的细节，每天更新一次，存
 --于debit_det_temp
 --last modify by kevin 1998.04.27

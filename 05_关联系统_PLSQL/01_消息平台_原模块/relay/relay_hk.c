@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /* Internet Paging Relay Server mupp version by Pony Ma, 98.5 */
 /* 
    98.6.27 support szptt163

@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 #include "common.h"
 #ifndef _PRINTINFO_H
 #define _PRINTINFO_H 1

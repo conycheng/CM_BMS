@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_ROAM_AUTO_STOP
 *    Created by: Robert  98.07.23

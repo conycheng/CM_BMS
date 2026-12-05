@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_debit_note_report 
 ( v_b_date     VARCHAR2,
   v_e_date     VARCHAR2 )

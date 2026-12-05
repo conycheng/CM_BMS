@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_get_user_game_info
 ( v_gsmno		IN	VARCHAR2,
   --用户出入手机号码，例如13809866606

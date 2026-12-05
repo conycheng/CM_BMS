@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  * sp_get_dc_info 该过程给default.svc调用，完成
  * 用户操作记录以及返回所需要的数据

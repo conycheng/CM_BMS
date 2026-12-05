@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 //kevin create in 98.06.28
 //目的是BP机营业点每天营业日报表的SP实现时存数据，做完就清空，最后的报表
 //数据存在于bp_daily_report中，bp_daily_report1存每行的数据信息

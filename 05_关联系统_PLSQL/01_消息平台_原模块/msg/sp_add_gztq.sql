@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --临时性的，10月1日后可删除
 create or replace procedure sp_add_gztq
 

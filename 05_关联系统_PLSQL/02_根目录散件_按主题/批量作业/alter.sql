@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 alter table bms_vms_call modify gsm_no varchar2(15) ;
 alter table gmcc_tran modify gsm_no varchar2(15) ;
 alter table gsm modify gsm_no number(15,0) ;

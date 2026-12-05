@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 CREATE TABLE sms_transmit (
 	gsm_no 		varchar2(11) not null,

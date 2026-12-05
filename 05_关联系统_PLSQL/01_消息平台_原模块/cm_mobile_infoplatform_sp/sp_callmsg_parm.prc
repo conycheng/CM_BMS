@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_callmsg_parm
 ( ascom_id          in   varchar2,     --add kevin 01/9/7
   aspasswd          in   varchar2,     --add kevin 01/9/7

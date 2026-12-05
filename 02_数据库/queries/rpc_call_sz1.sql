@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 SET SERVEROUTPUT ON
 accept v_var1 prompt 'Enter System Name: '
 DECLARE 

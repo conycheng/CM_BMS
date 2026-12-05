@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 
 /* link_insert.c
  CGI program, Make a form to do insert

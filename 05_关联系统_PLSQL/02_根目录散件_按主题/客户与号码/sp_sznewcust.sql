@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --sp_sz_newcust   深圳区域各公司用户净增量
 --create by kevin 2000.3.23
 --last modify:

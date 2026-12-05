@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*****************************************
   * 该过程被119.237的timer.ini进程调用；
   * 完成数据库中过时天气信息删除功能（7天以前的信息）；

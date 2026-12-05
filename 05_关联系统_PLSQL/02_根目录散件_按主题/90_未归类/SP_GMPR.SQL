@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_GET_MAINT_ENSURE
 *    Created by: Robert  98.01.09

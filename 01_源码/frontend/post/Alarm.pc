@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /*****************************************************************\
 *  alarm.pc
 *  This daemond program batch send alarm info to Paging System.

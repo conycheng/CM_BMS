@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 /*         ******************************
  *   该过程将m_msglog2中的LOG放到m_msglog中

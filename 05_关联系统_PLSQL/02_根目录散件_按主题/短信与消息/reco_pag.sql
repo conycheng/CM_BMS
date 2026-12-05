@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* 后台进程, 用于传呼机的预定恢复 */
 -- CREATED  DATE: 95.12.12
 -- MODIFIED DATE: 97.1.27

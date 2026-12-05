@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************************************
  * sp_get_help_info 提供帮助服务用
  * in parm: act_code,destno, out parm:  v_serviceid,v_feetype, v_feecode,

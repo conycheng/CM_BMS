@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *****************************************************
  * sp_fetch_smsswitch_info 该过程给前置机取数据传送用，
  * 每次取一条。

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* MODIFY BY KEVIN 99.3.18  
    last modify 1999.03.29 by robert*/
 

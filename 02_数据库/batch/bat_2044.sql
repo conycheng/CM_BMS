@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    BAT_2044.SQL
 *    Created by: Jonson copied from bat_post.sql 

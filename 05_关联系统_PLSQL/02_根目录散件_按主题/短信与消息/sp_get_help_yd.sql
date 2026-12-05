@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************************************
  * sp_get_help_yd 提供移动要求的业务测试，业务查询等垃圾要求
  * in parm: ask (1:统一业务测试 2：业务查询),destno, out parm:  v_serviceid,

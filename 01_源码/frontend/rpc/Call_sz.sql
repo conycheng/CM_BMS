@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 SET SERVEROUTPUT ON
 DECLARE 
    v_var1 varchar2 (40) :='Init GZDBS Value';

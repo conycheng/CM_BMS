@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 select * from m_action_log where service_type='BYA';// and 
 //( tran_date >= to_date('2003-05-01','yyyy-mm-dd') and  tran_date <= to_date('2003-05-31','yyyy-mm-dd'));
 //

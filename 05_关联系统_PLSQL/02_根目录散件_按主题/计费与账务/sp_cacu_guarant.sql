@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --GSM应退保证金
 --create by kevin 98.11.04
 --last modify 11.5 if guarant_amount=0 then guarant_amount=3000

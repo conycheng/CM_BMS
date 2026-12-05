@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --该过程算每日收到的话费，每日欠费停机，强制停机，要求停机数
 --结果存于debit_note_report
 CREATE OR REPLACE PROCEDURE sp_debit_note_receipt 

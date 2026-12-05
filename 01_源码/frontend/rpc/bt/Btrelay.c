@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /* 
 	BTRelay.C  	Bank Transaction Relay as RPC client 
 	Created by: 	Pony Ma 98.07.24

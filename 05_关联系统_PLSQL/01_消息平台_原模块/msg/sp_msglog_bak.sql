@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  *  sp_msglog_bak 该过程每天22点将m_msglog中的数据移到m_msglog2中备份
  *  

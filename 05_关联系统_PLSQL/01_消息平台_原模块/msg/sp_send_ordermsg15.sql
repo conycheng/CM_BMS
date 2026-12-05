@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* **************************************************
  * 该过程完成用户定制了信息后定时发送短信用
  * 每晚6点在time.ini中启动

@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /*********************************** 
 Vantive_trans.pc
  -- for Vantive进程,30秒检查一次

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_chk_szmobile
 (in_gsm_no varchar2,
  out_gsm_no out varchar2)

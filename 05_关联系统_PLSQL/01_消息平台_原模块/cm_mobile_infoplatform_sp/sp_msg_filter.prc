@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE Procedure sp_msg_filter
  (v_content    IN     varchar2,
   v_respcode   OUT    varchar2)

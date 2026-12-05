@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 #define WEBADMIN        "cmmail@china-motion.com"
 #define MAX_MSG_LEN 220
 #include <stdio.h>

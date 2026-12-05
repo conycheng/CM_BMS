@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /****************************************
 Function: 后台进程,催台费, 不停机
           -- 所有客户欠费催交

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 @g_f_gst
 @g_f_grm
 @g_f_gidd

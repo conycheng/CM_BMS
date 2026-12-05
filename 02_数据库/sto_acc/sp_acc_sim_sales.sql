@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_ACC_SIM_SALES
 *    Created by:	Johnmen 2000.03.10

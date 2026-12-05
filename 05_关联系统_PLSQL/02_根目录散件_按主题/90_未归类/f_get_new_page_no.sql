@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE or replace FUNcTION f_get_new_page_no
 (
 	ai_stnid	IN	VARCHAR2,

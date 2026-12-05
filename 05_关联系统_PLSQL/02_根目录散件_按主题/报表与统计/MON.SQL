@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE TABLE mon (
 	service_plan char(20),
 	pager_class char(1),

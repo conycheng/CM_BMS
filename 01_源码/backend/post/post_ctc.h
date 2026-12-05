@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /* gz_post.h 
 Modify: 96.12.30 add roam_ch, roam_start, roam_end total 40 bytes in 
            struct Hook_Acc

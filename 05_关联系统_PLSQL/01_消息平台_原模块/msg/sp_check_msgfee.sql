@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_check_msgfee
 ( as_termflag     in   varchar2,
   as_stnid        in   varchar2,

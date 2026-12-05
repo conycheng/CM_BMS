@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 /**************************************************
  * sp_get_dc_info 该过程给cmdc.svc,cmdcany.svc调用，完成

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ********************************************
  * sp_get_longnb_info  该过程给用于长号的SVC调用，记录用户
  * 是否包月信息，返回socketstr，ip,port ETC

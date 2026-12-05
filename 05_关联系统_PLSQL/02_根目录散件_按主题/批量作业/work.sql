@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 drop table work_sheet
 go
 CREATE TABLE work_sheet (

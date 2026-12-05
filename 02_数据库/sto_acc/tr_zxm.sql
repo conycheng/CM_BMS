@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace trigger zxm_info
  after insert or update on bms.zxm
  for each row

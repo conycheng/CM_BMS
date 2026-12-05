@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *********************************************
  * sp_msg_filter 用于中间件取信息平台数据后过滤
  * 关键字，关键字存于m_filter中

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sz_pro (var1 IN OUT varchar2) IS
   BEGIN
      dbms_lock.sleep(5);

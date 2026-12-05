@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 Procedure sp_send_mwfee 
  is 
    cursor c_cust is 

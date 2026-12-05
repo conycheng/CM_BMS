@@ -1,3 +1,4 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 proc SQLCHECK=FULL USERID=SYSTEM/MANAGER iname=$1.pc
 make -f /usr/users/oracle/proc/lib/proc.mk EXE=$1 OBJS=$1.o

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 //modify table
 alter table pay_det modify (pay_disc number(7,2));
 alter table open_disc modify (open_disc number(7,2));

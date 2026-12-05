@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 --D,A,9991台每月回收号码一次
 -- CREATE BY KEVIN 98.05.26

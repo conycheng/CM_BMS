@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace trigger tr_dg_password
    after insert on mlogic_dg_mobilepwd
    for each row

@@ -1,3 +1,4 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 nohup post post_a.ini 1>/dev/null &
 nohup post post_b.ini 1>/dev/null &
 nohup post post_c.ini 1>/dev/null &

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_GSM_AUTOPAY_CREATE_FILE
 *    Created by: Robert  97.09.16

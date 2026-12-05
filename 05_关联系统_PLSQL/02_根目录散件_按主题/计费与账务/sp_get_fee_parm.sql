@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  * sp_get_fee_parm 该过程通过给出润迅业务代码，
  * 返回代收费所需要的参数

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create table emp
 (empno number(4) not null,
 ename varchar2(10),

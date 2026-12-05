@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE "SP_GET_HELP_INFO_LT"
  ( v_gsmno				 IN		VARCHAR2,
    v_destno					 IN   VARCHAR2,

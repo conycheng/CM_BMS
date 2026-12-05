@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    F_GET_NEW_PAGE_NO
 *    Created by: Robert  99.02.10

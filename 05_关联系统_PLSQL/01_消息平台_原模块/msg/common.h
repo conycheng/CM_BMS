@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 #ifndef _COMMON_H
 #define _COMMON_H 1
 /*type header */

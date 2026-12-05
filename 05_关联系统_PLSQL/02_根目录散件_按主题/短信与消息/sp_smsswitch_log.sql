@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  * sp_smsswitch_log 该SP完成从P_smsswitch到
  * p_smsswitch_log的数据搬移，每5分钟执行一

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_get_chat_id_self
 (
  in_gsm_no   in	 varchar2,--¿Í»§ÖÕ¶ËºÅÂë

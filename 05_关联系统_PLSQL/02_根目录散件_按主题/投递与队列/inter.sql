@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 DROP TABLE request_internet;
 CREATE TABLE request_internet (
 request_id         VARCHAR2(10)    NOT NULL,       //…Í«Î±‡∫≈   PK

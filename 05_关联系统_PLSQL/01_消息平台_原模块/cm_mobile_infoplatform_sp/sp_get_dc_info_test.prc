@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_get_dc_info_test
 ( v_gsmno      IN   VARCHAR2,
   v_actcode    IN   VARCHAR2,

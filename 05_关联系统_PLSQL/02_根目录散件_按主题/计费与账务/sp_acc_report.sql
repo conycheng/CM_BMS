@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**************************************************
 *--北京多种经营销售报表,所有营业点的
 --create by kevin 1998.05.13

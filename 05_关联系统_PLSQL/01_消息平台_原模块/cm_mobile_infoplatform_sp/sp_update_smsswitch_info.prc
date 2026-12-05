@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_update_smsswitch_info
  (v_sid             IN  varchar2,
   v_sflag						IN  varchar2,

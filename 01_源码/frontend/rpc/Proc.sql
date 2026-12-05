@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE post_tran
  ( v_sysid    IN     postdata.sysid%TYPE,
    v_actcode  IN     postdata.actcode%TYPE,

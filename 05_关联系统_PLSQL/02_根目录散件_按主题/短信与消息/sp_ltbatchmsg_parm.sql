@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*  procedure  sp_ltmsg_parm                *
  *  create by  kevin 2002.12.27                  *
  *  该SP实现联通手机批发业务时返回相应参数给     *

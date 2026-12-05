@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
  -- This procedure is generate all fee for dms_tmp_debit_note_det when cust info modify 
  --  name is sp_dms_modi_fee
  --  create by kevin 98.8.11

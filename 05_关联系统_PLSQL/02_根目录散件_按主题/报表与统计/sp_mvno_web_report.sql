@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_mvno_web_report
 (ls_date IN VARCHAR2 default to_char(sysdate-1,'yyyy.mm.dd'))
 IS

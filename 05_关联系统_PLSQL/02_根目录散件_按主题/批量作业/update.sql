@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 //select count(*) from bms_vms_call where length(gsm_no) <> 10 ;
 update bms_vms_call set gsm_no = substr(gsm_no,1,3)||'0'||substr(gsm_no,4,7);
 commit ;

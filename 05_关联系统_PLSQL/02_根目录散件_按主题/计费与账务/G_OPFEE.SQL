@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_GSM_OPEN_PRICE
 *    Created by: Robert  97.06.20

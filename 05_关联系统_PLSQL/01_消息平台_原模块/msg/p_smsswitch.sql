@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create table m_moinfo
 (info_id           varchar2(8)   not null,  --pk sequence seq_infoid
  service_type	   varchar2(10) not null,   --业务类型

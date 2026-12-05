@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *****************************************************
  * 该SP实现求出每个客户倒入话费入MONTH_DEBIT_NOTE后算出
  * 每个客户的话费优惠额，插入到month_debit_note_det中，

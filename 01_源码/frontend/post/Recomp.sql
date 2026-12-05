@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 spool retemp.sql
 select 'alter procedure '||object_name||' compile;' from user_objects
   where object_type='PROCEDURE' and status='INVALID' ;

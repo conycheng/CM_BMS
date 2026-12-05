@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_ip_all_list
 is
      v_starttime      ip_phone_list.start_time%TYPE;

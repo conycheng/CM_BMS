@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 rem ps -ef|grep LOCAL, and kill -9 all processes those may use post tables.
 alter procedure post_tran compile;
 alter procedure sp_post_page compile;

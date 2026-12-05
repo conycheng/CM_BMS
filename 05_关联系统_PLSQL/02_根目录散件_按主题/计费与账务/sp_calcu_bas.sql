@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *******************************************
 *  本SP求每个GSM客户的基值，是实现打1送1的基础
 *  结果存在gsm_base_fee

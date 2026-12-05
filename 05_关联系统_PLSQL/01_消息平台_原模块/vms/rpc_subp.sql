@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_PAGING_GET_SUB_FEE
 *    Sub_sp, user by cal fee.

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_feesettle_month
 (ls_date IN VARCHAR2 default to_char(sysdate-1,'yyyy.mm'))
 IS

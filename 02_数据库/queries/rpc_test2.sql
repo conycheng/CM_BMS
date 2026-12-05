@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 set verify OFF
 accept p_act     prompt 'Enter Action:'
 accept p_pagerid prompt 'Enter pagerid:'

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE TABLE smsc_web_report (
 	com_name varchar2(20),
 	report_date date,

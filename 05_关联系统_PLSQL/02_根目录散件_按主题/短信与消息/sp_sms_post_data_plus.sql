@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or Replace Procedure sp_auto_shortmessage_post_plus(i_min_gsmno in varchar2,i_max_gsmno in varchar2)
      is
 

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE SP_MLOGIC_TEST (v_gsmno	IN  varchar2,
  v_dstno	IN  varchar2,
  v_actcode	IN  varchar2,

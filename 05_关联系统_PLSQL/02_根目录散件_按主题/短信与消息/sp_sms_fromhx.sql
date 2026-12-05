@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_sms_get_data_from_hx
 (
 	as_instring	IN	VARCHAR2,

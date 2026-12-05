@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_add_fee_user_1113
 (
  in_gsm_no            in varchar2,

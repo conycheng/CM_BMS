@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /*********************************** 
 Roam_chk.pc
  -- for 北京漫游每2分钟检查一次

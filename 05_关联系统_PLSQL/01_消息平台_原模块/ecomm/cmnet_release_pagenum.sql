@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    网上购机被锁号码释放
 *    SP_CMNET_RELEASE_PAGENUM

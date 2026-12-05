@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 set transaction use rollback segment R05;
 set VERIFY off;
 variable resp number;

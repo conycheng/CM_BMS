@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_check_game_user_on --用于查找用户上行量，把这段时间有使用的用户名单保存在m_abandoned_gsm_no
 (
   in_start_date  in  varchar2,

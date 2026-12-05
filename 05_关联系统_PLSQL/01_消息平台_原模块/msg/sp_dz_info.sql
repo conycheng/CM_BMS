@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  * sp_dz_info 该过程完成用户取消定制或查询定制信息功能
  * 

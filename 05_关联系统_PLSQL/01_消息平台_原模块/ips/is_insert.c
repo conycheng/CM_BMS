@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /* is_insert.c
   Modified by George:99-04-19
  CGI program, insert records to IS message table

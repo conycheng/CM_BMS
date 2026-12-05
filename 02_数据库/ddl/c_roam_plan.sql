@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 drop table roam_plan;
 create table roam_plan (
   roam_plan varchar2(4) not null,

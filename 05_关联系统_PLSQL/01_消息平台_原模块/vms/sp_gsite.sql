@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    得到客户所在地区代码
 *    SP_GET_CUST_LOCATION

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_paging_get_sub_fee (                                               
 	as_custid	IN	VARCHAR2,                                                         
 	as_currency	IN	VARCHAR2,                                                       

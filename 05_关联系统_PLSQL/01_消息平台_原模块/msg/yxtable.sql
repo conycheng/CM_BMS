@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create table g_receiveinfo
 (user_no            	varchar2(11)  not null,
  service_type		varchar2(10)   not null,  --业务类型

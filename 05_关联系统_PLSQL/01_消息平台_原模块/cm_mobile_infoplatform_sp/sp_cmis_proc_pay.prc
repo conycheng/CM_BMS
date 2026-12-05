@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE Procedure sp_cmis_proc_pay
 (
      as_input_string     IN   varchar2,

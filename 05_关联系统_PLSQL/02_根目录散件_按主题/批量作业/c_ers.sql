@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ***************************************************
  *  …Ë±∏Œ¨–ﬁ table  ERS
  *  CREATE BY KEVIN   99.02.02

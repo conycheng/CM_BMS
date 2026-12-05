@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --internet代理服务银行帐号检查
 --kevi 1998.03.19
 --参数 v_type(对公对私) v_bank_id(银行代码) v_account(银行帐号)

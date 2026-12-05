@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE "SP_VISA_CALL"
 IS
 	v_gsmno		varchar2(11);

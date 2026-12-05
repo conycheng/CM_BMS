@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_get_stnpageno
 (as_str     IN varchar2,
  as_stnid   out varchar2,

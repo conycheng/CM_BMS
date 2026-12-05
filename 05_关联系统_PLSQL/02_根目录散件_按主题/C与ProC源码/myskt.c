@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 #include <stdio.h>
 #include <sys/socket.h>
 #include <sys/types.h>

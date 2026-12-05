@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --移动增值业务用户计费包发送（系统记录老用户）
 --Create by cony chen 2003-07-04
 

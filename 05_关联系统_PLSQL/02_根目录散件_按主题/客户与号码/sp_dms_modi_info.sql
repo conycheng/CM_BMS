@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --modify dms cust information
 --name sp_dms_modify
 --create by kevin 98.8.11

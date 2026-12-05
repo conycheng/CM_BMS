@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 
 /* ***************************************
  *   该过程将m_portsettle_month中的数据按照fee_plan计算后

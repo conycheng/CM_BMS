@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /****************************************
 * 生成手机寻呼数据
 * sp_smsc_report

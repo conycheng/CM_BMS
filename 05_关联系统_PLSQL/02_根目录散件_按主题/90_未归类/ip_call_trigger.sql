@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE TRIGGER trg_insert ON ip_phone_list 
 FOR INSERT
 AS

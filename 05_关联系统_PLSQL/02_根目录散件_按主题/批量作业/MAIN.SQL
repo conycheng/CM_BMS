@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE TABLE main (
 	main_ser char(3),
 	descript char(40),

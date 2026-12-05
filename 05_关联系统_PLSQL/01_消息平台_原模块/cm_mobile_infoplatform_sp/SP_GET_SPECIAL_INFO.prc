@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE SP_GET_SPECIAL_INFO ( v_gsmno      IN   VARCHAR2,
   v_flag       IN   VARCHAR2,  --是否第一次输入N-the first O--others
   v_actcode    IN   VARCHAR2,

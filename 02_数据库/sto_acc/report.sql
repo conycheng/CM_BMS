@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create table pager_report tablespace paging as (select * from pay where pay_tran_id is null);
 
 alter table pager_report add (constraint pager_report_pk primary key

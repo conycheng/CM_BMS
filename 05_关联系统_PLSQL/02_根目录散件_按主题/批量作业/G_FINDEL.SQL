@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_GSM_SERVICE_FEE_INPORT_DELETE
 *    Created by: Robert  97.07.25

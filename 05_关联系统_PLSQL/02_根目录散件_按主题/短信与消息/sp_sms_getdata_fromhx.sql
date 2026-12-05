@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *******************************************************
  *  数据接口格式                                         *
  *  transtype[2]     交易类型（AU，MU，DU，QU，00）      *

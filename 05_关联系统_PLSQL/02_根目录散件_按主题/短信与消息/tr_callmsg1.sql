@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE trigger tr_m_callmsg1_afterstatement
  AFTER UPDATE OF due_flag ON m_callmsg1
 DECLARE

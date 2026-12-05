@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    BAT_POST_MODIFY.SQL
 *    Created by: Pony  96.12.31

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_send_fee_user
  is
  -- 游标：用来从m_fee_user里取出用户信息。0为还没发记费信息，3为一定要发记费信息的

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_cmis_proc_settle
 (
   str_month	in	varchar2 default to_char( sysdate, 'YYYY-MM' ),

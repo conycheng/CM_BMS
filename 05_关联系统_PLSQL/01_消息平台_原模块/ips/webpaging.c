@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 /*
   Modified History!
   George :99-05-05, add send_gateway() return code;

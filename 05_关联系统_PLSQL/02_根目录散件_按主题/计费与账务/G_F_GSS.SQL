@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
   /**********************************************
 *    F_GET_SP_SERVICE
 *    Created by: Robert  97.11.04

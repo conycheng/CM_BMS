@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_removed_gsmno_to_game --只会使用一次。无需再用 xuyongzhi@2003-09-11
 is
 cursor c_removed_gsmno is

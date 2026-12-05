@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *****************************************************
  * sp_update_smsswitch_info 该过程被前置机进程调用，
  * 更新数据用。

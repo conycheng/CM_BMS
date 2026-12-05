@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --bp机营业点营业日报表
 --Create by kevin 98.06.29
 --last modify by kevin 98.07.06

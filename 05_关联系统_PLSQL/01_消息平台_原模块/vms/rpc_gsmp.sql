@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    sp_gsm_pay_amount
 *    Created by: Steele  99.02.03

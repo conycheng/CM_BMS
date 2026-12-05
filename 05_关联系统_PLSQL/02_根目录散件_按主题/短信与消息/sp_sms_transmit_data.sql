@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *******************************************************
  *  数据接口格式                                         *
  *  start[3]         起始标志 固定为SMS                  *         

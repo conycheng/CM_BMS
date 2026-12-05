@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*该过程检查代理SLT的用户帐号是否重复
 * name  sp_check_user_account
 * create by kevin 98.9.7

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_SCAN    Created by: Pony 97.04.08 
 * 97.04.12:  add scan monitor

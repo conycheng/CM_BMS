@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE "SP_CANCEL_SERVICE"
  ( v_gsmno           IN   VARCHAR2,
    v_flag            IN   VARCHAR2,

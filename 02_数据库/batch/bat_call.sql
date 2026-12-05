@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    Created by: Pony  96.12.31
 * 98.04.06 copied by Jonson 

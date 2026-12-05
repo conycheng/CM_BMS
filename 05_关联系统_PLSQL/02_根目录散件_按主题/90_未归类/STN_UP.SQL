@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE TABLE stn_upgrade(
 	old_stn varchar2(4),
 	new_stn varchar2(4),

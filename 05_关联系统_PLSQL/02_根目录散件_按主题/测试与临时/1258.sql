@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create table zj1258
 (gsm_no  varchar2(11));
 ALTER TABLE zj1258

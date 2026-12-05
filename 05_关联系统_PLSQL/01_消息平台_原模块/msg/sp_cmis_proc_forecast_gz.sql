@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* **************************************************
  * 该过程完成定制广州天气预报后，出柯短信用
  * 每晚6:35点在time.ini中启动

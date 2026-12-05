@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 set serveroutput on 
 set verify OFF
 variable respcode number;

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_scan_gsm
  ( p_station  IN     varchar2,
    p_num      IN     number)

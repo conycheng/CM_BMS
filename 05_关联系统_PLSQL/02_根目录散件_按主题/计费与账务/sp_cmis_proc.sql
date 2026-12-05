@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  *  sp_cmis_proc 接收从网上传入的信息(sf_server 9910)
  *  经转换后放入m_callmsg或m_ordermsg中(一次性处理单个号码)

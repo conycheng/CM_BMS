@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE or replace FUNcTION f_get_stn_id(
 	ai_instring	IN	VARCHAR2
 ) RETURN VARCHAR2 is

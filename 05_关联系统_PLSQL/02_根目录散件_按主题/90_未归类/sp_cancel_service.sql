@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ********************************************************************
  * sp_cancel_service 该服务用于取消客户定制的服务
  * in parm:flag ('0' 全取消 '1' 单项取消),destno(端口号),seleitem(取消项代码)

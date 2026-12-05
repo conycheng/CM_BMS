@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 #include <sys/ipc.h>
 #include <sys/msg.h>   
 #define INIT_FILE "post_mupp.ini"

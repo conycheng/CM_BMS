@@ -1,2 +1,3 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 proc SQLCHECK=FULL USERID=editor/wlyph INCLUDE=./ INCLUDE=$ORACLE_HOME/precomp/public INAME=serial.pc
 cc -I./ -I$ORACLE_HOME/precomp/public -L$ORACLE_HOME/lib -lclntsh -lpthread serial.c -o serial

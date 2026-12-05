@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /****************************************************************
 *
 *		create for e_commerce by Robert 199.09.24

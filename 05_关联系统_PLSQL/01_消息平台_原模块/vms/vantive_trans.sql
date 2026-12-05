@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_VANTIVE_TRANS_DATA
 *    Created by: Robert Lu  98.12.11

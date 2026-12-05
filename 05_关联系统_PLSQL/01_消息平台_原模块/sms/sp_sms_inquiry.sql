@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* gsm中文秘书查询
  * create by kevin 99.3.18
  * last modify: 1999.03.30 by robert

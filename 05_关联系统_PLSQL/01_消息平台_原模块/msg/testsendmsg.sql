@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 var v_flag varchar2(200);
 var v_code varchar2(10);
 

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE TABLE p_smsswitch_web (
 	sid char(10),
 	vsp_id char(10),

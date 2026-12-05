@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --gsm深圳营业日报总表
 --create by kevin    1998.03.11
 --last modify by kevi 98.06.17

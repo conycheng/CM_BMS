@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_receive_mt_info_school
  (v_vspid       IN  varchar2,
   v_sourceno		IN	varchar2,

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*
 create view v_getordercall(证定分析)
 作用：在证定分析时，判断可以点播的记录

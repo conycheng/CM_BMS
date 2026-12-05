@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace trigger tr_m_intimemsg_afterrow
   AFTER INSERT ON m_intimemsg
   FOR EACH ROW

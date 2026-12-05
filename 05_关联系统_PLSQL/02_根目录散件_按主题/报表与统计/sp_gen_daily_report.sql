@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --形成最终营业日报表
 --依赖的表 bp_daily_report1,bp_daily_report2,bp_daily_report3
 --CREATE BY KEVIN 98.06.30

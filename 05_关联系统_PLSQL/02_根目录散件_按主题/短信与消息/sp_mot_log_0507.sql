@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* *******************************************************
  * 该SP用来记录纯交互业务上下行的历史资料用于记费和对帐
  * in parm:moflag MO 上行 MT下行，portid 中间件的serivce_num 09580等

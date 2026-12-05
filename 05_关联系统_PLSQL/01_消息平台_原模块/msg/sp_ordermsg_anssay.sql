@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  *  定制信息分析处理，到发送时间后将需要发送的信息
  *  由m_ordermsg发送到m_callmsg中等待发柯

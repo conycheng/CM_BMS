@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_gsm_insert_open_fee (
 	ai_respcode	OUT	NUMBER,
 	as_resptext	OUT	VARCHAR2

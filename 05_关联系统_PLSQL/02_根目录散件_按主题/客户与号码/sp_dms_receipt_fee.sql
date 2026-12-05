@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --该过程用于产生客户交费信息
 --name sp_dms_receipt_fee
 --create by kevin 98.8.17

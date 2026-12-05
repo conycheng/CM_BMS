@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_get_chat_id
 (
  in_chat_flag in varchar2,--ÁÄÌìÊÒ±êÖ¾±àºÅ

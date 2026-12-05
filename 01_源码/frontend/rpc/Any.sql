@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure anysql(s1 varchar2) as
    cursor1 integer;
    rtn integer;

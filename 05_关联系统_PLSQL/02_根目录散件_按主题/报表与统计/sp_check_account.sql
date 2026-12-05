@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --internet代理服务银行帐号检查
 --kevin 1998.03.19
 --modify by kevin 98.10.22

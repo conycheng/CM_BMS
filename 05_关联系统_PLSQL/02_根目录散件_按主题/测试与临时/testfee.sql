@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 var v_seid    varchar2(90);
 var v_feetype      varchar2(2000);
 var v_feecode    varchar2(10);

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************************************
  * sp_get_help_info_one 提供帮助服务用,给出该客户定制的菜单,用户输入0000
  * in parm: gsmno,destno, out parm:  v_serviceid,v_feetype, v_feecode,

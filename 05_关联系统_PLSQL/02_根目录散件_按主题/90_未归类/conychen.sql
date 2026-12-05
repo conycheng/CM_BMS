@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 insert into m_action_send (select * from m_action_log 
 
 where  not ( ( service_type='BYA' or service_id = 'YXBYSH') and port_id like '89598%' ) and

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    网上缴台费查询台费应缴金额
 *    SP_CMNET_PAGING_SUBFEE_AMOUNT

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_BMS_VMS_ROAM_MODIFY
 *    Created by: Robert  98.06.23

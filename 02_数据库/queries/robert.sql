@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 col deptno format 099 heading 'Dept.'
 col job format a9 heading 'Job' justify right
 col empno format 9999 heading 'Emp|No'

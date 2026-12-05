@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --深圳区域公司龙虎榜
 --create by kevin 2000.3.23
 --last modify :

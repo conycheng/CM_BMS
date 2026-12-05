@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --gsm营业点营业日报表
 --create by kevin    1998.02.18
 --last modify by kevi 1998.06.09

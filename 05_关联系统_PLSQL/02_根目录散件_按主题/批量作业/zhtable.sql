@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create table ip_phone_list
 (Start_time	Date,	
  End_time	Date,

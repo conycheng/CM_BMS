@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ********************************************
  * sp_get_sh_info  该过程给SH.svc用，记录用户
  * 是否包月信息，返回socketstr

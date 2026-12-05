@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*DROP TABLE xxb_addvol_order;
 CREATE TABLE xxb_addvol_order
 ( report_date   DATE              NOT NULL,

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_VMS_AGENDA_SET
 *    Created by: Robert  98.03.24

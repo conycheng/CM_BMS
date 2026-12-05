@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    网上缴手机话费
 *    SP_CMNET_UPDATE_GSMFEE

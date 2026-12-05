@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 drop table commission cascade constraints;
 create table commission(
 model_fee varchar2(15) not null,

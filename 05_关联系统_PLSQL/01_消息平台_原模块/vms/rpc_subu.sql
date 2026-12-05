@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    Ω…Ã®∑—
 *    SP_PAGING_SUB_FEE_UPDATE

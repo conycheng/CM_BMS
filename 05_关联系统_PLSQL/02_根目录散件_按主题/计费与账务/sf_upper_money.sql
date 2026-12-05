@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE FUNCTION sf_upper_money
     (v_lower_money       NUMBER)
     RETURN   VARCHAR2

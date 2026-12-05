@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 drop table p_smsswitch;
 CREATE TABLE p_SmsSwitch
 (sid      	varchar2(10)  not null,

@@ -1,3 +1,4 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
 #include "stdafx.h"
 #ifndef _DAEMON_H
 #define _DAEMON_H 1

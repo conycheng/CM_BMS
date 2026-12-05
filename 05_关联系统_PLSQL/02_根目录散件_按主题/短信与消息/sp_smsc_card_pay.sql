@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*******************************************
 * 手机传呼预付费卡缴费
 * Create by WINDY 2001.06.20

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_GSM_DELETE_RECEIPT_2
 *    Created by: Robert  98.5.8

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 drop table gsm_report_daily;
 CREATE TABLE gsm_report_daily (
 item         VARCHAR2(30)   NOT NULL,

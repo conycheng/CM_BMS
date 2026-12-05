@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    银行缴费删除
 *    输入参数: as_stn(台号+传呼号/手机号),ai_fee(交费金额)

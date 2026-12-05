@@ -1,3 +1,4 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 # -*- coding: utf-8 -*-
 """
 BMS 业务管理系统归档基线构建脚本（可复现）。

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_SMS_GET_DATA_FROM_HX
 *    Created by: Robert Lu  99.04.27

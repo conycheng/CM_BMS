@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --1258用户量给管理人员
 --kevin create 2000.6.7
 CREATE OR REPLACE PROCEDURE sp_send1258_tomanager

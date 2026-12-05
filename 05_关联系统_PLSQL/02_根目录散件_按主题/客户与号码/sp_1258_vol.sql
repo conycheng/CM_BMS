@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_1258_vol
  (ls_date IN VARCHAR2 default to_char(sysdate-1,'yyyy.mm.dd'))
 IS

@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* **************************************************************
  * sp_send_mwfee  该过程将包月用户的梦网代收费信息每月1日10点发送
  * 给短信中心进行代收费，oracle 的JOB调用。

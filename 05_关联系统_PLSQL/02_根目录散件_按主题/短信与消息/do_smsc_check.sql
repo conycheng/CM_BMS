@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 set serveroutput on
 accept trantype prompt 'Enter tran_type:';
 accept comid prompt 'Enter com_id:';

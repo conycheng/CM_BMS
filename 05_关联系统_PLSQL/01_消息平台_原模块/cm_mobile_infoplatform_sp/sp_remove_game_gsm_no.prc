@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 create or replace procedure sp_remove_game_gsm_no --created by xuyongzhi@2003-10-13
 (
  in_gsm_no     in varchar2,

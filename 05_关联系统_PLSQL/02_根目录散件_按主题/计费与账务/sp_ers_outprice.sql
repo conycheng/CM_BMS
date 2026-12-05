@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* **************************************
  * sp_get_out_price for ERS system 
  * create by kevin 99.5.24

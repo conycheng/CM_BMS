@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /*  procedure  sp_callmsg_pay               *
  *  create by  kevin 2001.4                  *
  *  modify by kevin 01/9/7  add com_id(cust_id) & passwd

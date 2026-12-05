@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    SP_POST_WRITE_SILENT_NODEL
 *    Created by: Pony  95.12.14

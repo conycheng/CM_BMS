@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    F_GET_ROAM_PRICE
 *    Created by: Robert  98.07.07

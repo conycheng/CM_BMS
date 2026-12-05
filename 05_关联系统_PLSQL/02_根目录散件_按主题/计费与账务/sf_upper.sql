@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 --函数sf_upper_str()将数字小写转换成大写
 --Create by kevin  at 1998.03.06
 --Modify by kevin last time at 1998.03.06

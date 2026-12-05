@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /****************************************************************************
 *  The function take BMS' data into postdata table by BMS application called.
 *  and waiting for interface-task return data to BMS application.

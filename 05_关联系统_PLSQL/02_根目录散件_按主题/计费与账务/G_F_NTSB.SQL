@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /**********************************************
 *    F_NUMBER_CONVERT_STRINGB
 *    Created by: Robert  98.03.26

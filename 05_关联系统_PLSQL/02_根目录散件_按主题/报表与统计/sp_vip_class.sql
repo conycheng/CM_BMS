@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_vip_class
   (v_date_b  IN VARCHAR2,
    v_date_e  IN VARCHAR2,

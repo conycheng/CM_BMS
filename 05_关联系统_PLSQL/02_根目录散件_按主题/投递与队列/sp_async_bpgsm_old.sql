@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_build_bpgsm_data
 (
 	as_stnid    IN  VARCHAR2,

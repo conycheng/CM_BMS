@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 CREATE OR REPLACE PROCEDURE sp_mot_log
 (v_vspid	in	varchar2,
  v_moflag	in	varchar2,

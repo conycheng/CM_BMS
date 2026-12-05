@@ -1,3 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 /* ************************************************
  * sp_get_dcjh_info 该过程处理调查交互类业务
  * 用户操作记录以及返回SOCKET需要格式
