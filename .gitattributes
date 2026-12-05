@@ -20,3 +20,4 @@
 *.docx binary
 *.db binary
 *.dat binary
+*.bundle binary
