@@ -1,0 +1,18 @@
+SQL> select * from bat_post_save;
+
+STN_    PAGE_NO                                                                 
+---- ----------                                                                 
+F             4                                                                 
+F         18826                                                                 
+F         19213                                                                 
+F         23113                                                                 
+F         63100                                                                 
+F         68240                                                                 
+F         73316                                                                 
+F         96878                                                                 
+F         97255                                                                 
+F         99558                                                                 
+
+10 rows selected.
+
+SQL> spool off

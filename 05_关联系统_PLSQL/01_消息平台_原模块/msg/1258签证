@@ -1,0 +1,35 @@
+用1258热线来做签证信息提示的功能描述
+1：需完成功能
+   1）FTP到广东省外办取数据，每天2次，上午12：30，下午6：30，拆分后放入信息平台数据库，
+      文件格式   受理号      证件类型 信息   时间             结果          备注
+              132001110207P,护照,盖章,2002-01-17 10:45:52,可签名或取照
+              132001120088P,护照,签证返回,2002-01-17 11:10:29,印尼正常签出
+              132001120160P,护照,签证返回,2002-01-17 11:10:18,奥地利正常签出
+   2）客户征定界面（定制成功提示）
+   3）客户查询界面（查询后可发送信息）  
+   4）报表   输入时间段    输出 ： 手机号码，开户日期            
+   5）每天晚6：30将FTP后的信息发送到定制了的客户手机上。
+2：相应的表（讨论稿）      
+   1）用户定制表
+      create table m_visa
+      (gsm_no   varchar2(11)  not null,
+       group_no varchar2(13)  not null,    --证件受理号
+       open_date date,
+       status  varchar2(1),
+       due_date  date,
+       city_id  varchar2(7),
+       user_id  varchar2(8)
+       );
+   2）证件信息表
+      create table m_visa_info
+      (group_no  varchar2(13),
+       visa_type varchar2(10),   --证件类型  “通行证”，“护照”。。。
+       visa_info varchar2(40),  --证件信息   “盖章”，“签证返回”。。。
+       tran_date date,
+       due_result varchar2(40),   --处理结果  “可签名或取照”，“奥地利正常签出”。。。
+       memo
+       );
+   3）全球通号段表
+      create table m_gsmno
+      (gsm_no  varchar2(7),
+       flag  varchar2(10));

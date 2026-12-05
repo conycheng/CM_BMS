@@ -1,0 +1,3 @@
+
+proc SQLCHECK=FULL USERID=__SET_AT_DEPLOY__ iname=$1.pc
+make -f /usr/users/oracle/proc/lib/proc.mk EXE=$1 OBJS=$1.o

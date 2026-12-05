@@ -1,0 +1,546 @@
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <sqlda.h>
+#include <sqlcpr.h>
+#include <time.h>
+#include <rpc/rpc.h>
+#include <fcntl.h>
+#include <sys/stat.h>
+#include <sys/types.h>
+#include <errno.h>
+#include <pthread.h>
+#include <signal.h>
+#include "socklib.h"
+#include "net.h"
+#include <sqlca.h>
+#include <sys/param.h>
+#include <sys/wait.h>
+
+#define     UNAME_LEN      	20
+#define     PWD_LEN        	40
+#define		  PORT			      2000
+#define BUFFER_LEN    1024
+#define SFLOG "SF"
+#define BASEPATH    "/usr/users/oracle/sflog"
+#define  BUFLEN   2048
+
+struct{
+    VARCHAR   emp_name[UNAME_LEN];
+    float     salary;
+    float     commission;
+} emprec;
+
+
+
+EXEC SQL BEGIN DECLARE SECTION;
+    long cmi;
+EXEC SQL END DECLARE SECTION;
+
+struct
+{
+    short     emp_name_ind;
+    short     sal_ind;
+    short     comm_ind;
+} emprec_ind;
+
+
+
+
+
+
+
+
+
+void sql_error(char *msg)
+{
+    char err_msg[128];
+    size_t buf_len, msg_len;
+
+    EXEC SQL WHENEVER SQLERROR CONTINUE;
+
+    printf("\n%s\n", msg);
+    buf_len = sizeof (err_msg);
+    sqlglm(err_msg, &buf_len, &msg_len);
+    printf("%.*s\n", msg_len, err_msg);
+	
+	/*  log_error("err_msg");  */
+
+    EXEC SQL ROLLBACK RELEASE;
+/*
+	exit(EXIT_FAILURE);
+*/
+
+}
+
+void daemoninit();
+int sock_gets(/* int sockfd, char *str, size_t count */);
+int get_connection(/* int socket_type, u_short port, int *listener */);
+int atoport(/* char *service, char *proto */);
+int sock_write(/* int sockfd, const char *buf, size_t count */);
+int sock_puts(/* int sockfd, const char *str */);
+void 	sigcatch();
+void LOG(char *logfile, char *msg );
+char *mail_now_time();
+char *mail_now_date();
+char * now_date_yyyy_mm();
+char * now_date_yyyymm();
+char *UnixTimeToDate(time_t clock);
+char *UnixTimeToTime(time_t clock);
+void fireman();
+
+int listensock=-1;
+int sock;
+VARCHAR     username[UNAME_LEN];  /* VARCHAR is an Oracle-supplied struct */
+varchar     password[PWD_LEN];    /* varchar can be in lower case also. */
+
+void main(int argc,char *argv[]) 
+/* void main() */
+{
+  char 	temp_char[32];
+	char	logfile[20];
+	char	errfile[20];
+	int		i, reci ,flowid,n;
+	struct sigaction action;	
+	char buffer[1024],insertquery[200],*nextbuf,putbuf[1024],buf3[1024],cinbuf[1024],endbuf[1024];
+	int port;
+	char *ptemp,*inbuf,ret_string[100],p[100]; 
+	char call_id[10], com_id[10], passwd[6], call_type[1], term_flag [1], stn_id[7], user_no[11];
+  	char msg_type[6], content[200], due_flag[1], pay_flag[1], due_date[100], memo[50];
+    pid_t pid;
+	
+
+
+ port = atoport(argv[1], "tcp");	
+ if (pid=fork())
+  exit(0);
+  else if(pid< 0)
+	exit(1);
+
+	(void)signal(SIGINT,SIG_IGN);
+	(void)signal(SIGQUIT,SIG_IGN);
+	(void)signal(SIGTERM,sigcatch);
+	(void)signal(SIGHUP,SIG_IGN);
+	(void)signal(SIGCHLD,fireman);
+	
+	
+ 	daemoninit(); 
+  	sock = get_connection(SOCK_STREAM, port, &listensock); 
+    strncpy((char *) username.arr, "editor", UNAME_LEN);
+
+    username.len = (unsigned short) strlen((char *) username.arr);
+
+    strncpy((char *) password.arr, "wlyph", PWD_LEN);
+    password.len = (unsigned short) strlen((char *) password.arr);
+
+    EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE error--\n");
+/*    printf("\nConnected to ORACLE as user: %s\n", username.arr); */
+
+    EXEC SQL CONNECT :username IDENTIFIED BY :password;
+/*
+
+    if (sqlca.sqlcode == 0) 
+    {
+    printf("与Oracle数据库连接成功!\n"); 
+    }
+    else {
+    printf("与Oracle数据库连接失败!\n"); 
+    }
+*/
+    
+   
+  
+
+	 i=1;
+   while( 1 ){ 
+     memset(buffer,0,BUFFER_LEN);
+     if (sock_gets(sock, buffer, BUFFER_LEN) < 0)
+     break;
+     
+     if (strncmp(buffer,"001",3) != 0)
+     strcat(buffer,"*");
+     
+     LOG(SFLOG,buffer);
+   /* sock_puts(sock,"0000000"); 
+      sprintf(buffer,"%s","001001#80000006#9988#M#22222222##testtesttest"); 
+      printf("[buffer:%s]\n",buffer);
+    
+  	 memset(endbuf,0,1024);
+  	 memset(cinbuf,0,1024);
+  	 memset(ret_string,0x00,100);
+  	 
+  	 strcpy(endbuf,buffer);
+  	 strcpy(cinbuf,buffer);
+  	 nextbuf = buffer;
+  	 
+  	 inbuf = cinbuf;
+  	   	 
+  	  
+     ptemp = nextword(&nextbuf);
+     sprintf(call_id,"%s",ptemp);
+     printf("callid:[%s]\n",call_id);
+     
+     if(*nextbuf != '\0'){
+     ptemp = nextword(&nextbuf);
+     sprintf(com_id,"%s",ptemp);
+     printf("comid:[%s]\n",com_id);
+     }
+     else printf("NULL\n");
+     
+     
+     ptemp = nextword(&nextbuf);
+     sprintf(passwd,"%s",ptemp);
+     printf("passwd:[%s]\n",passwd);
+     
+     
+     for(i=1;i<3;i++){
+     ptemp = nextword(&nextbuf);
+     }
+     sprintf(user_no,"%s",ptemp);
+     printf("userno lenght:%d\n",strlen(user_no));
+     
+     if (strlen(user_no) > 11){
+     printf("第%s条手机号码过长!\n",call_id);
+     }
+    
+     
+         
+     sprintf(content,"%s",nextbuf);
+     printf("content:[%s]\n",content);
+     
+    
+     if((n=insub(&inbuf))<6)
+  	 {
+  	 sprintf(putbuf,"%s#%s#-5\n",call_id,user_no);
+  	 sock_puts(sock,putbuf);
+  	 close(sock);
+  	 exit(0);
+  	 }
+     
+
+     
+     EXEC SQL INSERT INTO wanghuitest(CALL_ID, COM_ID, PASSWD, CALL_TYPE, TERM_FLAG, STN_ID, USER_NO, MSG_TYPE, CONTENT, DUE_FLAG,PAY_FLAG, DUE_DATE, MEMO) VALUES (m_call_id.nextval,:com_id,:passwd,'S','M','',:user_no,'',:content,'N','N',sysdate,'') ; 
+   
+    if (sqlca.sqlcode == 0)  {
+    printf("--------%d--------成功--------------!\n",i); 
+    memset(putbuf,0,1024);
+    sprintf(putbuf,"%s#%s#00",call_id,user_no);
+    putbuf[strlen(putbuf)] = '\0';
+    sock_puts(sock,putbuf);
+    break;
+    }
+    else {
+    printf("--------%d--------失败--------------!\n",i); 
+    }
+    EXEC SQL WHENEVER SQLERROR DO sql_error("Insert error--\n");
+	  EXEC SQL COMMIT;
+	  
+	 
+	  printf("buffer:%s\n",buffer);
+	  */
+	   
+/*     strcat(buffer,"*"); */
+	EXEC SQL EXECUTE
+	BEGIN
+	    sp_cmis_proc(:buffer,:ret_string);
+	END; 
+     END-EXEC;
+     sock_puts(sock,ret_string);
+     close(sock);
+     exit(0);
+	}
+
+	close(sock);
+	exit(0);
+	}
+
+	
+void sigcatch()
+{
+close(sock);
+return; 
+}
+void daemoninit()
+{
+  int fd;
+  int pid;
+  
+  if (setsid() == -1) 
+     exit(1);
+  signal(SIGHUP, SIG_IGN); 
+  if(pid=fork())
+	exit(0);
+	else if(pid< 0)
+	exit(1);   
+/*  for(fd=0;fd<NOFILE;fd++) close(fd); */
+  chdir("/");
+  umask(0);
+  return;
+}
+
+int get_connection(socket_type, port, listener)
+int socket_type;
+u_short port;
+int *listener;
+{
+  struct sockaddr_in address;
+  int listening_socket;
+  int connected_socket = -1;
+  int new_process;
+  int reuse_addr = 1;
+
+  struct sockaddr_in    clientaddr;
+  int                   clientlen;
+  char                  log[200];
+
+  /* Setup internet address information.  
+     This is used with the bind() call */
+  memset((char *) &address, 0, sizeof(address));
+  address.sin_family = AF_INET;
+  address.sin_port = port;
+  address.sin_addr.s_addr = htonl(INADDR_ANY);
+
+  listening_socket = socket(AF_INET, socket_type, 0);
+  if (listening_socket < 0) {
+    perror("socket");
+    exit(EXIT_FAILURE);
+  }
+
+  if (listener != NULL)
+    *listener = listening_socket;
+
+  setsockopt(listening_socket, SOL_SOCKET, SO_REUSEADDR, &reuse_addr, 
+    sizeof(reuse_addr));
+
+  if (bind(listening_socket, (struct sockaddr *) &address, 
+    sizeof(address)) < 0) {
+    perror("bind");
+    close(listening_socket);
+    exit(EXIT_FAILURE);
+  }
+
+  if (socket_type == SOCK_STREAM) {
+    listen(listening_socket, 5); /* Queue up to five connections before
+                                  having them automatically rejected. */
+
+    while(connected_socket < 0) {
+      /*Comment by george 0923
+	connected_socket = accept(listening_socket, NULL, NULL);
+      */
+	connected_socket = accept(listening_socket, (struct sockaddr *)&clientaddr, &clientlen);
+	if (connected_socket < 0) {
+        /* Either a real error occured, or blocking was interrupted for
+           some reason.  Only abort execution if a real error occured. */
+        if (errno != EINTR) {
+          perror("accept error:");
+
+	sprintf(log, "Rec client:%s:%d,accept error!!!!!", inet_ntoa(clientaddr.sin_addr), clientaddr.sin_port);
+/*	printf("%s\n", log); */
+/*
+          close(listening_socket);
+          exit(EXIT_FAILURE);
+*/
+        } 
+        else 
+		continue; 
+      
+        continue;    /* don't fork - do the accept again */
+      }
+
+sprintf(log, "Rec client:%s:%d", inet_ntoa(clientaddr.sin_addr), clientaddr.sin_port);
+/* printf("%s\n", log); */
+
+      new_process = fork();
+      if (new_process < 0) {
+        perror("fork");
+        close(connected_socket);
+        connected_socket = -1;
+      }
+      else { /* We have a new process... */
+        if (new_process == 0) {
+          /* This is the new process. */
+          close(listening_socket); /* Close our copy of this socket */
+	  if (listener != NULL)
+	          *listener = -1; /* Closed in this process.  We are not 
+				     responsible for it. */
+        }
+        else {
+          /* This is the main loop.  Close copy of connected socket, and
+             continue loop. */
+          close(connected_socket);
+          connected_socket = -1;
+        }
+      }
+    }
+    return connected_socket;
+  }
+  else
+    return listening_socket;
+}
+
+int sock_gets(sockfd, str, count)
+int sockfd;
+char *str;
+size_t count;
+{
+  int bytes_read;
+  int total_count = 0;
+  char *current_position;
+  char last_read = 0;
+
+  current_position = str;
+  while (last_read != 10) {
+    bytes_read = read(sockfd, &last_read, 1);
+    if (bytes_read <= 0) {
+      /* The other side may have closed unexpectedly */
+      return -1; /* Is this effective on other platforms than linux? */
+    }
+    if ( (total_count < count) && (last_read != 10) && (last_read !=13) ) {
+      current_position[0] = last_read;
+      current_position++;
+      total_count++;
+    }
+  }
+  if (count > 0)
+    current_position[0] = 0;
+  return total_count;
+}
+
+int atoport(service, proto)
+char *service;
+char *proto;
+{
+  int port;
+  long int lport;
+  struct servent *serv;
+  char *errpos;
+
+  /* First try to read it from /etc/services */
+  serv = getservbyname(service, proto);
+  if (serv != NULL)
+    port = serv->s_port;
+  else { /* Not in services, maybe a number? */
+    lport = strtol(service,&errpos,0);
+    if ( (errpos[0] != 0) || (lport < 1) || (lport > 65535) )
+      return -1; /* Invalid port address */
+    port = htons(lport);
+  }
+  return port;
+}
+
+int sock_puts(sockfd, str)
+int sockfd;
+char *str;
+{
+  return sock_write(sockfd, str, strlen(str));
+}
+
+int sock_write(sockfd, buf, count)
+int sockfd;
+char *buf;
+size_t count;
+{
+  size_t bytes_sent = 0;
+  int this_write;
+
+  while (bytes_sent < count) {
+    do
+      this_write = write(sockfd, buf, count - bytes_sent);
+    while ( (this_write < 0) && (errno == EINTR) );
+    if (this_write <= 0)
+      return this_write;
+    bytes_sent += this_write;
+    buf += this_write;
+  }
+  return count;
+}
+
+void LOG(char *logfile, char *msg )
+{
+    FILE    *fp;
+    char    buff[BUFLEN];
+    char    path[BUFLEN];
+
+
+    if ( msg == NULL )  {
+        msg = "NO log-msg";
+    }
+
+    sprintf(path, "%s/%s%s", BASEPATH, logfile, mail_now_date() );
+    sprintf(buff, "%s %s\t%s\n",
+            mail_now_date(), mail_now_time(), msg);
+
+    fp = fopen(path, "a+");
+    if (fp == NULL) {
+         return; 
+    }
+    
+    fputs(buff, fp);
+    fclose(fp);
+}
+char *UnixTimeToDate(time_t clock)
+{
+           static char       buf[20];
+           struct tm        *locTime;
+
+           locTime = localtime(&clock);
+           strftime(buf, sizeof(buf), "%Y-%m-%d", locTime);
+           return buf;
+}
+
+char *UnixTimeToTime(time_t clock)
+{
+    static char   buf[20];
+    struct tm*locTime;
+
+      locTime = localtime(&clock);
+      strftime(buf, sizeof(buf), "%H:%M:%S", locTime);
+      return buf;
+}
+
+char * now_date_yyyymm()
+{
+       static char       buf[20];
+       struct tm        *locTime;
+       time_t            clock;
+
+       clock = time(NULL);
+       locTime = localtime(&clock);
+       strftime(buf, sizeof(buf), "%Y%m", locTime);
+       return buf;
+}
+
+
+char * now_date_yyyy_mm()
+{
+       static char       buf[20];
+       struct tm        *locTime;
+       time_t            clock;
+
+       clock = time(NULL);
+       locTime = localtime(&clock);
+       strftime(buf, sizeof(buf), "%Y-%m-01 00:00:00", locTime);
+       return buf;
+}
+
+char *mail_now_date()
+{
+    time_t  t;
+
+    t = time(NULL);
+    return UnixTimeToDate(t);
+}
+
+char *mail_now_time()
+{
+           time_t            t;
+
+           t = time(NULL);
+           return UnixTimeToTime(t);
+}
+void fireman() /* 清除僵死进程 */
+{ 
+signal(SIGCHLD,fireman);
+while (waitpid(-1, NULL, WNOHANG) > 0) 
+;
+}

@@ -1,0 +1,50 @@
+/*********************************** 
+Vantive_trans.pc
+ -- for Vantive进程,30秒检查一次
+Author:	 Robert Lu
+Created: 98.12.11
+***********************************/
+
+#include <stdio.h>
+#include <sqlca.h>
+
+void sql_error();
+static char buf1[100];
+
+void main(int argc, char **argv[])
+{
+  char	username[40];
+  int	if_goto = 0;
+
+  system("echo Start ...");
+
+  strcpy(username, "__SET_AT_DEPLOY__");
+  /*EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE error--");*/
+  EXEC SQL CONNECT __SET_AT_DEPLOY__;
+  printf("Connected to ORACLE as user: &s\n", username);
+
+  while(! if_goto)
+  {
+	EXEC SQL EXECUTE
+	BEGIN
+		SP_VANTIVE_TRANS_DATA;
+	END;
+	END-EXEC;
+	sleep(30);
+
+  }
+
+}
+
+void sql_error(msg)
+char *msg;
+{
+    char err_msg[700];
+    int buf_len, msg_len;
+
+    EXEC SQL WHENEVER SQLERROR CONTINUE;
+
+    printf("\n%s\n", msg);
+    EXEC SQL ROLLBACK RELEASE;
+    exit(1);
+}

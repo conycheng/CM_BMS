@@ -1,0 +1,17 @@
+有关多种经营商品在营销管理系统及前台系统中更改的部分：
+  
+   在营销管理系统中菜单的更新：   SALE_AD1.PBL
+   
+   在营销管理系统中增加了厂家、商品代码及价格维护：    STO_BJ1.PBL
+   
+   在营销管理系统中增加了使用条码进行出入库操作的功能：STO_BJ2.PBL
+   
+   在多种经营商品发商品出库中增加打印功能，用到其他的数据窗有：
+    
+   RENT_SUB.PBL -> D_TRAN_SITE_STO_SALE1 ;
+   
+   STO_BJ2.PBL -> D_STO_ACC_TYPE_DESCRIPT ;
+   
+   在前台多种商品销售界面中增加条码输入功能：  BMS_ACC.PBL .
+   
+以上所有PBL和PBD文件均存放于 D:\WORKS\STO_ACC\ACC_BACKUP中。

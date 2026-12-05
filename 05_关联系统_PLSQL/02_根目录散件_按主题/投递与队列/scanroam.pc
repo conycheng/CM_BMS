@@ -1,0 +1,138 @@
+/*
+*  scanroam.pc 
+*/
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <ctype.h>
+#include <string.h>
+#include <signal.h>
+#include <sys/time.h>
+#include <sys/types.h>
+#include <fcntl.h>
+#include <sys/stat.h>
+
+#include <sqlca.h>
+#include <oraca.h>
+
+#define  UNAME_LEN  40
+#define  PWD_LEN    40
+
+varchar  username[UNAME_LEN];
+varchar  password[PWD_LEN];
+static   int rec_number; 
+static   int process_flag = 0;
+static   int Err_Fd;
+
+void sql_error();
+void write_err();
+void trim();
+
+main() {
+    char err_file[20];
+    int  tally=0;
+
+    strcpy(err_file,"scanroam.err");
+    if ((Err_Fd = open(err_file, O_RDWR | O_CREAT, 0666)) < 0) {
+      printf("Open Err File Failed!\n");
+      exit(1);
+    }
+
+    strncpy((char *) username.arr, "ROAM", UNAME_LEN);
+    username.len = strlen((char *) username.arr);
+    strncpy((char *) password.arr, "ROAM", PWD_LEN);
+    password.len = strlen((char *) password.arr);
+
+    EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE error:");
+    EXEC SQL CONNECT :username IDENTIFIED BY :password;
+
+    EXEC SQL DECLARE check_roam_req CURSOR FOR
+       SELECT COUNT(*) FROM ROAM_REQ
+	  WHERE readflag='0';  /** add by winny **/
+
+    EXEC SQL WHENEVER NOT FOUND GOTO no_more; 
+
+    while (1)
+    {
+      EXEC SQL OPEN check_roam_req; 
+      rec_number = 0;
+      EXEC SQL FETCH check_roam_req INTO :rec_number;
+       if (rec_number > 0) 
+       {
+        if (process_flag == 0)
+         {
+           process_flag = 1;
+           EXEC SQL EXECUTE 
+	     BEGIN
+               sp_roam(:process_flag); 
+	     END;
+    	   END-EXEC;
+         }
+       }
+
+      no_more:
+      EXEC SQL CLOSE check_roam_req;
+
+      process_flag = 0;
+      sleep(3);
+    }
+
+    EXEC SQL COMMIT WORK RELEASE;
+    printf("\nDisconnect.\n"); 
+    
+    sleep(5);
+    system("start_scan &");
+    exit(0);
+}
+/* ----------------------------------------- */
+void trim(char *str, int s_len)
+{ int i;
+  for (i=s_len-1; i>=0; i--)
+   if (str[i] == ' ' || str[i] == '\0')
+      str[i] = '\0';
+   else
+      break;
+   return;
+}
+/* ----------------------------------------- */
+void sql_error(msg)
+char *msg;
+{ char err_msg[256];
+  char ora_msg[256];
+  EXEC SQL WHENEVER SQLERROR CONTINUE;
+/*
+  sprintf(err_msg,"%s: %s;the last SQL Statement:%s; at or near line:", 
+          msg, sqlca.sqlerrm.sqlerrmc, oraca.orastxt.orastxtc,oraca.oraslnr);
+*/
+  sprintf(ora_msg,"%s", sqlca.sqlerrm.sqlerrmc);
+  trim(ora_msg, strlen(ora_msg));
+  sprintf(err_msg,"%s %s", msg, ora_msg);
+  write_err(err_msg);
+  EXEC SQL ROLLBACK WORK;
+  return;
+/*
+    sleep(5);
+    close(Err_Fd);
+    system("start_scan &");
+    exit(0);
+*/ 
+}
+/*  *************************************
+**
+**  Write Errorfile
+**
+**  ************************************/
+void write_err(char *err_msg) {
+  time_t curr_time;
+  struct tm *tptr;
+  char log_buf[512];
+
+  memset(log_buf, 0x00, sizeof(log_buf));
+  time(&curr_time);
+  tptr = localtime(&curr_time);
+  sprintf(log_buf,"%04d/%02d/%02d %02d:%02d:%02d--%s",
+          tptr->tm_year+1900, tptr->tm_mon+1, tptr->tm_mday,
+          tptr->tm_hour, tptr->tm_min, tptr->tm_sec,err_msg);
+  lseek(Err_Fd, 0L, SEEK_END);
+  write(Err_Fd, log_buf, strlen(log_buf));
+}

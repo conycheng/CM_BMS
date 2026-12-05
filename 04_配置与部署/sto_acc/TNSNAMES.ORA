@@ -1,0 +1,231 @@
+dgdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.156.11) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = dgdbs)
+    )
+  )
+
+hndbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 172.19.10.11) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = csdbs)
+    )
+  )
+
+sgdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.61.11) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = sgdbs)
+    )
+  )
+
+qydbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.72.11) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = qydbs)
+    )
+  )
+
+
+gzdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.121.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzdbs)
+    )
+  )
+
+gz12 =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.121.12)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzdbs)
+    )
+  )
+
+gz14 =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.121.14)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzdbs)
+    )
+  )
+
+hzdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.151.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = hzdbs)
+    )
+  )
+
+sddbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.161.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = sddbs)
+    )
+  )
+
+fsdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.141.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = fsdbs)
+    )
+  )
+
+szdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.105.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = szdbs)
+    )
+  )
+
+zjdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.31.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = zjdbs)
+    )
+  )
+
+oracle8i =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.127.105) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzsun)
+    )
+  )
+
+zsdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 192.168.146.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = zsdbs)
+    )
+  )
+
+jxdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = 172.18.34.11)
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = jxdbs)
+    )
+  )
+
+###################### V1 CONNECT STRINGS #################
+#v1szdbs = T:192.5.10.89:szdbs
+#v1gzdbs = T:192.5.10.89:gzdbs
+#v1hkdbs = T:192.5.10.89:hkdbs
+

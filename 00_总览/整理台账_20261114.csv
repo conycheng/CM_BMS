@@ -1,0 +1,1681 @@
+﻿action,source,target,reason,surviving_copy,size
+delete,01_源码_最新/bmp/ADVISOR1.BMP,,字节级重复副本,03_文档/界面素材/ADVISOR1.BMP,67158
+delete,01_源码_最新/bmp/BAR.BMP,,字节级重复副本,03_文档/界面素材/BAR.BMP,6578
+delete,01_源码_最新/bmp/BMSFACE.BMP,,字节级重复副本,03_文档/界面素材/BMSFACE.BMP,308278
+delete,01_源码_最新/bmp/BMSFACE7.BMP,,字节级重复副本,03_文档/界面素材/BMSFACE7.BMP,308278
+delete,01_源码_最新/bmp/BOOK1.BMP,,字节级重复副本,03_文档/界面素材/BOOK1.BMP,672
+delete,01_源码_最新/bmp/BOOK2.BMP,,字节级重复副本,03_文档/界面素材/BOOK2.BMP,1276
+delete,01_源码_最新/bmp/BOOK3.BMP,,字节级重复副本,03_文档/界面素材/BOOK3.BMP,1272
+delete,01_源码_最新/bmp/BOOK4.BMP,,字节级重复副本,03_文档/界面素材/BOOK4.BMP,1276
+delete,01_源码_最新/bmp/BOOK5.BMP,,字节级重复副本,03_文档/界面素材/BOOK5.BMP,1276
+delete,01_源码_最新/bmp/BOOK6.BMP,,字节级重复副本,03_文档/界面素材/BOOK5.BMP,1276
+delete,01_源码_最新/bmp/BOOK7.BMP,,字节级重复副本,03_文档/界面素材/BOOK7.BMP,1276
+delete,01_源码_最新/bmp/BOOK8.BMP,,字节级重复副本,03_文档/界面素材/BOOK8.BMP,1276
+delete,01_源码_最新/bmp/BSCOPE3.BMP,,字节级重复副本,03_文档/界面素材/BSCOPE3.BMP,38662
+delete,01_源码_最新/bmp/BSCOPE4.BMP,,字节级重复副本,03_文档/界面素材/BSCOPE4.BMP,43086
+delete,01_源码_最新/bmp/BSCOPEF1.BMP,,字节级重复副本,03_文档/界面素材/BSCOPEF1.BMP,54358
+delete,01_源码_最新/bmp/BUSINESS.BMP,,字节级重复副本,03_文档/界面素材/BUSINESS.BMP,80438
+delete,01_源码_最新/bmp/CCMM.BMP,,字节级重复副本,03_文档/界面素材/CCMM.BMP,1440054
+delete,01_源码_最新/bmp/CHAINS.BMP,,字节级重复副本,03_文档/界面素材/CHAINS.BMP,37486
+delete,01_源码_最新/bmp/CLRBAR.BMP,,字节级重复副本,03_文档/界面素材/CLRBAR.BMP,10730
+delete,01_源码_最新/bmp/CM.BMP,,字节级重复副本,03_文档/界面素材/CM.BMP,116038
+delete,01_源码_最新/bmp/CMADMIN.BMP,,字节级重复副本,03_文档/界面素材/CMADMIN.BMP,72142
+delete,01_源码_最新/bmp/CMCENTER.BMP,,字节级重复副本,03_文档/界面素材/CMCENTER.BMP,8558
+delete,01_源码_最新/bmp/CMCM.BMP,,字节级重复副本,03_文档/界面素材/CMCM.BMP,40454
+delete,01_源码_最新/bmp/cmconcert.gif,,字节级重复副本,03_文档/界面素材/cmconcert.gif,38484
+delete,01_源码_最新/bmp/CMFRONT.BMP,,字节级重复副本,03_文档/界面素材/CMFRONT.BMP,114830
+delete,01_源码_最新/bmp/CMGRAPH.BMP,,字节级重复副本,03_文档/界面素材/CMGRAPH.BMP,72142
+delete,01_源码_最新/bmp/CMHORSE.BMP,,字节级重复副本,03_文档/界面素材/CMHORSE.BMP,25942
+delete,01_源码_最新/bmp/CMLOG.BMP,,字节级重复副本,03_文档/界面素材/CMLOG.BMP,18006
+delete,01_源码_最新/bmp/CMLOGO_G.BMP,,字节级重复副本,03_文档/界面素材/CMLOGO_G.BMP,31318
+delete,01_源码_最新/bmp/CMLT.BMP,,字节级重复副本,03_文档/界面素材/CMLT.BMP,50838
+delete,01_源码_最新/bmp/CMPAGER.BMP,,字节级重复副本,03_文档/界面素材/CMPAGER.BMP,8470
+delete,01_源码_最新/bmp/CMPAGSER.BMP,,字节级重复副本,03_文档/界面素材/CMPAGSER.BMP,8558
+delete,01_源码_最新/bmp/CMPFRONT.BMP,,字节级重复副本,03_文档/界面素材/CMPFRONT.BMP,43566
+delete,01_源码_最新/bmp/CMTAM.BMP,,字节级重复副本,03_文档/界面素材/CMTAM.BMP,18898
+delete,01_源码_最新/bmp/CMTEXT.BMP,,字节级重复副本,03_文档/界面素材/CMCM.BMP,40454
+delete,01_源码_最新/bmp/GC87C.BMP,,字节级重复副本,03_文档/界面素材/GC87C.BMP,31694
+delete,01_源码_最新/bmp/GSM87.BMP,,字节级重复副本,03_文档/界面素材/GSM87.BMP,91902
+delete,01_源码_最新/bmp/GSMCALL.BMP,,字节级重复副本,03_文档/界面素材/GSMCALL.BMP,188534
+delete,01_源码_最新/bmp/GSMMUSIC.BMP,,字节级重复副本,03_文档/界面素材/GSMMUSIC.BMP,136806
+delete,01_源码_最新/bmp/HANDCTYS.BMP,,字节级重复副本,03_文档/界面素材/HANDCTYS.BMP,51030
+delete,01_源码_最新/bmp/NEW.BMP,,字节级重复副本,03_文档/界面素材/NEW.BMP,2278
+delete,01_源码_最新/bmp/STARTEC.BMP,,字节级重复副本,03_文档/界面素材/STARTEC.BMP,51450
+delete,01_源码_最新/bmp/TELE1.BMP,,字节级重复副本,03_文档/界面素材/TELE1.BMP,28116
+delete,01_源码_最新/bmp/TELE2.BMP,,字节级重复副本,03_文档/界面素材/TELE2.BMP,28116
+delete,01_源码_最新/bmp/TELEPHO1.BMP,,字节级重复副本,03_文档/界面素材/TELE1.BMP,28116
+delete,01_源码_最新/bmp/TELEPHON.BMP,,字节级重复副本,03_文档/界面素材/TELE2.BMP,28116
+move,01_源码_最新/bmp/Thumbs.db,99_编译产物与运行库/缩略图缓存/bmp_Thumbs.db,Windows 缩略图缓存,,247808
+delete,01_源码_最新/bmp/TIMERO.BMP,,字节级重复副本,03_文档/界面素材/TIMERO.BMP,39080
+delete,01_源码_最新/bmp/TIMERO1.BMP,,字节级重复副本,03_文档/界面素材/TIMERO1.BMP,31878
+delete,01_源码_最新/bmp/WCLUB.BMP,,字节级重复副本,03_文档/界面素材/WCLUB.BMP,120886
+delete,01_源码_最新/bmp/WORLD.GIF,,字节级重复副本,03_文档/界面素材/WORLD.GIF,88399
+delete,01_源码_最新/bmp/WORLD1.BMP,,字节级重复副本,03_文档/界面素材/WORLD1.BMP,13148
+delete,01_源码_最新/bmp/WORLD10.BMP,,字节级重复副本,03_文档/界面素材/WORLD10.BMP,13164
+delete,01_源码_最新/bmp/WORLD11.BMP,,字节级重复副本,03_文档/界面素材/WORLD11.BMP,13168
+delete,01_源码_最新/bmp/WORLD12.BMP,,字节级重复副本,03_文档/界面素材/WORLD12.BMP,13192
+delete,01_源码_最新/bmp/WORLD13.BMP,,字节级重复副本,03_文档/界面素材/WORLD13.BMP,13156
+delete,01_源码_最新/bmp/WORLD14.BMP,,字节级重复副本,03_文档/界面素材/WORLD14.BMP,13152
+delete,01_源码_最新/bmp/WORLD15.BMP,,字节级重复副本,03_文档/界面素材/WORLD15.BMP,13252
+delete,01_源码_最新/bmp/WORLD16.BMP,,字节级重复副本,03_文档/界面素材/WORLD16.BMP,13160
+delete,01_源码_最新/bmp/WORLD17.BMP,,字节级重复副本,03_文档/界面素材/WORLD17.BMP,13192
+delete,01_源码_最新/bmp/WORLD18.BMP,,字节级重复副本,03_文档/界面素材/WORLD18.BMP,13196
+delete,01_源码_最新/bmp/WORLD19.BMP,,字节级重复副本,03_文档/界面素材/WORLD19.BMP,13196
+delete,01_源码_最新/bmp/WORLD2.BMP,,字节级重复副本,03_文档/界面素材/WORLD2.BMP,13228
+delete,01_源码_最新/bmp/WORLD20.BMP,,字节级重复副本,03_文档/界面素材/WORLD20.BMP,13164
+delete,01_源码_最新/bmp/WORLD21.BMP,,字节级重复副本,03_文档/界面素材/WORLD21.BMP,13220
+delete,01_源码_最新/bmp/WORLD3.BMP,,字节级重复副本,03_文档/界面素材/WORLD3.BMP,13200
+delete,01_源码_最新/bmp/WORLD4.BMP,,字节级重复副本,03_文档/界面素材/WORLD4.BMP,13196
+delete,01_源码_最新/bmp/WORLD5.BMP,,字节级重复副本,03_文档/界面素材/WORLD5.BMP,13216
+delete,01_源码_最新/bmp/WORLD6.BMP,,字节级重复副本,03_文档/界面素材/WORLD6.BMP,13160
+delete,01_源码_最新/bmp/WORLD7.BMP,,字节级重复副本,03_文档/界面素材/WORLD7.BMP,13032
+delete,01_源码_最新/bmp/WORLD8.BMP,,字节级重复副本,03_文档/界面素材/WORLD8.BMP,12968
+delete,01_源码_最新/bmp/WORLD9.BMP,,字节级重复副本,03_文档/界面素材/WORLD9.BMP,13084
+move,01_源码_最新/gzsto/basectl.pbl,01_源码/frontend/gzsto/basectl.pbl,PowerBuilder 源码库,,110592
+move,01_源码_最新/gzsto/ddlb.pbl,01_源码/frontend/gzsto/ddlb.pbl,PowerBuilder 源码库,,122880
+delete,01_源码_最新/gzsto/depot.ini,,与脱敏副本内容一致（仅凭据明文）,04_配置与部署/gzsto/depot.ini,131
+move,01_源码_最新/gzsto/depot.pbl,01_源码/frontend/gzsto/depot.pbl,PowerBuilder 源码库,,118784
+move,01_源码_最新/gzsto/func.pbl,01_源码/frontend/gzsto/func.pbl,PowerBuilder 源码库,,33280
+move,01_源码_最新/gzsto/plan.pbl,01_源码/frontend/gzsto/plan.pbl,PowerBuilder 源码库,,474624
+move,01_源码_最新/gzsto/query.pbl,01_源码/frontend/gzsto/query.pbl,PowerBuilder 源码库,,248832
+move,01_源码_最新/gzsto/report.pbl,01_源码/frontend/gzsto/report.pbl,PowerBuilder 源码库,,92160
+move,01_源码_最新/gzsto/second.pbl,01_源码/frontend/gzsto/second.pbl,PowerBuilder 源码库,,115200
+move,01_源码_最新/gzsto/stock.pbl,01_源码/frontend/gzsto/stock.pbl,PowerBuilder 源码库,,443904
+move,01_源码_最新/gzsto/system.pbl,01_源码/frontend/gzsto/system.pbl,PowerBuilder 源码库,,107008
+delete,01_源码_最新/icn/ASK3.BMP,,字节级重复副本,03_文档/界面素材/ASK3.BMP,630
+move,01_源码_最新/icn/Thumbs.db,99_编译产物与运行库/缩略图缓存/icn_Thumbs.db,Windows 缩略图缓存,,3584
+delete,01_源码_最新/post/1.sql,,字节级重复副本,02_数据库/queries/1.sql,122
+delete,01_源码_最新/post/2.sql,,字节级重复副本,02_数据库/queries/2.sql,139
+move,01_源码_最新/post/a.dat,90_历史归档/生产排障样本_含客户信息/post__a.dat,生产排障样本，脱敏归档,,376
+delete,01_源码_最新/post/action.ini,,字节级重复副本,04_配置与部署/post/action.ini,1
+delete,01_源码_最新/post/add_cust.sql,,字节级重复副本,02_数据库/ddl/add_cust.sql,257
+delete,01_源码_最新/post/add_rec.sql,,字节级重复副本,02_数据库/ddl/add_rec.sql,473
+move,01_源码_最新/post/alarm.pc,01_源码/backend/post/alarm.pc,手写 Pro*C / 头文件,,18561
+delete,01_源码_最新/post/alter_post.sql,,字节级重复副本,02_数据库/ddl/alter_post.sql,508
+delete,01_源码_最新/post/bat_2044.sql,,字节级重复副本,02_数据库/batch/bat_2044.sql,2915
+delete,01_源码_最新/post/bat_818.sql,,字节级重复副本,02_数据库/batch/bat_818.sql,3082
+delete,01_源码_最新/post/bat_call.sql,,字节级重复副本,02_数据库/batch/bat_call.sql,2529
+delete,01_源码_最新/post/bat_lt.sql,,字节级重复副本,02_数据库/batch/bat_lt.sql,3114
+delete,01_源码_最新/post/bat_post.sql,,字节级重复副本,02_数据库/batch/bat_post.sql,3232
+delete,01_源码_最新/post/bat_post_custsign.sql,,字节级重复副本,02_数据库/batch/bat_post_custsign.sql,7187
+delete,01_源码_最新/post/bat_post_modify.sql,,字节级重复副本,02_数据库/batch/bat_post_modify.sql,6786
+move,01_源码_最新/post/clnt.c,99_编译产物与运行库/后台ProC生成C/post/clnt.c,Pro*C 预编译生成的 C,,627
+move,01_源码_最新/post/core,99_编译产物与运行库/后台Unix可执行/post/core,Digital Unix 可执行文件/二进制,,860160
+delete,01_源码_最新/post/cre_post.sql,,字节级重复副本,90_历史归档/queue_variants/post_cre_post.sql,1762
+delete,01_源码_最新/post/cre_post2.sql,,字节级重复副本,90_历史归档/queue_variants/post_cre_post2.sql,1890
+delete,01_源码_最新/post/cre_proc.sql,,字节级重复副本,90_历史归档/queue_variants/post_cre_post2.sql,1890
+delete,01_源码_最新/post/crttrigger.sql,,字节级重复副本,02_数据库/ddl/crttrigger.sql,1344
+move,01_源码_最新/post/ctc.log,99_编译产物与运行库/后台Unix可执行/post/ctc.log,日志/临时/二进制,,1370
+delete,01_源码_最新/post/ctc_stat.ini,,字节级重复副本,04_配置与部署/post/ctc_stat.ini,20
+delete,01_源码_最新/post/c_post.sql,,字节级重复副本,90_历史归档/queue_variants/post_c_post.sql,1538
+delete,01_源码_最新/post/c_post2.sql,,字节级重复副本,90_历史归档/queue_variants/post_c_post2.sql,1466
+delete,01_源码_最新/post/c_roam_plan.sql,,字节级重复副本,02_数据库/ddl/c_roam_plan.sql,468
+delete,01_源码_最新/post/c_sp_pbdw.sql,,与脱敏副本内容一致（仅凭据明文）,02_数据库/ddl/c_sp_pbdw.sql,275
+move,01_源码_最新/post/data.h,01_源码/backend/post/data.h,手写 Pro*C / 头文件,,238
+move,01_源码_最新/post/data.x,01_源码/backend/post/data.x,手写 Pro*C / 头文件,,103
+move,01_源码_最新/post/data_cln.c,99_编译产物与运行库/后台ProC生成C/post/data_cln.c,Pro*C 预编译生成的 C,,502
+move,01_源码_最新/post/data_svc.c,99_编译产物与运行库/后台ProC生成C/post/data_svc.c,Pro*C 预编译生成的 C,,1888
+move,01_源码_最新/post/dead.letter,90_历史归档/生产排障样本_含客户信息/post__dead.letter,生产排障样本，脱敏归档,,209
+move,01_源码_最新/post/demo.c,99_编译产物与运行库/后台ProC生成C/post/demo.c,Pro*C 预编译生成的 C,,5714
+delete,01_源码_最新/post/demo.pc,,字节级重复副本,90_历史归档/post_variants/demo.pc,1832
+delete,01_源码_最新/post/demo1.pc,,字节级重复副本,90_历史归档/post_variants/demo1.pc,1873
+delete,01_源码_最新/post/dept_create.sql,,字节级重复副本,02_数据库/ddl/dept_create.sql,85
+delete,01_源码_最新/post/dir.sql,,字节级重复副本,02_数据库/ddl/dir.sql,20
+delete,01_源码_最新/post/disp_sp.sql,,字节级重复副本,02_数据库/ddl/disp_sp.sql,110
+delete,01_源码_最新/post/emp_create.sql,,字节级重复副本,02_数据库/ddl/emp_create.sql,176
+move,01_源码_最新/post/File,99_编译产物与运行库/零字节空文件/post__File,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/post/F_error.txt,90_历史归档/生产排障样本_含客户信息/post__F_error.txt,生产排障样本，脱敏归档,,1042
+delete,01_源码_最新/post/gmcc_test.sql,,字节级重复副本,02_数据库/proc_business/gmcc_test.sql,156
+delete,01_源码_最新/post/gmcc_tran.sql,,字节级重复副本,02_数据库/proc_business/gmcc_tran.sql,1378
+move,01_源码_最新/post/gzpost.pc,99_编译产物与运行库/零字节空文件/post__gzpost.pc,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/post/gz_post.c,99_编译产物与运行库/后台ProC生成C/post/gz_post.c,Pro*C 预编译生成的 C,,45872
+delete,01_源码_最新/post/hk_gmcc.sql,,字节级重复副本,02_数据库/proc_business/hk_gmcc.sql,2710
+delete,01_源码_最新/post/hk_gmcc1.sql,,字节级重复副本,02_数据库/proc_business/hk_gmcc1.sql,2594
+move,01_源码_最新/post/hk_station.txt,90_历史归档/生产排障样本_含客户信息/post__hk_station.txt,生产排障样本，脱敏归档,,455
+delete,01_源码_最新/post/ins_sel.sql,,字节级重复副本,02_数据库/ddl/ins_sel.sql,82
+delete,01_源码_最新/post/inter.doc,,字节级重复副本,03_文档/inter.doc,79360
+delete,01_源码_最新/post/lauhwatest.sql,,字节级重复副本,02_数据库/queries/lauhwatest.sql,417
+delete,01_源码_最新/post/lgpost.sql,,字节级重复副本,02_数据库/ddl/lgpost.sql,4472
+move,01_源码_最新/post/lgpost.txt,99_编译产物与运行库/零字节空文件/post__lgpost.txt,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/post/mupp_c.log,99_编译产物与运行库/后台Unix可执行/post/mupp_c.log,日志/临时/二进制,,75040
+move,01_源码_最新/post/mupp_d.log,99_编译产物与运行库/后台Unix可执行/post/mupp_d.log,日志/临时/二进制,,35176
+move,01_源码_最新/post/name,99_编译产物与运行库/零字节空文件/post__name,0 字节空文件，保留文件名证据,,0
+delete,01_源码_最新/post/oldpost.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/oldpost.pc,25722
+move,01_源码_最新/post/on.lst,90_历史归档/生产排障样本_含客户信息/post__on.lst,生产排障样本，脱敏归档,,803
+delete,01_源码_最新/post/osetpost.sql,,字节级重复副本,90_历史归档/queue_variants/post_osetpost.sql,3882
+move,01_源码_最新/post/out1,90_历史归档/生产排障样本_含客户信息/post__out1,生产排障样本，脱敏归档,,78227
+move,01_源码_最新/post/pcctmp.cud,99_编译产物与运行库/后台Unix可执行/post/pcctmp.cud,日志/临时/二进制,,505
+delete,01_源码_最新/post/plmake,,与脱敏副本内容一致（仅凭据明文）,04_配置与部署/post/plmake,117
+delete,01_源码_最新/post/pl_sql_test.sql,,字节级重复副本,02_数据库/queries/pl_sql_test.sql,167
+delete,01_源码_最新/post/pony1.sql,,字节级重复副本,02_数据库/queries/pony1.sql,167
+move,01_源码_最新/post/post,99_编译产物与运行库/后台Unix可执行/post/post,Digital Unix 可执行文件/二进制,,4014080
+move,01_源码_最新/post/post.c,99_编译产物与运行库/后台ProC生成C/post/post.c,Pro*C 预编译生成的 C,,43664
+move,01_源码_最新/post/post.h,01_源码/backend/post/post.h,手写 Pro*C / 头文件,,5587
+delete,01_源码_最新/post/post.ini,,字节级重复副本,04_配置与部署/post/post.ini,550
+delete,01_源码_最新/post/post.in_,,字节级重复副本,90_历史归档/post_variants/post.in_,79
+move,01_源码_最新/post/post.new,99_编译产物与运行库/后台Unix可执行/post/post.new,Digital Unix 可执行文件/二进制,,25226
+move,01_源码_最新/post/post.new.c,99_编译产物与运行库/后台ProC生成C/post/post.new.c,Pro*C 预编译生成的 C,,18684
+move,01_源码_最新/post/post.pc,01_源码/backend/post/post.pc,手写 Pro*C / 头文件,,26552
+delete,01_源码_最新/post/post.pc.new,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/post.pc.new,19197
+move,01_源码_最新/post/post1.c,99_编译产物与运行库/后台ProC生成C/post/post1.c,Pro*C 预编译生成的 C,,40573
+delete,01_源码_最新/post/post1.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/post1.pc,25386
+move,01_源码_最新/post/post2.c,99_编译产物与运行库/后台ProC生成C/post/post2.c,Pro*C 预编译生成的 C,,48396
+delete,01_源码_最新/post/postbak.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/postbak.pc,19197
+delete,01_源码_最新/post/postnew.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/postnew.pc,19170
+delete,01_源码_最新/post/postout.sql,,字节级重复副本,90_历史归档/queue_variants/post_postout.sql,462
+delete,01_源码_最新/post/post_a.ini,,字节级重复副本,04_配置与部署/post/post_a.ini,48
+delete,01_源码_最新/post/post_b.ini,,字节级重复副本,04_配置与部署/post/post_b.ini,48
+delete,01_源码_最新/post/post_c.ini,,字节级重复副本,04_配置与部署/post/post_c.ini,48
+move,01_源码_最新/post/post_ctc,99_编译产物与运行库/后台Unix可执行/post/post_ctc,Digital Unix 可执行文件/二进制,,4022272
+move,01_源码_最新/post/post_ctc.c,99_编译产物与运行库/后台ProC生成C/post/post_ctc.c,Pro*C 预编译生成的 C,,46019
+move,01_源码_最新/post/post_ctc.h,01_源码/backend/post/post_ctc.h,手写 Pro*C / 头文件,,5586
+move,01_源码_最新/post/post_ctc.pc,01_源码/backend/post/post_ctc.pc,手写 Pro*C / 头文件,,29281
+move,01_源码_最新/post/post_dg.c,99_编译产物与运行库/后台ProC生成C/post/post_dg.c,Pro*C 预编译生成的 C,,43646
+move,01_源码_最新/post/post_dg.pc,01_源码/backend/post/post_dg.pc,手写 Pro*C / 头文件,,26529
+move,01_源码_最新/post/post_mupp,99_编译产物与运行库/后台Unix可执行/post/post_mupp,Digital Unix 可执行文件/二进制,,4153344
+move,01_源码_最新/post/post_mupp.c,99_编译产物与运行库/后台ProC生成C/post/post_mupp.c,Pro*C 预编译生成的 C,,78028
+move,01_源码_最新/post/post_mupp.h,01_源码/backend/post/post_mupp.h,手写 Pro*C / 头文件,,8069
+delete,01_源码_最新/post/post_mupp.ini,,与脱敏副本内容一致（仅凭据明文）,04_配置与部署/post/post_mupp.ini,209
+delete,01_源码_最新/post/post_mupp.ips,,字节级重复副本,04_配置与部署/post/post_mupp.ips,344
+move,01_源码_最新/post/post_mupp.o,99_编译产物与运行库/后台Unix可执行/post/post_mupp.o,日志/临时/二进制,,103152
+move,01_源码_最新/post/post_mupp.pc,01_源码/backend/post/post_mupp.pc,手写 Pro*C / 头文件,,56281
+delete,01_源码_最新/post/post_mupp.sql,,字节级重复副本,90_历史归档/queue_variants/post_post_mupp.sql,3862
+move,01_源码_最新/post/post_q,99_编译产物与运行库/后台Unix可执行/post/post_q,Digital Unix 可执行文件/二进制,,131072
+delete,01_源码_最新/post/post_str,,字节级重复副本,04_配置与部署/post/post_str,108
+delete,01_源码_最新/post/post_tran.sql,,字节级重复副本,90_历史归档/queue_variants/post_post_tran.sql,3704
+delete,01_源码_最新/post/post_tran_new.sql,,字节级重复副本,90_历史归档/queue_variants/post_post_tran_new.sql,3314
+delete,01_源码_最新/post/proc.mk,,与脱敏副本内容一致（仅凭据明文）,04_配置与部署/post/proc.mk,7137
+delete,01_源码_最新/post/proc.sql,,字节级重复副本,90_历史归档/queue_variants/post_proc.sql,1458
+move,01_源码_最新/post/que.h,01_源码/backend/post/que.h,手写 Pro*C / 头文件,,226
+move,01_源码_最新/post/que.x,01_源码/backend/post/que.x,手写 Pro*C / 头文件,,98
+move,01_源码_最新/post/que_clnt.c,99_编译产物与运行库/后台ProC生成C/post/que_clnt.c,Pro*C 预编译生成的 C,,477
+move,01_源码_最新/post/que_rpc,99_编译产物与运行库/后台Unix可执行/post/que_rpc,Digital Unix 可执行文件/二进制,,114688
+move,01_源码_最新/post/que_rpc.c,99_编译产物与运行库/后台ProC生成C/post/que_rpc.c,Pro*C 预编译生成的 C,,3055
+delete,01_源码_最新/post/recomp.sql,,字节级重复副本,02_数据库/queries/recomp.sql,326
+delete,01_源码_最新/post/remana.sql,,字节级重复副本,02_数据库/proc_business/remana.sql,3894
+delete,01_源码_最新/post/REM_ANA.SQL,,字节级重复副本,02_数据库/queries/REM_ANA.SQL,3869
+move,01_源码_最新/post/rem_ana.txt,99_编译产物与运行库/零字节空文件/post__rem_ana.txt,0 字节空文件，保留文件名证据,,0
+delete,01_源码_最新/post/retemp.sql,,字节级重复副本,02_数据库/queries/retemp.sql,19
+delete,01_源码_最新/post/robert.sql,,字节级重复副本,02_数据库/queries/robert.sql,521
+delete,01_源码_最新/post/s.sql,,字节级重复副本,02_数据库/queries/s.sql,2809
+move,01_源码_最新/post/scan.txt,90_历史归档/生产排障样本_含客户信息/post__scan.txt,生产排障样本，脱敏归档,,5898
+move,01_源码_最新/post/scan_dc.txt,90_历史归档/生产排障样本_含客户信息/post__scan_dc.txt,生产排障样本，脱敏归档,,655
+move,01_源码_最新/post/scan_dp.txt,90_历史归档/生产排障样本_含客户信息/post__scan_dp.txt,生产排障样本，脱敏归档,,1485
+delete,01_源码_最新/post/scan_gsm.sql,,字节级重复副本,02_数据库/queries/scan_gsm.sql,465
+move,01_源码_最新/post/scan_n.txt,90_历史归档/生产排障样本_含客户信息/post__scan_n.txt,生产排障样本，脱敏归档,,11353
+move,01_源码_最新/post/scr_mem.h,01_源码/backend/post/scr_mem.h,手写 Pro*C / 头文件,,237
+delete,01_源码_最新/post/server.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/server.pc,4276
+delete,01_源码_最新/post/set.sql,,字节级重复副本,02_数据库/ddl/set.sql,2215
+delete,01_源码_最新/post/setpost.sql,,字节级重复副本,90_历史归档/queue_variants/post_setpost.sql,9081
+delete,01_源码_最新/post/setpost2.sql,,字节级重复副本,90_历史归档/queue_variants/post_setpost2.sql,8124
+delete,01_源码_最新/post/set_post.sql,,字节级重复副本,90_历史归档/queue_variants/post_set_post.sql,3730
+delete,01_源码_最新/post/set_scan.sql,,字节级重复副本,02_数据库/ddl/set_scan.sql,2033
+delete,01_源码_最新/post/sever.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/sever.pc,3493
+delete,01_源码_最新/post/sms_post.sql,,字节级重复副本,02_数据库/proc_business/sms_post.sql,4806
+delete,01_源码_最新/post/sms_send.sql,,字节级重复副本,02_数据库/proc_business/sms_send.sql,841
+delete,01_源码_最新/post/sp_async.sql,,字节级重复副本,02_数据库/proc_business/sp_async.sql,29393
+delete,01_源码_最新/post/sp_async_bpgsm.sql,,字节级重复副本,02_数据库/proc_business/sp_async_bpgsm.sql,27078
+delete,01_源码_最新/post/sp_check.sql,,字节级重复副本,02_数据库/proc_business/sp_check.sql,5818
+delete,01_源码_最新/post/sp_postc.sql,,字节级重复副本,02_数据库/proc_business/sp_postc.sql,6158
+delete,01_源码_最新/post/sp_postd.sql,,字节级重复副本,02_数据库/proc_business/sp_postd.sql,3668
+delete,01_源码_最新/post/sp_postd_mupp.sql,,字节级重复副本,02_数据库/proc_business/sp_postd_mupp.sql,2494
+delete,01_源码_最新/post/sp_postm.sql,,字节级重复副本,02_数据库/proc_business/sp_postm.sql,10161
+delete,01_源码_最新/post/sp_postp.sql,,字节级重复副本,02_数据库/proc_business/sp_postp.sql,7177
+delete,01_源码_最新/post/sp_postp_long.sql,,字节级重复副本,02_数据库/proc_business/sp_postp_long.sql,5589
+delete,01_源码_最新/post/sp_postp_mupp.sql,,字节级重复副本,02_数据库/proc_business/sp_postp_mupp.sql,5563
+delete,01_源码_最新/post/sp_postr.sql,,字节级重复副本,02_数据库/proc_business/sp_postr.sql,3042
+delete,01_源码_最新/post/sp_postw.sql,,字节级重复副本,02_数据库/proc_business/sp_postw.sql,5280
+delete,01_源码_最新/post/sp_postw2.sql,,字节级重复副本,02_数据库/proc_business/sp_postw2.sql,4740
+delete,01_源码_最新/post/sp_postw_mupp.sql,,字节级重复副本,02_数据库/proc_business/sp_postw_mupp.sql,3888
+delete,01_源码_最新/post/sp_postw_silent.sql,,字节级重复副本,02_数据库/proc_business/sp_postw_silent.sql,5004
+delete,01_源码_最新/post/sp_postw_silent_nodel.sql,,字节级重复副本,02_数据库/proc_business/sp_postw_silent_nodel.sql,4790
+delete,01_源码_最新/post/sp_scan.sql,,字节级重复副本,02_数据库/proc_business/sp_scan.sql,4533
+delete,01_源码_最新/post/sp_scan_old.sql,,字节级重复副本,02_数据库/proc_business/sp_scan_old.sql,5096
+delete,01_源码_最新/post/sp_start_scan.sql,,字节级重复副本,02_数据库/proc_business/sp_start_scan.sql,3114
+delete,01_源码_最新/post/sp_stnid.sql,,字节级重复副本,02_数据库/proc_business/sp_stnid.sql,5072
+delete,01_源码_最新/post/sp_stntype.sql,,字节级重复副本,02_数据库/proc_business/sp_stntype.sql,869
+delete,01_源码_最新/post/sp_stock.sql,,字节级重复副本,02_数据库/proc_business/sp_stock.sql,2515
+delete,01_源码_最新/post/sp_temp.sql,,字节级重复副本,02_数据库/proc_business/sp_temp.sql,2641
+delete,01_源码_最新/post/sp_test.sql,,字节级重复副本,02_数据库/proc_business/sp_test.sql,408
+delete,01_源码_最新/post/src,,与脱敏副本内容一致（仅凭据明文）,03_文档/post_src_原始注释稿.txt,18655
+delete,01_源码_最新/post/szzls_testw.sql,,字节级重复副本,02_数据库/queries/szzls_testw.sql,194
+delete,01_源码_最新/post/t.sql,,字节级重复副本,02_数据库/ddl/t.sql,1570
+delete,01_源码_最新/post/t_cp.sql,,字节级重复副本,02_数据库/ddl/t_cp.sql,216
+delete,01_源码_最新/post/t_posttran.sql,,字节级重复副本,02_数据库/ddl/t_posttran.sql,315
+delete,01_源码_最新/rpc/act.ini,,字节级重复副本,04_配置与部署/rpc/act.ini,56
+delete,01_源码_最新/rpc/action.ini,,字节级重复副本,04_配置与部署/rpc/action.ini,182
+delete,01_源码_最新/rpc/add_rec.sql,,字节级重复副本,02_数据库/ddl/rpc_add_rec.sql,473
+delete,01_源码_最新/rpc/any.sql,,字节级重复副本,02_数据库/queries/rpc_any.sql,254
+move,01_源码_最新/rpc/back_proc.c,99_编译产物与运行库/后台ProC生成C/rpc/back_proc.c,Pro*C 预编译生成的 C,,23777
+move,01_源码_最新/rpc/back_proc.o,99_编译产物与运行库/后台Unix可执行/rpc/back_proc.o,日志/临时/二进制,,20672
+move,01_源码_最新/rpc/back_proc.pc,01_源码/backend/rpc/back_proc.pc,手写 Pro*C / 接口定义,,9077
+delete,01_源码_最新/rpc/btserver.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/rpc_backups/server.pc.0908,8429
+move,01_源码_最新/rpc/bt_data.h,01_源码/backend/rpc/bt_data.h,手写 Pro*C / 接口定义,,564
+move,01_源码_最新/rpc/bt_server.c,99_编译产物与运行库/后台ProC生成C/rpc/bt_server.c,Pro*C 预编译生成的 C,,20141
+move,01_源码_最新/rpc/bt_server.o,99_编译产物与运行库/后台Unix可执行/rpc/bt_server.o,日志/临时/二进制,,22872
+move,01_源码_最新/rpc/bt_server.pc,01_源码/backend/rpc/bt_server.pc,手写 Pro*C / 接口定义,,8309
+move,01_源码_最新/rpc/bt_svc.c,99_编译产物与运行库/后台ProC生成C/rpc/bt_svc.c,Pro*C 预编译生成的 C,,20058
+move,01_源码_最新/rpc/bt_svc.o,99_编译产物与运行库/后台Unix可执行/rpc/bt_svc.o,日志/临时/二进制,,22376
+move,01_源码_最新/rpc/bt_svr.pc,01_源码/backend/rpc/bt_svr.pc,手写 Pro*C / 接口定义,,8309
+delete,01_源码_最新/rpc/call_loc.sql,,字节级重复副本,02_数据库/queries/rpc_call_loc.sql,215
+delete,01_源码_最新/rpc/call_sz.sql,,字节级重复副本,02_数据库/queries/rpc_call_sz.sql,559
+delete,01_源码_最新/rpc/call_sz1.sql,,字节级重复副本,02_数据库/queries/rpc_call_sz1.sql,274
+move,01_源码_最新/rpc/clnt.c,01_源码/backend/rpc/clnt.c,手写 Pro*C / 接口定义,,627
+move,01_源码_最新/rpc/clnt.o,99_编译产物与运行库/后台Unix可执行/rpc/clnt.o,日志/临时/二进制,,2648
+delete,01_源码_最新/rpc/cre_post.sql,,字节级重复副本,90_历史归档/queue_variants/post_cre_post.sql,1762
+delete,01_源码_最新/rpc/cre_post2.sql,,字节级重复副本,90_历史归档/queue_variants/post_cre_post2.sql,1890
+delete,01_源码_最新/rpc/cre_proc.sql,,字节级重复副本,90_历史归档/queue_variants/post_cre_post2.sql,1890
+delete,01_源码_最新/rpc/cus_rec.sql,,字节级重复副本,02_数据库/queries/rpc_cus_rec.sql,182
+delete,01_源码_最新/rpc/c_post.sql,,字节级重复副本,90_历史归档/queue_variants/post_c_post.sql,1538
+delete,01_源码_最新/rpc/c_post2.sql,,字节级重复副本,90_历史归档/queue_variants/post_c_post2.sql,1466
+move,01_源码_最新/rpc/data.h,01_源码/backend/rpc/data.h,手写 Pro*C / 接口定义,,564
+move,01_源码_最新/rpc/data.x,01_源码/backend/rpc/data.x,手写 Pro*C / 接口定义,,285
+move,01_源码_最新/rpc/data_cln.c,99_编译产物与运行库/后台ProC生成C/rpc/data_cln.c,Pro*C 预编译生成的 C,,2028
+move,01_源码_最新/rpc/data_clnt.c,99_编译产物与运行库/后台ProC生成C/rpc/data_clnt.c,Pro*C 预编译生成的 C,,2031
+move,01_源码_最新/rpc/data_clnt.o,99_编译产物与运行库/后台Unix可执行/rpc/data_clnt.o,日志/临时/二进制,,4664
+move,01_源码_最新/rpc/data_svc.c,99_编译产物与运行库/后台ProC生成C/rpc/data_svc.c,Pro*C 预编译生成的 C,,2706
+delete,01_源码_最新/rpc/disp.sql,,字节级重复副本,02_数据库/queries/rpc_disp.sql,95
+move,01_源码_最新/rpc/fread.c,01_源码/backend/rpc/fread.c,手写 Pro*C / 接口定义,,506
+move,01_源码_最新/rpc/hello.log,99_编译产物与运行库/后台Unix可执行/rpc/hello.log,日志/临时/二进制,,569
+delete,01_源码_最新/rpc/hk_scan.sql,,字节级重复副本,02_数据库/queries/rpc_hk_scan.sql,1148
+delete,01_源码_最新/rpc/inter.doc,,字节级重复副本,03_文档/inter.doc,79360
+delete,01_源码_最新/rpc/jonson.sql,,字节级重复副本,02_数据库/queries/rpc_jonson.sql,73
+delete,01_源码_最新/rpc/osetpost.sql,,字节级重复副本,90_历史归档/queue_variants/post_osetpost.sql,3882
+move,01_源码_最新/rpc/pcctmp.cud,99_编译产物与运行库/后台Unix可执行/rpc/pcctmp.cud,日志/临时/二进制,,382
+delete,01_源码_最新/rpc/proc.mk,,与脱敏副本内容一致（仅凭据明文）,04_配置与部署/rpc/proc.mk,7146
+delete,01_源码_最新/rpc/proc.sql,,字节级重复副本,90_历史归档/queue_variants/post_proc.sql,1458
+move,01_源码_最新/rpc/run_sql.c,99_编译产物与运行库/后台ProC生成C/rpc/run_sql.c,Pro*C 预编译生成的 C,,7838
+move,01_源码_最新/rpc/run_sql.log,99_编译产物与运行库/后台Unix可执行/rpc/run_sql.log,日志/临时/二进制,,188
+move,01_源码_最新/rpc/run_sql.o,99_编译产物与运行库/后台Unix可执行/rpc/run_sql.o,日志/临时/二进制,,9040
+move,01_源码_最新/rpc/run_sql.pc,01_源码/backend/rpc/run_sql.pc,手写 Pro*C / 接口定义,,2815
+move,01_源码_最新/rpc/server.c,99_编译产物与运行库/后台ProC生成C/rpc/server.c,Pro*C 预编译生成的 C,,22648
+move,01_源码_最新/rpc/server.o,99_编译产物与运行库/后台Unix可执行/rpc/server.o,日志/临时/二进制,,24128
+move,01_源码_最新/rpc/server.pc,01_源码/backend/rpc/server.pc,手写 Pro*C / 接口定义,,8896
+delete,01_源码_最新/rpc/server.pc.0223,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/rpc_backups/server.pc.0223,8347
+delete,01_源码_最新/rpc/server.pc.0807,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/rpc_backups/server.pc.0807,7790
+delete,01_源码_最新/rpc/server.pc.0908,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/rpc_backups/server.pc.0908,8429
+delete,01_源码_最新/rpc/set.sql,,字节级重复副本,02_数据库/ddl/rpc_set.sql,3648
+delete,01_源码_最新/rpc/setpost.sql,,字节级重复副本,90_历史归档/queue_variants/rpc_setpost.sql,3653
+delete,01_源码_最新/rpc/setpost2.sql,,字节级重复副本,90_历史归档/queue_variants/rpc_setpost2.sql,3606
+delete,01_源码_最新/rpc/set_cus.sql,,字节级重复副本,02_数据库/ddl/rpc_set_cus.sql,2193
+delete,01_源码_最新/rpc/set_dum.sql,,字节级重复副本,02_数据库/ddl/rpc_set_dum.sql,985
+delete,01_源码_最新/rpc/set_old.sql,,字节级重复副本,02_数据库/ddl/rpc_set_old.sql,1344
+delete,01_源码_最新/rpc/sever.pc,,与脱敏副本内容一致（仅凭据明文）,90_历史归档/post_variants/sever.pc,3493
+delete,01_源码_最新/rpc/sz_pro.sql,,字节级重复副本,02_数据库/queries/rpc_sz_pro.sql,355
+move,01_源码_最新/rpc/temp.out,99_编译产物与运行库/后台Unix可执行/rpc/temp.out,日志/临时/二进制,,7
+delete,01_源码_最新/rpc/temp.sql,,字节级重复副本,02_数据库/queries/rpc_temp.sql,136
+delete,01_源码_最新/rpc/test.sql,,字节级重复副本,02_数据库/queries/rpc_test.sql,212
+delete,01_源码_最新/rpc/test1.sql,,字节级重复副本,02_数据库/queries/rpc_test1.sql,166
+delete,01_源码_最新/rpc/test2.sql,,字节级重复副本,02_数据库/queries/rpc_test2.sql,392
+delete,01_源码_最新/rpc/testbt.sql,,字节级重复副本,02_数据库/queries/rpc_testbt.sql,151
+delete,01_源码_最新/rpc/test_lock.sql,,字节级重复副本,02_数据库/queries/rpc_test_lock.sql,92
+delete,01_源码_最新/rpc/test_rpc.sql,,字节级重复副本,02_数据库/queries/rpc_test_rpc.sql,192
+move,01_源码_最新/rpc/timer.c,01_源码/backend/rpc/timer.c,手写 Pro*C / 接口定义,,3805
+move,01_源码_最新/rpc/tmpaanEza.cod,99_编译产物与运行库/零字节空文件/rpc__tmpaanEza.cod,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/rpc/tmpaanEza.cud,99_编译产物与运行库/零字节空文件/rpc__tmpaanEza.cud,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/rpc/tmpaauega.cod,99_编译产物与运行库/零字节空文件/rpc__tmpaauega.cod,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/rpc/tmpaauega.cud,99_编译产物与运行库/零字节空文件/rpc__tmpaauega.cud,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/rpc/tmpaavBba.cod,99_编译产物与运行库/零字节空文件/rpc__tmpaavBba.cod,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/rpc/tmpaavBba.cud,99_编译产物与运行库/零字节空文件/rpc__tmpaavBba.cud,0 字节空文件，保留文件名证据,,0
+move,01_源码_最新/rpc/v_server.pc,01_源码/backend/rpc/v_server.pc,手写 Pro*C / 接口定义,,7746
+delete,01_源码_最新/sales/ACNTXT.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ACNTXT.PBL,7680
+move,01_源码_最新/sales/admgsm.exe,99_编译产物与运行库/前端PB编译产物/sales_legacy/admgsm.exe,PB 编译产物/运行库,,1873248
+move,01_源码_最新/sales/admgsm1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admgsm1.pbd,PB 编译产物/运行库,,98304
+delete,01_源码_最新/sales/ADMGSM1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMGSM1.PBL,168960
+move,01_源码_最新/sales/admgsm2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admgsm2.pbd,PB 编译产物/运行库,,214528
+delete,01_源码_最新/sales/ADMGSM2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMGSM2.PBL,315392
+move,01_源码_最新/sales/admgsm3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admgsm3.pbd,PB 编译产物/运行库,,299008
+delete,01_源码_最新/sales/ADMGSM3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMGSM3.PBL,346112
+move,01_源码_最新/sales/admgsm4.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admgsm4.pbd,PB 编译产物/运行库,,288256
+delete,01_源码_最新/sales/ADMGSM4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMGSM4.PBL,453632
+move,01_源码_最新/sales/admgsm5.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admgsm5.pbd,PB 编译产物/运行库,,88576
+delete,01_源码_最新/sales/ADMGSM5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMGSM5.PBL,140288
+move,01_源码_最新/sales/admgsm6.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admgsm6.pbd,PB 编译产物/运行库,,258560
+delete,01_源码_最新/sales/ADMGSM6.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMGSM6.PBL,435712
+move,01_源码_最新/sales/ADMIN.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN.EXE,PB 编译产物/运行库,,16224
+move,01_源码_最新/sales/admin.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admin.pbd,PB 编译产物/运行库,,7680
+delete,01_源码_最新/sales/ADMIN.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN.PBL,11264
+move,01_源码_最新/sales/admin1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admin1.pbd,PB 编译产物/运行库,,228864
+delete,01_源码_最新/sales/ADMIN1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN1.PBL,262656
+move,01_源码_最新/sales/admin10.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admin10.pbd,PB 编译产物/运行库,,623104
+delete,01_源码_最新/sales/ADMIN10.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN10.PBL,1079296
+move,01_源码_最新/sales/admin11.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admin11.pbd,PB 编译产物/运行库,,283136
+delete,01_源码_最新/sales/ADMIN11.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN11.PBL,434176
+move,01_源码_最新/sales/ADMIN12.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN12.PBD,PB 编译产物/运行库,,4096
+delete,01_源码_最新/sales/ADMIN12.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN12.PBL,4096
+move,01_源码_最新/sales/ADMIN13.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN13.PBD,PB 编译产物/运行库,,373248
+delete,01_源码_最新/sales/ADMIN13.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN13.PBL,543232
+move,01_源码_最新/sales/ADMIN14.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN14.PBD,PB 编译产物/运行库,,420352
+delete,01_源码_最新/sales/ADMIN14.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN14.PBL,650752
+move,01_源码_最新/sales/ADMIN2.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN2.PBD,PB 编译产物/运行库,,251392
+delete,01_源码_最新/sales/ADMIN2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN2.PBL,398336
+move,01_源码_最新/sales/admin3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admin3.pbd,PB 编译产物/运行库,,1023488
+delete,01_源码_最新/sales/ADMIN3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN3.PBL,1351168
+move,01_源码_最新/sales/admin3a.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admin3a.pbd,PB 编译产物/运行库,,333312
+delete,01_源码_最新/sales/ADMIN3A.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN3A.PBL,501248
+move,01_源码_最新/sales/ADMIN4.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN4.PBD,PB 编译产物/运行库,,139776
+delete,01_源码_最新/sales/ADMIN4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN4.PBL,215552
+move,01_源码_最新/sales/ADMIN5.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN5.PBD,PB 编译产物/运行库,,147968
+delete,01_源码_最新/sales/ADMIN5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN5.PBL,217600
+move,01_源码_最新/sales/ADMIN6.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN6.PBD,PB 编译产物/运行库,,242688
+delete,01_源码_最新/sales/ADMIN6.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN6.PBL,434176
+move,01_源码_最新/sales/admin7.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/admin7.pbd,PB 编译产物/运行库,,467968
+delete,01_源码_最新/sales/ADMIN7.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN7.PBL,706560
+move,01_源码_最新/sales/ADMIN8.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN8.PBD,PB 编译产物/运行库,,39424
+delete,01_源码_最新/sales/ADMIN8.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN8.PBL,57344
+move,01_源码_最新/sales/ADMIN9.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ADMIN9.PBD,PB 编译产物/运行库,,44544
+delete,01_源码_最新/sales/ADMIN9.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ADMIN9.PBL,60928
+delete,01_源码_最新/sales/AUTOEXEC.BAT,,字节级重复副本,04_配置与部署/frontend/sales/AUTOEXEC.BAT,78
+move,01_源码_最新/sales/autopay.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/autopay.pbd,PB 编译产物/运行库,,318976
+delete,01_源码_最新/sales/AUTOPAY.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/AUTOPAY.PBL,480256
+delete,01_源码_最新/sales/BACKUP.BAT,,字节级重复副本,04_配置与部署/frontend/sales/BACKUP.BAT,200
+move,01_源码_最新/sales/BATCALL.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/BATCALL.EXE,PB 编译产物/运行库,,9568
+move,01_源码_最新/sales/BATCALL.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/BATCALL.PBD,PB 编译产物/运行库,,17408
+delete,01_源码_最新/sales/BATCALL.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BATCALL.PBL,26112
+delete,01_源码_最新/sales/BMS.INI,,字节级重复副本,04_配置与部署/frontend/sales/BMS.INI,666
+delete,01_源码_最新/sales/BMSBAT.BAT,,字节级重复副本,04_配置与部署/frontend/sales/BMSBAT.BAT,38
+delete,01_源码_最新/sales/bmsfina.pbl,,字节级重复副本,90_历史归档/sales_legacy_pbl/bmsfina.pbl,192000
+move,01_源码_最新/sales/bmsfunc.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bmsfunc.pbd,PB 编译产物/运行库,,183296
+delete,01_源码_最新/sales/BMSFUNC.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMSFUNC.PBL,267264
+move,01_源码_最新/sales/BMSUP.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/BMSUP.EXE,PB 编译产物/运行库,,234132
+move,01_源码_最新/sales/BMS_17.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/BMS_17.PBD,PB 编译产物/运行库,,267776
+move,01_源码_最新/sales/BMS_18.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/BMS_18.PBD,PB 编译产物/运行库,,307712
+move,01_源码_最新/sales/BMS_6.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/BMS_6.PBD,PB 编译产物/运行库,,452608
+move,01_源码_最新/sales/bms_acc.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_acc.pbd,PB 编译产物/运行库,,707584
+delete,01_源码_最新/sales/BMS_ACC.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_ACC.PBL,1144320
+move,01_源码_最新/sales/bms_cs.exe,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_cs.exe,PB 编译产物/运行库,,10080
+move,01_源码_最新/sales/bms_gsm.exe,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_gsm.exe,PB 编译产物/运行库,,3016032
+delete,01_源码_最新/sales/bms_gsm.pbl,,字节级重复副本,90_历史归档/sales_legacy_pbl/bms_gsm.pbl,610304
+move,01_源码_最新/sales/bms_s.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s.pbd,PB 编译产物/运行库,,336384
+delete,01_源码_最新/sales/BMS_S.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S.PBL,524800
+move,01_源码_最新/sales/bms_s0.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s0.pbd,PB 编译产物/运行库,,652288
+delete,01_源码_最新/sales/BMS_S0.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S0.PBL,1143808
+move,01_源码_最新/sales/bms_s1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s1.pbd,PB 编译产物/运行库,,674816
+delete,01_源码_最新/sales/BMS_S1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S1.PBL,1012224
+move,01_源码_最新/sales/bms_s10.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s10.pbd,PB 编译产物/运行库,,330752
+delete,01_源码_最新/sales/BMS_S10.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S10.PBL,494080
+move,01_源码_最新/sales/bms_s11.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s11.pbd,PB 编译产物/运行库,,704000
+delete,01_源码_最新/sales/BMS_S11.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S11.PBL,792576
+move,01_源码_最新/sales/bms_s12.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s12.pbd,PB 编译产物/运行库,,233472
+delete,01_源码_最新/sales/BMS_S12.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S12.PBL,357888
+move,01_源码_最新/sales/bms_s13.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s13.pbd,PB 编译产物/运行库,,860672
+delete,01_源码_最新/sales/BMS_S13.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S13.PBL,976896
+move,01_源码_最新/sales/bms_s14.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s14.pbd,PB 编译产物/运行库,,587776
+delete,01_源码_最新/sales/BMS_S14.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S14.PBL,639488
+move,01_源码_最新/sales/bms_s15.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s15.pbd,PB 编译产物/运行库,,453632
+delete,01_源码_最新/sales/BMS_S15.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S15.PBL,673280
+move,01_源码_最新/sales/bms_s16.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s16.pbd,PB 编译产物/运行库,,438784
+delete,01_源码_最新/sales/BMS_S16.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S16.PBL,664064
+move,01_源码_最新/sales/bms_s17.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s17.pbd,PB 编译产物/运行库,,264192
+delete,01_源码_最新/sales/BMS_S17.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S17.PBL,396288
+move,01_源码_最新/sales/bms_s18.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s18.pbd,PB 编译产物/运行库,,355840
+delete,01_源码_最新/sales/BMS_S18.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S18.PBL,522752
+move,01_源码_最新/sales/bms_s19.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s19.pbd,PB 编译产物/运行库,,367616
+delete,01_源码_最新/sales/BMS_S19.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S19.PBL,577024
+move,01_源码_最新/sales/bms_s2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s2.pbd,PB 编译产物/运行库,,367616
+delete,01_源码_最新/sales/BMS_S2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S2.PBL,554496
+move,01_源码_最新/sales/bms_s20.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s20.pbd,PB 编译产物/运行库,,307712
+delete,01_源码_最新/sales/BMS_S20.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S20.PBL,311808
+move,01_源码_最新/sales/bms_s21.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s21.pbd,PB 编译产物/运行库,,251904
+delete,01_源码_最新/sales/BMS_S21.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S21.PBL,355328
+move,01_源码_最新/sales/bms_s3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s3.pbd,PB 编译产物/运行库,,472576
+delete,01_源码_最新/sales/BMS_S3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S3.PBL,759808
+move,01_源码_最新/sales/bms_s4.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s4.pbd,PB 编译产物/运行库,,236544
+delete,01_源码_最新/sales/BMS_S4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S4.PBL,322560
+move,01_源码_最新/sales/bms_s5.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s5.pbd,PB 编译产物/运行库,,945664
+delete,01_源码_最新/sales/BMS_S5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S5.PBL,1384960
+move,01_源码_最新/sales/bms_s6.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s6.pbd,PB 编译产物/运行库,,292352
+delete,01_源码_最新/sales/BMS_S6.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S6.PBL,451072
+move,01_源码_最新/sales/bms_s7.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s7.pbd,PB 编译产物/运行库,,353280
+delete,01_源码_最新/sales/BMS_S7.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S7.PBL,526336
+move,01_源码_最新/sales/bms_s8.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s8.pbd,PB 编译产物/运行库,,484864
+delete,01_源码_最新/sales/BMS_S8.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S8.PBL,727552
+move,01_源码_最新/sales/bms_s9.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_s9.pbd,PB 编译产物/运行库,,361472
+delete,01_源码_最新/sales/BMS_S9.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/BMS_S9.PBL,460288
+move,01_源码_最新/sales/bms_sale.exe,99_编译产物与运行库/前端PB编译产物/sales_legacy/bms_sale.exe,PB 编译产物/运行库,,14176
+move,01_源码_最新/sales/CAP.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/CAP.PBD,PB 编译产物/运行库,,106496
+delete,01_源码_最新/sales/CAP.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CAP.PBL,222208
+move,01_源码_最新/sales/CAPCODE.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/CAPCODE.EXE,PB 编译产物/运行库,,9568
+delete,01_源码_最新/sales/CHECKVS.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CHECKVS.PBL,41472
+move,01_源码_最新/sales/CLUB.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/CLUB.EXE,PB 编译产物/运行库,,532832
+delete,01_源码_最新/sales/CLUB.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CLUB.PBL,142848
+move,01_源码_最新/sales/CLUB_1.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/CLUB_1.PBD,PB 编译产物/运行库,,69632
+delete,01_源码_最新/sales/CLUB_1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CLUB_1.PBL,114176
+move,01_源码_最新/sales/CLUB_INF.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/CLUB_INF.EXE,PB 编译产物/运行库,,532832
+move,01_源码_最新/sales/CS.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/CS.EXE,PB 编译产物/运行库,,11616
+move,01_源码_最新/sales/CS.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/CS.PBD,PB 编译产物/运行库,,156160
+delete,01_源码_最新/sales/CS.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CS.PBL,227840
+move,01_源码_最新/sales/cs_s1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/cs_s1.pbd,PB 编译产物/运行库,,337920
+delete,01_源码_最新/sales/CS_S1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CS_S1.PBL,524800
+move,01_源码_最新/sales/cs_s2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/cs_s2.pbd,PB 编译产物/运行库,,275456
+delete,01_源码_最新/sales/CS_S2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CS_S2.PBL,449024
+move,01_源码_最新/sales/cs_s3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/cs_s3.pbd,PB 编译产物/运行库,,389632
+delete,01_源码_最新/sales/CS_S3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CS_S3.PBL,603136
+move,01_源码_最新/sales/cs_s4.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/cs_s4.pbd,PB 编译产物/运行库,,248832
+delete,01_源码_最新/sales/CS_S4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CS_S4.PBL,420864
+move,01_源码_最新/sales/cs_s5.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/cs_s5.pbd,PB 编译产物/运行库,,221184
+delete,01_源码_最新/sales/CS_S5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/CS_S5.PBL,372224
+move,01_源码_最新/sales/dddw.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/dddw.pbd,PB 编译产物/运行库,,287232
+delete,01_源码_最新/sales/DDDW.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DDDW.PBL,481792
+move,01_源码_最新/sales/dig_1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/dig_1.pbd,PB 编译产物/运行库,,394752
+delete,01_源码_最新/sales/DIG_1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DIG_1.PBL,2077184
+delete,01_源码_最新/sales/DIG_1BAK.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DIG_1BAK.PBL,712192
+move,01_源码_最新/sales/DIG_ADM.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/DIG_ADM.PBD,PB 编译产物/运行库,,49664
+delete,01_源码_最新/sales/DIG_ADM.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DIG_ADM.PBL,73216
+move,01_源码_最新/sales/DIG_AGEN.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/DIG_AGEN.EXE,PB 编译产物/运行库,,9568
+move,01_源码_最新/sales/DMS.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/DMS.EXE,PB 编译产物/运行库,,10080
+move,01_源码_最新/sales/DMS_1.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/DMS_1.PBD,PB 编译产物/运行库,,432640
+delete,01_源码_最新/sales/DMS_1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DMS_1.PBL,712704
+move,01_源码_最新/sales/DMS_2.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/DMS_2.PBD,PB 编译产物/运行库,,549376
+delete,01_源码_最新/sales/DMS_2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DMS_2.PBL,855040
+move,01_源码_最新/sales/DMS_3.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/DMS_3.PBD,PB 编译产物/运行库,,146944
+delete,01_源码_最新/sales/DMS_3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DMS_3.PBL,259584
+move,01_源码_最新/sales/DMS_ADM.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/DMS_ADM.EXE,PB 编译产物/运行库,,10080
+move,01_源码_最新/sales/DMS_ADM.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/DMS_ADM.PBD,PB 编译产物/运行库,,48128
+delete,01_源码_最新/sales/DMS_ADM.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/DMS_ADM.PBL,71680
+delete,01_源码_最新/sales/DOSPRMPT.BAT,,字节级重复副本,04_配置与部署/frontend/gsm/DOSPRMPT.BAT,29
+move,01_源码_最新/sales/EIS.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/EIS.EXE,PB 编译产物/运行库,,863072
+move,01_源码_最新/sales/EIS.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/EIS.PBD,PB 编译产物/运行库,,135680
+delete,01_源码_最新/sales/EIS.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EIS.PBL,192000
+move,01_源码_最新/sales/EIS_1.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/EIS_1.PBD,PB 编译产物/运行库,,4096
+delete,01_源码_最新/sales/EIS_1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EIS_1.PBL,4096
+move,01_源码_最新/sales/EPS.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/EPS.EXE,PB 编译产物/运行库,,11616
+move,01_源码_最新/sales/EPS.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/EPS.PBD,PB 编译产物/运行库,,175104
+delete,01_源码_最新/sales/EPS.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EPS.PBL,258560
+move,01_源码_最新/sales/EPS_S1.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/EPS_S1.PBD,PB 编译产物/运行库,,526336
+delete,01_源码_最新/sales/EPS_S1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EPS_S1.PBL,858624
+move,01_源码_最新/sales/EPS_S2.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/EPS_S2.PBD,PB 编译产物/运行库,,267264
+delete,01_源码_最新/sales/EPS_S2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EPS_S2.PBL,410624
+move,01_源码_最新/sales/eps_s3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/eps_s3.pbd,PB 编译产物/运行库,,295936
+delete,01_源码_最新/sales/EPS_S3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EPS_S3.PBL,476672
+move,01_源码_最新/sales/eps_s4.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/eps_s4.pbd,PB 编译产物/运行库,,544768
+delete,01_源码_最新/sales/EPS_S4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EPS_S4.PBL,882176
+move,01_源码_最新/sales/eps_s5.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/eps_s5.pbd,PB 编译产物/运行库,,243200
+delete,01_源码_最新/sales/EPS_S5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/EPS_S5.PBL,366080
+move,01_源码_最新/sales/gsm.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm.pbd,PB 编译产物/运行库,,1226752
+delete,01_源码_最新/sales/GSM.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM.PBL,1979392
+move,01_源码_最新/sales/gsmsto.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsmsto.pbd,PB 编译产物/运行库,,868352
+delete,01_源码_最新/sales/GSMSTO.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSMSTO.PBL,1320448
+move,01_源码_最新/sales/gsmsto1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsmsto1.pbd,PB 编译产物/运行库,,768000
+delete,01_源码_最新/sales/GSMSTO1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSMSTO1.PBL,1269760
+move,01_源码_最新/sales/gsm_1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_1.pbd,PB 编译产物/运行库,,1227264
+delete,01_源码_最新/sales/GSM_1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_1.PBL,2153472
+move,01_源码_最新/sales/gsm_2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_2.pbd,PB 编译产物/运行库,,396800
+delete,01_源码_最新/sales/GSM_2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_2.PBL,630784
+move,01_源码_最新/sales/gsm_3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_3.pbd,PB 编译产物/运行库,,519168
+delete,01_源码_最新/sales/GSM_3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_3.PBL,793600
+move,01_源码_最新/sales/gsm_4.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_4.pbd,PB 编译产物/运行库,,363520
+delete,01_源码_最新/sales/GSM_4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_4.PBL,705536
+move,01_源码_最新/sales/gsm_5.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_5.pbd,PB 编译产物/运行库,,774144
+delete,01_源码_最新/sales/GSM_5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_5.PBL,1004032
+move,01_源码_最新/sales/GSM_BUSI.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/GSM_BUSI.EXE,PB 编译产物/运行库,,11616
+move,01_源码_最新/sales/gsm_buss.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_buss.pbd,PB 编译产物/运行库,,147968
+delete,01_源码_最新/sales/GSM_BUSS.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_BUSS.PBL,218112
+move,01_源码_最新/sales/GSM_CS.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/GSM_CS.EXE,PB 编译产物/运行库,,13664
+move,01_源码_最新/sales/gsm_cs.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs.pbd,PB 编译产物/运行库,,243712
+delete,01_源码_最新/sales/GSM_CS.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS.PBL,340480
+move,01_源码_最新/sales/gsm_cs1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs1.pbd,PB 编译产物/运行库,,348160
+delete,01_源码_最新/sales/GSM_CS1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS1.PBL,795136
+move,01_源码_最新/sales/gsm_cs2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs2.pbd,PB 编译产物/运行库,,69632
+delete,01_源码_最新/sales/GSM_CS2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS2.PBL,101888
+move,01_源码_最新/sales/gsm_cs3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs3.pbd,PB 编译产物/运行库,,561664
+delete,01_源码_最新/sales/GSM_CS3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS3.PBL,892416
+move,01_源码_最新/sales/gsm_cs4.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs4.pbd,PB 编译产物/运行库,,34816
+delete,01_源码_最新/sales/GSM_CS4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS4.PBL,50688
+move,01_源码_最新/sales/gsm_cs5.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs5.pbd,PB 编译产物/运行库,,457216
+delete,01_源码_最新/sales/GSM_CS5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS5.PBL,2733056
+move,01_源码_最新/sales/gsm_cs6.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs6.pbd,PB 编译产物/运行库,,340992
+delete,01_源码_最新/sales/GSM_CS6.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS6.PBL,636416
+move,01_源码_最新/sales/gsm_cs7.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs7.pbd,PB 编译产物/运行库,,251904
+delete,01_源码_最新/sales/GSM_CS7.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS7.PBL,469504
+move,01_源码_最新/sales/gsm_cs8.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_cs8.pbd,PB 编译产物/运行库,,253440
+delete,01_源码_最新/sales/GSM_CS8.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_CS8.PBL,711680
+move,01_源码_最新/sales/gsm_prn.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_prn.pbd,PB 编译产物/运行库,,425984
+delete,01_源码_最新/sales/GSM_PRN.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_PRN.PBL,668160
+move,01_源码_最新/sales/gsm_rep.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_rep.pbd,PB 编译产物/运行库,,385536
+delete,01_源码_最新/sales/GSM_REP.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_REP.PBL,598528
+move,01_源码_最新/sales/gsm_rep1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_rep1.pbd,PB 编译产物/运行库,,770560
+delete,01_源码_最新/sales/GSM_REP1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_REP1.PBL,1238016
+move,01_源码_最新/sales/gsm_set.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_set.pbd,PB 编译产物/运行库,,402944
+delete,01_源码_最新/sales/GSM_SET.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_SET.PBL,635392
+move,01_源码_最新/sales/GSM_SETT.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/GSM_SETT.EXE,PB 编译产物/运行库,,10592
+move,01_源码_最新/sales/gsm_sett.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/gsm_sett.pbd,PB 编译产物/运行库,,122368
+delete,01_源码_最新/sales/GSM_SETT.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/GSM_SETT.PBL,202752
+delete,01_源码_最新/sales/G_EXCEL.BAT,,字节级重复副本,04_配置与部署/frontend/sales/G_EXCEL.BAT,67
+move,01_源码_最新/sales/G_REP1.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/G_REP1.PBD,PB 编译产物/运行库,,676864
+delete,01_源码_最新/sales/G_REP1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/G_REP1.PBL,1518592
+move,01_源码_最新/sales/G_REPORT.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/G_REPORT.EXE,PB 编译产物/运行库,,10592
+move,01_源码_最新/sales/G_REPORT.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/G_REPORT.PBD,PB 编译产物/运行库,,92672
+delete,01_源码_最新/sales/G_REPORT.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/G_REPORT.PBL,134144
+move,01_源码_最新/sales/g_sim.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/g_sim.pbd,PB 编译产物/运行库,,625152
+delete,01_源码_最新/sales/G_SIM.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/G_SIM.PBL,1038336
+move,01_源码_最新/sales/invoice.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/invoice.pbd,PB 编译产物/运行库,,589824
+delete,01_源码_最新/sales/INVOICE.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/INVOICE.PBL,888320
+move,01_源码_最新/sales/IOD.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/IOD.EXE,PB 编译产物/运行库,,100704
+delete,01_源码_最新/sales/NEW_DATA.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/NEW_DATA.PBL,103936
+move,01_源码_最新/sales/post.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/post.pbd,PB 编译产物/运行库,,61440
+delete,01_源码_最新/sales/POST.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/POST.PBL,93696
+move,01_源码_最新/sales/print.exe,99_编译产物与运行库/前端PB编译产物/sales_legacy/print.exe,PB 编译产物/运行库,,159826
+delete,01_源码_最新/sales/print.ini,,字节级重复副本,04_配置与部署/frontend/sales/print.ini,95
+delete,01_源码_最新/sales/PRINT_NO.BAT,,字节级重复副本,04_配置与部署/frontend/sales/PRINT_NO.BAT,33
+move,01_源码_最新/sales/PRIZE.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/PRIZE.EXE,PB 编译产物/运行库,,67424
+delete,01_源码_最新/sales/PRIZE.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/PRIZE.PBL,90112
+move,01_源码_最新/sales/PRNINV.TXT,90_历史归档/生产排障样本_含客户信息/sales__PRNINV.TXT,生产排障样本，脱敏归档,,937
+move,01_源码_最新/sales/REGOCX32.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/REGOCX32.EXE,PB 编译产物/运行库,,12288
+move,01_源码_最新/sales/rent_s1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/rent_s1.pbd,PB 编译产物/运行库,,145920
+delete,01_源码_最新/sales/RENT_S1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/RENT_S1.PBL,226816
+move,01_源码_最新/sales/RENT_S2.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/RENT_S2.PBD,PB 编译产物/运行库,,888320
+delete,01_源码_最新/sales/RENT_S2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/RENT_S2.PBL,1342976
+move,01_源码_最新/sales/RENT_S3.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/RENT_S3.PBD,PB 编译产物/运行库,,346624
+delete,01_源码_最新/sales/RENT_S3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/RENT_S3.PBL,529408
+move,01_源码_最新/sales/RENT_S4.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/RENT_S4.PBD,PB 编译产物/运行库,,154112
+delete,01_源码_最新/sales/RENT_S4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/RENT_S4.PBL,242688
+move,01_源码_最新/sales/rent_sal.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/rent_sal.pbd,PB 编译产物/运行库,,626176
+delete,01_源码_最新/sales/RENT_SAL.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/RENT_SAL.PBL,2752000
+move,01_源码_最新/sales/RENT_SUB.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/RENT_SUB.PBD,PB 编译产物/运行库,,1108992
+delete,01_源码_最新/sales/RENT_SUB.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/RENT_SUB.PBL,2042880
+move,01_源码_最新/sales/ROBERT.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/ROBERT.PBD,PB 编译产物/运行库,,262656
+delete,01_源码_最新/sales/ROBERT.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/ROBERT.PBL,1424896
+move,01_源码_最新/sales/S.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/S.PBD,PB 编译产物/运行库,,237568
+move,01_源码_最新/sales/S18.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/S18.PBD,PB 编译产物/运行库,,304128
+move,01_源码_最新/sales/SALES.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/SALES.EXE,PB 编译产物/运行库,,14176
+move,01_源码_最新/sales/Sales_Ad.exe,99_编译产物与运行库/前端PB编译产物/sales_legacy/Sales_Ad.exe,PB 编译产物/运行库,,13664
+move,01_源码_最新/sales/sale_ad1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sale_ad1.pbd,PB 编译产物/运行库,,387072
+delete,01_源码_最新/sales/SALE_AD1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SALE_AD1.PBL,531968
+move,01_源码_最新/sales/sale_ad2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sale_ad2.pbd,PB 编译产物/运行库,,4096
+delete,01_源码_最新/sales/SALE_AD2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SALE_AD2.PBL,4096
+move,01_源码_最新/sales/sale_ad3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sale_ad3.pbd,PB 编译产物/运行库,,137216
+delete,01_源码_最新/sales/SALE_AD3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SALE_AD3.PBL,4096
+move,01_源码_最新/sales/sale_ad4.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sale_ad4.pbd,PB 编译产物/运行库,,1168896
+delete,01_源码_最新/sales/SALE_AD4.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SALE_AD4.PBL,1937408
+move,01_源码_最新/sales/sale_ad5.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sale_ad5.pbd,PB 编译产物/运行库,,4096
+delete,01_源码_最新/sales/SALE_AD5.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SALE_AD5.PBL,4096
+move,01_源码_最新/sales/sale_ad6.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sale_ad6.pbd,PB 编译产物/运行库,,409088
+delete,01_源码_最新/sales/SALE_AD6.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SALE_AD6.PBL,681984
+move,01_源码_最新/sales/sale_adm.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sale_adm.pbd,PB 编译产物/运行库,,42496
+delete,01_源码_最新/sales/SALE_ADM.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SALE_ADM.PBL,68096
+move,01_源码_最新/sales/STOMGR.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/STOMGR.EXE,PB 编译产物/运行库,,11104
+move,01_源码_最新/sales/stomgr.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/stomgr.pbd,PB 编译产物/运行库,,593920
+delete,01_源码_最新/sales/STOMGR.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STOMGR.PBL,931328
+move,01_源码_最新/sales/sto_1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_1.pbd,PB 编译产物/运行库,,613376
+delete,01_源码_最新/sales/STO_1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_1.PBL,996864
+move,01_源码_最新/sales/sto_2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_2.pbd,PB 编译产物/运行库,,452096
+delete,01_源码_最新/sales/STO_2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_2.PBL,728576
+move,01_源码_最新/sales/sto_3.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_3.pbd,PB 编译产物/运行库,,366080
+delete,01_源码_最新/sales/STO_3.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_3.PBL,572416
+move,01_源码_最新/sales/sto_bj1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_bj1.pbd,PB 编译产物/运行库,,265216
+delete,01_源码_最新/sales/STO_BJ1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_BJ1.PBL,416256
+move,01_源码_最新/sales/sto_bj2.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_bj2.pbd,PB 编译产物/运行库,,1102848
+delete,01_源码_最新/sales/STO_BJ2.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_BJ2.PBL,1702912
+move,01_源码_最新/sales/sto_prn.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_prn.pbd,PB 编译产物/运行库,,312320
+delete,01_源码_最新/sales/STO_PRN.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_PRN.PBL,536576
+move,01_源码_最新/sales/sto_qury.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_qury.pbd,PB 编译产物/运行库,,308736
+delete,01_源码_最新/sales/STO_QURY.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_QURY.PBL,576512
+move,01_源码_最新/sales/sto_rep.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_rep.pbd,PB 编译产物/运行库,,902144
+delete,01_源码_最新/sales/STO_REP.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_REP.PBL,1701376
+move,01_源码_最新/sales/sto_sub.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/sto_sub.pbd,PB 编译产物/运行库,,455168
+delete,01_源码_最新/sales/STO_SUB.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/STO_SUB.PBL,803840
+delete,01_源码_最新/sales/SYSADMIN.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SYSADMIN.PBL,249856
+delete,01_源码_最新/sales/SYS_ADM1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/SYS_ADM1.PBL,30720
+move,01_源码_最新/sales/tel_s1.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/tel_s1.pbd,PB 编译产物/运行库,,111104
+delete,01_源码_最新/sales/TEL_S1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/TEL_S1.PBL,166912
+move,01_源码_最新/sales/TEL_SALE.EXE,99_编译产物与运行库/前端PB编译产物/sales_legacy/TEL_SALE.EXE,PB 编译产物/运行库,,14688
+move,01_源码_最新/sales/tel_sale.pbd,99_编译产物与运行库/前端PB编译产物/sales_legacy/tel_sale.pbd,PB 编译产物/运行库,,452608
+delete,01_源码_最新/sales/TEL_SALE.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/TEL_SALE.PBL,551936
+delete,01_源码_最新/sales/TEMP.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/TEMP.PBL,1065472
+delete,01_源码_最新/sales/TEMP_1.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/TEMP_1.PBL,428544
+move,01_源码_最新/sales/TEST.PBD,99_编译产物与运行库/前端PB编译产物/sales_legacy/TEST.PBD,PB 编译产物/运行库,,9216
+delete,01_源码_最新/sales/TEST.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/TEST.PBL,459776
+delete,01_源码_最新/sales/TS.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/TS.PBL,201216
+delete,01_源码_最新/sales/UPGRADE.BAT,,字节级重复副本,04_配置与部署/frontend/sales/UPGRADE.BAT,33
+delete,01_源码_最新/sales/UTILITY.PBL,,字节级重复副本,90_历史归档/sales_legacy_pbl/UTILITY.PBL,92672
+move,01_源码_最新/sto acc/acc_new.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/acc_new.pbd,PB 编译产物/运行库,,171520
+move,01_源码_最新/sto acc/acc_new.pbl,01_源码/frontend/sto_acc/acc_new.pbl,PowerBuilder 源码库,,659456
+move,01_源码_最新/sto acc/acc_rep.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/acc_rep.pbd,PB 编译产物/运行库,,947200
+move,01_源码_最新/sto acc/acc_rep.pbl,01_源码/frontend/sto_acc/acc_rep.pbl,PowerBuilder 源码库,,2056192
+move,01_源码_最新/sto acc/ACC_REP1.PBD,99_编译产物与运行库/前端PB编译产物/sto_acc/ACC_REP1.PBD,PB 编译产物/运行库,,647168
+move,01_源码_最新/sto acc/acc_rep1.pbl,01_源码/frontend/sto_acc/acc_rep1.pbl,PowerBuilder 源码库,,1518080
+move,01_源码_最新/sto acc/acc_sto1.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/acc_sto1.pbd,PB 编译产物/运行库,,951808
+move,01_源码_最新/sto acc/acc_sto1.pbl,01_源码/frontend/sto_acc/acc_sto1.pbl,PowerBuilder 源码库,,1558528
+move,01_源码_最新/sto acc/BMS.INI,04_配置与部署/sto_acc/BMS.INI,前端配置,,629
+move,01_源码_最新/sto acc/bmsfunc.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/bmsfunc.pbd,PB 编译产物/运行库,,178688
+move,01_源码_最新/sto acc/BMSFUNC.PBL,01_源码/frontend/sto_acc/BMSFUNC.PBL,PowerBuilder 源码库,,262656
+move,01_源码_最新/sto acc/bms_acc.exe,99_编译产物与运行库/前端PB编译产物/sto_acc/bms_acc.exe,PB 编译产物/运行库,,11616
+move,01_源码_最新/sto acc/bms_acc.ini,04_配置与部署/sto_acc/bms_acc.ini,前端配置,,529
+move,01_源码_最新/sto acc/bms_acc.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/bms_acc.pbd,PB 编译产物/运行库,,795136
+move,01_源码_最新/sto acc/bms_acc.pbl,01_源码/frontend/sto_acc/bms_acc.pbl,PowerBuilder 源码库,,1506816
+move,01_源码_最新/sto acc/bms_acc1.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/bms_acc1.pbd,PB 编译产物/运行库,,291840
+move,01_源码_最新/sto acc/bms_acc1.pbl,01_源码/frontend/sto_acc/bms_acc1.pbl,PowerBuilder 源码库,,805888
+move,01_源码_最新/sto acc/bms_acc2.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/bms_acc2.pbd,PB 编译产物/运行库,,568320
+move,01_源码_最新/sto acc/bms_acc2.pbl,01_源码/frontend/sto_acc/bms_acc2.pbl,PowerBuilder 源码库,,943104
+move,01_源码_最新/sto acc/bms_s.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/bms_s.pbd,PB 编译产物/运行库,,306688
+move,01_源码_最新/sto acc/BMS_S.PBL,01_源码/frontend/sto_acc/BMS_S.PBL,PowerBuilder 源码库,,800256
+move,01_源码_最新/sto acc/bms_s13.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/bms_s13.pbd,PB 编译产物/运行库,,860672
+move,01_源码_最新/sto acc/bms_s16.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/bms_s16.pbd,PB 编译产物/运行库,,438784
+move,01_源码_最新/sto acc/daily_all_zxm.sql,02_数据库/sto_acc/daily_all_zxm.sql,库存/佣金核算存储过程,,28025
+move,01_源码_最新/sto acc/dddw.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/dddw.pbd,PB 编译产物/运行库,,281088
+move,01_源码_最新/sto acc/DDDW.PBL,01_源码/frontend/sto_acc/DDDW.PBL,PowerBuilder 源码库,,459776
+move,01_源码_最新/sto acc/DEPOSIT.ICO,01_源码/frontend/sto_acc/DEPOSIT.ICO,PowerBuilder 工程/图标,,766
+move,01_源码_最新/sto acc/gsm_5.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/gsm_5.pbd,PB 编译产物/运行库,,773632
+move,01_源码_最新/sto acc/GSM_BUSI.SRJ,01_源码/frontend/sto_acc/GSM_BUSI.SRJ,PowerBuilder 工程/图标,,1060
+move,01_源码_最新/sto acc/kxh.sql,02_数据库/sto_acc/kxh.sql,库存/佣金核算存储过程,,2043
+move,01_源码_最新/sto acc/ls_temp.sql,02_数据库/sto_acc/ls_temp.sql,库存/佣金核算存储过程,,11989
+move,01_源码_最新/sto acc/object.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/object.pbd,PB 编译产物/运行库,,103424
+move,01_源码_最新/sto acc/object.pbl,01_源码/frontend/sto_acc/object.pbl,PowerBuilder 源码库,,230912
+move,01_源码_最新/sto acc/plan.pbl,01_源码/frontend/sto_acc/plan.pbl,PowerBuilder 源码库,,807936
+move,01_源码_最新/sto acc/plan_price.sql,02_数据库/sto_acc/plan_price.sql,库存/佣金核算存储过程,,1119
+move,01_源码_最新/sto acc/post.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/post.pbd,PB 编译产物/运行库,,60416
+move,01_源码_最新/sto acc/POST.PBL,01_源码/frontend/sto_acc/POST.PBL,PowerBuilder 源码库,,92160
+move,01_源码_最新/sto acc/rent_sub.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/rent_sub.pbd,PB 编译产物/运行库,,1108992
+move,01_源码_最新/sto acc/RENT_SUB.PBL,01_源码/frontend/sto_acc/RENT_SUB.PBL,PowerBuilder 源码库,,2041856
+move,01_源码_最新/sto acc/report.sql,02_数据库/sto_acc/report.sql,库存/佣金核算存储过程,,1736
+move,01_源码_最新/sto acc/rep_tab.sql,02_数据库/sto_acc/rep_tab.sql,库存/佣金核算存储过程,,4859
+move,01_源码_最新/sto acc/sale_ad1.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/sale_ad1.pbd,PB 编译产物/运行库,,354816
+move,01_源码_最新/sto acc/SALE_AD1.PBL,01_源码/frontend/sto_acc/SALE_AD1.PBL,PowerBuilder 源码库,,534528
+move,01_源码_最新/sto acc/SALE_ADM.PBD,99_编译产物与运行库/前端PB编译产物/sto_acc/SALE_ADM.PBD,PB 编译产物/运行库,,41472
+move,01_源码_最新/sto acc/SALE_ADM.PBL,01_源码/frontend/sto_acc/SALE_ADM.PBL,PowerBuilder 源码库,,73216
+move,01_源码_最新/sto acc/sp_acc_product_godown.sql,02_数据库/sto_acc/sp_acc_product_godown.sql,库存/佣金核算存储过程,,5215
+move,01_源码_最新/sto acc/sp_acc_product_sales.sql,02_数据库/sto_acc/sp_acc_product_sales.sql,库存/佣金核算存储过程,,5038
+move,01_源码_最新/sto acc/sp_acc_product_sales_new.sql,02_数据库/sto_acc/sp_acc_product_sales_new.sql,库存/佣金核算存储过程,,5583
+move,01_源码_最新/sto acc/sp_acc_product_sto.sql,02_数据库/sto_acc/sp_acc_product_sto.sql,库存/佣金核算存储过程,,2984
+move,01_源码_最新/sto acc/sp_acc_sim_godown.sql,02_数据库/sto_acc/sp_acc_sim_godown.sql,库存/佣金核算存储过程,,4867
+move,01_源码_最新/sto acc/sp_acc_sim_sales.sql,02_数据库/sto_acc/sp_acc_sim_sales.sql,库存/佣金核算存储过程,,1380
+move,01_源码_最新/sto acc/sp_brokerage.sql,02_数据库/sto_acc/sp_brokerage.sql,库存/佣金核算存储过程,,15133
+move,01_源码_最新/sto acc/sp_brokerage_graphics_opr.sql,02_数据库/sto_acc/sp_brokerage_graphics_opr.sql,库存/佣金核算存储过程,,5492
+move,01_源码_最新/sto acc/sp_brokerage_graphics_site.sql,02_数据库/sto_acc/sp_brokerage_graphics_site.sql,库存/佣金核算存储过程,,7263
+move,01_源码_最新/sto acc/sp_brokerage_opr.sql,02_数据库/sto_acc/sp_brokerage_opr.sql,库存/佣金核算存储过程,,7454
+move,01_源码_最新/sto acc/sp_brokerage_site.sql,02_数据库/sto_acc/sp_brokerage_site.sql,库存/佣金核算存储过程,,7577
+move,01_源码_最新/sto acc/sp_brokerage_site_new.sql,02_数据库/sto_acc/sp_brokerage_site_new.sql,库存/佣金核算存储过程,,10132
+move,01_源码_最新/sto acc/sp_cmc_web_rep.sql,02_数据库/sto_acc/sp_cmc_web_rep.sql,库存/佣金核算存储过程,,35414
+move,01_源码_最新/sto acc/sp_cmc_web_temp.sql,02_数据库/sto_acc/sp_cmc_web_temp.sql,库存/佣金核算存储过程,,35308
+move,01_源码_最新/sto acc/sp_commission.sql,02_数据库/sto_acc/sp_commission.sql,库存/佣金核算存储过程,,1230
+move,01_源码_最新/sto acc/sp_gen_rep.sql,02_数据库/sto_acc/sp_gen_rep.sql,库存/佣金核算存储过程,,12009
+move,01_源码_最新/sto acc/sp_gen_rep_all.sql,02_数据库/sto_acc/sp_gen_rep_all.sql,库存/佣金核算存储过程,,3972
+move,01_源码_最新/sto acc/sp_gen_rep_all_temp.sql,02_数据库/sto_acc/sp_gen_rep_all_temp.sql,库存/佣金核算存储过程,,3902
+move,01_源码_最新/sto acc/sp_temp.sql,02_数据库/sto_acc/sp_temp.sql,库存/佣金核算存储过程,,2008
+move,01_源码_最新/sto acc/sp_temp_all.sql,02_数据库/sto_acc/sp_temp_all.sql,库存/佣金核算存储过程,,3789
+move,01_源码_最新/sto acc/sto_bj1.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/sto_bj1.pbd,PB 编译产物/运行库,,282624
+move,01_源码_最新/sto acc/STO_BJ1.PBL,01_源码/frontend/sto_acc/STO_BJ1.PBL,PowerBuilder 源码库,,447488
+move,01_源码_最新/sto acc/sto_bj2.pbd,99_编译产物与运行库/前端PB编译产物/sto_acc/sto_bj2.pbd,PB 编译产物/运行库,,1035264
+move,01_源码_最新/sto acc/STO_BJ2.PBL,01_源码/frontend/sto_acc/STO_BJ2.PBL,PowerBuilder 源码库,,566784
+move,01_源码_最新/sto acc/TNSNAMES.ORA,04_配置与部署/sto_acc/TNSNAMES.ORA,前端配置,,3941
+move,01_源码_最新/sto acc/tr_info.sql,02_数据库/sto_acc/tr_info.sql,库存/佣金核算存储过程,,1299
+move,01_源码_最新/sto acc/tr_info_old.sql,02_数据库/sto_acc/tr_info_old.sql,库存/佣金核算存储过程,,803
+move,01_源码_最新/sto acc/tr_zxm.sql,02_数据库/sto_acc/tr_zxm.sql,库存/佣金核算存储过程,,1283
+move,01_源码_最新/sto acc/update.exe,99_编译产物与运行库/前端PB编译产物/sto_acc/update.exe,PB 编译产物/运行库,,24576
+move,01_源码_最新/sto acc/update.ini,04_配置与部署/sto_acc/update.ini,前端配置,,19
+move,01_源码_最新/sto acc/商务BMS修改备忘.xls,03_文档/sto_acc_说明/商务BMS修改备忘.xls,模块说明文档,,17408
+move,01_源码_最新/sto acc/多种经营部分说明.txt,03_文档/sto_acc_说明/多种经营部分说明.txt,模块说明文档,,556
+move,01_源码_最新/rpc/bt/bt.h,01_源码/backend/rpc/bt/bt.h,手写银行代扣中继源码/接口定义,,337
+move,01_源码_最新/rpc/bt/bt.x,01_源码/backend/rpc/bt/bt.x,手写银行代扣中继源码/接口定义,,148
+move,01_源码_最新/rpc/bt/btrelay,99_编译产物与运行库/后台Unix可执行/rpc/bt/btrelay,Digital Unix 可执行文件,,24576
+move,01_源码_最新/rpc/bt/btrelay.c,01_源码/backend/rpc/bt/btrelay.c,手写银行代扣中继源码/接口定义,,782
+move,01_源码_最新/rpc/bt/btrelay.o,99_编译产物与运行库/后台Unix可执行/rpc/bt/btrelay.o,编译/临时文件,,2824
+move,01_源码_最新/rpc/bt/btserver,99_编译产物与运行库/后台Unix可执行/rpc/bt/btserver,Digital Unix 可执行文件,,24576
+move,01_源码_最新/rpc/bt/btserver.c,01_源码/backend/rpc/bt/btserver.c,手写银行代扣中继源码/接口定义,,266
+move,01_源码_最新/rpc/bt/btserver.o,99_编译产物与运行库/后台Unix可执行/rpc/bt/btserver.o,编译/临时文件,,1336
+move,01_源码_最新/rpc/bt/bt_clnt.c,99_编译产物与运行库/后台ProC生成C/rpc/bt/bt_clnt.c,rpcgen 生成的 C,,472
+move,01_源码_最新/rpc/bt/bt_clnt.o,99_编译产物与运行库/后台Unix可执行/rpc/bt/bt_clnt.o,编译/临时文件,,1608
+move,01_源码_最新/rpc/bt/bt_svc.c,99_编译产物与运行库/后台ProC生成C/rpc/bt/bt_svc.c,rpcgen 生成的 C,,1749
+move,01_源码_最新/rpc/bt/bt_svc.o,99_编译产物与运行库/后台Unix可执行/rpc/bt/bt_svc.o,编译/临时文件,,5136
+move,01_源码_最新/rpc/bt/bt_xdr.c,99_编译产物与运行库/后台ProC生成C/rpc/bt/bt_xdr.c,rpcgen 生成的 C,,296
+move,01_源码_最新/rpc/bt/bt_xdr.o,99_编译产物与运行库/后台Unix可执行/rpc/bt/bt_xdr.o,编译/临时文件,,1136
+delete,01_源码_最新/rpc/bt/m_relay,,字节级重复副本,04_配置与部署/rpc/m_relay,62
+delete,01_源码_最新/rpc/bt/m_server,,字节级重复副本,04_配置与部署/rpc/m_server,64
+move,01_源码_最新/mnvo/sales/admgsm1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm1.pbd,PB 编译产物/运行库,,252416
+move,01_源码_最新/mnvo/sales/admgsm1.pbl,01_源码/frontend/mnvo_diff/admgsm1.pbl,PowerBuilder 源码库,,382464
+move,01_源码_最新/mnvo/sales/admgsm2.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm2.pbd,PB 编译产物/运行库,,254464
+move,01_源码_最新/mnvo/sales/admgsm2.pbl,01_源码/frontend/mnvo_diff/admgsm2.pbl,PowerBuilder 源码库,,371712
+move,01_源码_最新/mnvo/sales/admgsm3.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm3.pbd,PB 编译产物/运行库,,842752
+move,01_源码_最新/mnvo/sales/admgsm3.pbl,01_源码/frontend/mnvo_diff/admgsm3.pbl,PowerBuilder 源码库,,1302528
+move,01_源码_最新/mnvo/sales/admgsm4.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm4.pbd,PB 编译产物/运行库,,685056
+move,01_源码_最新/mnvo/sales/admgsm4.pbl,01_源码/frontend/mnvo_diff/admgsm4.pbl,PowerBuilder 源码库,,1111040
+move,01_源码_最新/mnvo/sales/admgsm5.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm5.pbd,PB 编译产物/运行库,,130048
+move,01_源码_最新/mnvo/sales/admgsm5.pbl,01_源码/frontend/mnvo_diff/admgsm5.pbl,PowerBuilder 源码库,,210944
+move,01_源码_最新/mnvo/sales/admgsm6.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm6.pbd,PB 编译产物/运行库,,640000
+move,01_源码_最新/mnvo/sales/admgsm6.pbl,01_源码/frontend/mnvo_diff/admgsm6.pbl,PowerBuilder 源码库,,1131008
+move,01_源码_最新/mnvo/sales/admgsm7.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm7.pbd,PB 编译产物/运行库,,227840
+move,01_源码_最新/mnvo/sales/admgsm7.pbl,01_源码/frontend/mnvo_diff/admgsm7.pbl,PowerBuilder 源码库,,357888
+move,01_源码_最新/mnvo/sales/admgsm8.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm8.pbd,PB 编译产物/运行库,,237568
+move,01_源码_最新/mnvo/sales/admgsm8.pbl,01_源码/frontend/mnvo_diff/admgsm8.pbl,PowerBuilder 源码库,,544768
+move,01_源码_最新/mnvo/sales/admgsm9.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admgsm9.pbd,PB 编译产物/运行库,,798208
+move,01_源码_最新/mnvo/sales/admgsm9.pbl,01_源码/frontend/mnvo_diff/admgsm9.pbl,PowerBuilder 源码库,,1254912
+move,01_源码_最新/mnvo/sales/admmvno.exe,99_编译产物与运行库/前端PB编译产物/mnvo_diff/admmvno.exe,PB 编译产物/运行库,,31744
+delete,01_源码_最新/mnvo/sales/Bms.ini,,字节级重复副本,04_配置与部署/frontend/mnvo/Bms.ini,839
+move,01_源码_最新/mnvo/sales/bmsfunc.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/bmsfunc.pbd,PB 编译产物/运行库,,188928
+move,01_源码_最新/mnvo/sales/bmsfunc.pbl,01_源码/frontend/mnvo_diff/bmsfunc.pbl,PowerBuilder 源码库,,261632
+move,01_源码_最新/mnvo/sales/bms_acc.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/bms_acc.pbd,PB 编译产物/运行库,,735744
+move,01_源码_最新/mnvo/sales/bms_acc.pbl,01_源码/frontend/mnvo_diff/bms_acc.pbl,PowerBuilder 源码库,,1142784
+move,01_源码_最新/mnvo/sales/bms_s.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/bms_s.pbd,PB 编译产物/运行库,,174592
+move,01_源码_最新/mnvo/sales/bms_s.pbl,01_源码/frontend/mnvo_diff/bms_s.pbl,PowerBuilder 源码库,,267264
+move,01_源码_最新/mnvo/sales/bms_s19.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/bms_s19.pbd,PB 编译产物/运行库,,347136
+move,01_源码_最新/mnvo/sales/bms_s19.pbl,01_源码/frontend/mnvo_diff/bms_s19.pbl,PowerBuilder 源码库,,551936
+move,01_源码_最新/mnvo/sales/bms_s4.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/bms_s4.pbd,PB 编译产物/运行库,,149504
+move,01_源码_最新/mnvo/sales/bms_s4.pbl,01_源码/frontend/mnvo_diff/bms_s4.pbl,PowerBuilder 源码库,,322560
+move,01_源码_最新/mnvo/sales/cs_s.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/cs_s.pbd,PB 编译产物/运行库,,198656
+move,01_源码_最新/mnvo/sales/cs_s.pbl,01_源码/frontend/mnvo_diff/cs_s.pbl,PowerBuilder 源码库,,342528
+move,01_源码_最新/mnvo/sales/cw_rep.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/cw_rep.pbd,PB 编译产物/运行库,,82432
+move,01_源码_最新/mnvo/sales/cw_rep.pbl,01_源码/frontend/mnvo_diff/cw_rep.pbl,PowerBuilder 源码库,,126976
+move,01_源码_最新/mnvo/sales/dddw.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/dddw.pbd,PB 编译产物/运行库,,231424
+move,01_源码_最新/mnvo/sales/dddw.pbl,01_源码/frontend/mnvo_diff/dddw.pbl,PowerBuilder 源码库,,492544
+delete,01_源码_最新/mnvo/sales/DOSPRMPT.BAT,,字节级重复副本,04_配置与部署/frontend/gsm/DOSPRMPT.BAT,29
+move,01_源码_最新/mnvo/sales/gsm.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm.pbd,PB 编译产物/运行库,,732672
+move,01_源码_最新/mnvo/sales/gsm.pbl,01_源码/frontend/mnvo_diff/gsm.pbl,PowerBuilder 源码库,,1155584
+move,01_源码_最新/mnvo/sales/gsmsto.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsmsto.pbd,PB 编译产物/运行库,,610304
+move,01_源码_最新/mnvo/sales/gsmsto.pbl,01_源码/frontend/mnvo_diff/gsmsto.pbl,PowerBuilder 源码库,,1020928
+move,01_源码_最新/mnvo/sales/gsmsto1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsmsto1.pbd,PB 编译产物/运行库,,712192
+move,01_源码_最新/mnvo/sales/gsmsto1.pbl,01_源码/frontend/mnvo_diff/gsmsto1.pbl,PowerBuilder 源码库,,1261056
+move,01_源码_最新/mnvo/sales/gsm_1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_1.pbd,PB 编译产物/运行库,,438272
+move,01_源码_最新/mnvo/sales/gsm_1.pbl,01_源码/frontend/mnvo_diff/gsm_1.pbl,PowerBuilder 源码库,,808448
+move,01_源码_最新/mnvo/sales/gsm_2.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_2.pbd,PB 编译产物/运行库,,630272
+move,01_源码_最新/mnvo/sales/gsm_2.pbl,01_源码/frontend/mnvo_diff/gsm_2.pbl,PowerBuilder 源码库,,964608
+move,01_源码_最新/mnvo/sales/gsm_3.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_3.pbd,PB 编译产物/运行库,,773120
+move,01_源码_最新/mnvo/sales/gsm_3.pbl,01_源码/frontend/mnvo_diff/gsm_3.pbl,PowerBuilder 源码库,,1246720
+move,01_源码_最新/mnvo/sales/gsm_4.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_4.pbd,PB 编译产物/运行库,,462336
+move,01_源码_最新/mnvo/sales/gsm_4.pbl,01_源码/frontend/mnvo_diff/gsm_4.pbl,PowerBuilder 源码库,,733696
+move,01_源码_最新/mnvo/sales/gsm_5.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_5.pbd,PB 编译产物/运行库,,733696
+move,01_源码_最新/mnvo/sales/gsm_5.pbl,01_源码/frontend/mnvo_diff/gsm_5.pbl,PowerBuilder 源码库,,1214464
+move,01_源码_最新/mnvo/sales/gsm_6.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_6.pbd,PB 编译产物/运行库,,686080
+move,01_源码_最新/mnvo/sales/gsm_6.pbl,01_源码/frontend/mnvo_diff/gsm_6.pbl,PowerBuilder 源码库,,1126912
+move,01_源码_最新/mnvo/sales/gsm_buss.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_buss.pbd,PB 编译产物/运行库,,139264
+move,01_源码_最新/mnvo/sales/gsm_buss.pbl,01_源码/frontend/mnvo_diff/gsm_buss.pbl,PowerBuilder 源码库,,211968
+move,01_源码_最新/mnvo/sales/gsm_cs.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs.pbd,PB 编译产物/运行库,,232960
+move,01_源码_最新/mnvo/sales/gsm_cs.pbl,01_源码/frontend/mnvo_diff/gsm_cs.pbl,PowerBuilder 源码库,,358912
+move,01_源码_最新/mnvo/sales/gsm_cs1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs1.pbd,PB 编译产物/运行库,,399872
+move,01_源码_最新/mnvo/sales/gsm_cs1.pbl,01_源码/frontend/mnvo_diff/gsm_cs1.pbl,PowerBuilder 源码库,,795136
+move,01_源码_最新/mnvo/sales/gsm_cs2.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs2.pbd,PB 编译产物/运行库,,129024
+move,01_源码_最新/mnvo/sales/gsm_cs2.pbl,01_源码/frontend/mnvo_diff/gsm_cs2.pbl,PowerBuilder 源码库,,193536
+move,01_源码_最新/mnvo/sales/gsm_cs3.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs3.pbd,PB 编译产物/运行库,,542720
+move,01_源码_最新/mnvo/sales/gsm_cs3.pbl,01_源码/frontend/mnvo_diff/gsm_cs3.pbl,PowerBuilder 源码库,,884224
+move,01_源码_最新/mnvo/sales/gsm_cs4.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs4.pbd,PB 编译产物/运行库,,37888
+move,01_源码_最新/mnvo/sales/gsm_cs4.pbl,01_源码/frontend/mnvo_diff/gsm_cs4.pbl,PowerBuilder 源码库,,58880
+move,01_源码_最新/mnvo/sales/gsm_cs5.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs5.pbd,PB 编译产物/运行库,,542720
+move,01_源码_最新/mnvo/sales/gsm_cs5.pbl,01_源码/frontend/mnvo_diff/gsm_cs5.pbl,PowerBuilder 源码库,,2716160
+move,01_源码_最新/mnvo/sales/gsm_cs6.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs6.pbd,PB 编译产物/运行库,,324608
+move,01_源码_最新/mnvo/sales/gsm_cs6.pbl,01_源码/frontend/mnvo_diff/gsm_cs6.pbl,PowerBuilder 源码库,,600064
+move,01_源码_最新/mnvo/sales/gsm_cs7.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs7.pbd,PB 编译产物/运行库,,225280
+move,01_源码_最新/mnvo/sales/gsm_cs7.pbl,01_源码/frontend/mnvo_diff/gsm_cs7.pbl,PowerBuilder 源码库,,469504
+move,01_源码_最新/mnvo/sales/gsm_cs8.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_cs8.pbd,PB 编译产物/运行库,,249856
+move,01_源码_最新/mnvo/sales/gsm_cs8.pbl,01_源码/frontend/mnvo_diff/gsm_cs8.pbl,PowerBuilder 源码库,,700416
+move,01_源码_最新/mnvo/sales/gsm_prn.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_prn.pbd,PB 编译产物/运行库,,724480
+move,01_源码_最新/mnvo/sales/gsm_prn.pbl,01_源码/frontend/mnvo_diff/gsm_prn.pbl,PowerBuilder 源码库,,1263616
+move,01_源码_最新/mnvo/sales/gsm_rep.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_rep.pbd,PB 编译产物/运行库,,417792
+move,01_源码_最新/mnvo/sales/gsm_rep.pbl,01_源码/frontend/mnvo_diff/gsm_rep.pbl,PowerBuilder 源码库,,650752
+move,01_源码_最新/mnvo/sales/gsm_rep1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_rep1.pbd,PB 编译产物/运行库,,657920
+move,01_源码_最新/mnvo/sales/gsm_rep1.pbl,01_源码/frontend/mnvo_diff/gsm_rep1.pbl,PowerBuilder 源码库,,1229312
+move,01_源码_最新/mnvo/sales/gsm_set.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_set.pbd,PB 编译产物/运行库,,842240
+move,01_源码_最新/mnvo/sales/gsm_set.pbl,01_源码/frontend/mnvo_diff/gsm_set.pbl,PowerBuilder 源码库,,1512448
+move,01_源码_最新/mnvo/sales/gsm_sett.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_sett.pbd,PB 编译产物/运行库,,96256
+move,01_源码_最新/mnvo/sales/gsm_sett.pbl,01_源码/frontend/mnvo_diff/gsm_sett.pbl,PowerBuilder 源码库,,138752
+move,01_源码_最新/mnvo/sales/gsm_tel.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/gsm_tel.pbd,PB 编译产物/运行库,,167936
+move,01_源码_最新/mnvo/sales/gsm_tel.pbl,01_源码/frontend/mnvo_diff/gsm_tel.pbl,PowerBuilder 源码库,,258048
+move,01_源码_最新/mnvo/sales/g_rep1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/g_rep1.pbd,PB 编译产物/运行库,,584192
+move,01_源码_最新/mnvo/sales/g_rep1.pbl,01_源码/frontend/mnvo_diff/g_rep1.pbl,PowerBuilder 源码库,,1516032
+move,01_源码_最新/mnvo/sales/g_report.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/g_report.pbd,PB 编译产物/运行库,,113664
+move,01_源码_最新/mnvo/sales/g_report.pbl,01_源码/frontend/mnvo_diff/g_report.pbl,PowerBuilder 源码库,,164864
+move,01_源码_最新/mnvo/sales/g_sim.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/g_sim.pbd,PB 编译产物/运行库,,637440
+move,01_源码_最新/mnvo/sales/g_sim.pbl,01_源码/frontend/mnvo_diff/g_sim.pbl,PowerBuilder 源码库,,1058816
+move,01_源码_最新/mnvo/sales/invoice.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/invoice.pbd,PB 编译产物/运行库,,453632
+move,01_源码_最新/mnvo/sales/invoice.pbl,01_源码/frontend/mnvo_diff/invoice.pbl,PowerBuilder 源码库,,879104
+delete,01_源码_最新/mnvo/sales/MSCOMM32.DEP,,字节级重复副本,04_配置与部署/frontend/gsm/MSCOMM32.DEP,2496
+move,01_源码_最新/mnvo/sales/MSCOMM32.oca,99_编译产物与运行库/前端PB编译产物/mnvo_diff/MSCOMM32.oca,PB 编译产物/运行库,,25600
+move,01_源码_最新/mnvo/sales/MSCOMM32.OCX,99_编译产物与运行库/前端PB编译产物/mnvo_diff/MSCOMM32.OCX,PB 编译产物/运行库,,103744
+move,01_源码_最新/mnvo/sales/mvno_ad.exe,99_编译产物与运行库/前端PB编译产物/mnvo_diff/mvno_ad.exe,PB 编译产物/运行库,,29184
+move,01_源码_最新/mnvo/sales/mvno_ser.exe,99_编译产物与运行库/前端PB编译产物/mnvo_diff/mvno_ser.exe,PB 编译产物/运行库,,32256
+move,01_源码_最新/mnvo/sales/mvno_tel.exe,99_编译产物与运行库/前端PB编译产物/mnvo_diff/mvno_tel.exe,PB 编译产物/运行库,,30720
+move,01_源码_最新/mnvo/sales/pbdwe60.dll,99_编译产物与运行库/前端PB编译产物/mnvo_diff/pbdwe60.dll,PB 编译产物/运行库,,1604608
+move,01_源码_最新/mnvo/sales/pbo7360.dll,99_编译产物与运行库/前端PB编译产物/mnvo_diff/pbo7360.dll,PB 编译产物/运行库,,180224
+move,01_源码_最新/mnvo/sales/pbodb60.dll,99_编译产物与运行库/前端PB编译产物/mnvo_diff/pbodb60.dll,PB 编译产物/运行库,,287232
+move,01_源码_最新/mnvo/sales/pbrtc60.dll,99_编译产物与运行库/前端PB编译产物/mnvo_diff/pbrtc60.dll,PB 编译产物/运行库,,816640
+move,01_源码_最新/mnvo/sales/pbtra60.dll,99_编译产物与运行库/前端PB编译产物/mnvo_diff/pbtra60.dll,PB 编译产物/运行库,,35840
+move,01_源码_最新/mnvo/sales/pbvm60.dll,99_编译产物与运行库/前端PB编译产物/mnvo_diff/pbvm60.dll,PB 编译产物/运行库,,3382272
+move,01_源码_最新/mnvo/sales/prn1.ocx,99_编译产物与运行库/前端PB编译产物/mnvo_diff/prn1.ocx,PB 编译产物/运行库,,28672
+move,01_源码_最新/mnvo/sales/prninv.txt,90_历史归档/生产排障样本_含客户信息/mnvo__prninv.txt,生产排障样本，脱敏归档,,187
+move,01_源码_最新/mnvo/sales/sale_ad1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sale_ad1.pbd,PB 编译产物/运行库,,135680
+move,01_源码_最新/mnvo/sales/sale_ad1.pbl,01_源码/frontend/mnvo_diff/sale_ad1.pbl,PowerBuilder 源码库,,299520
+move,01_源码_最新/mnvo/sales/sale_ad4.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sale_ad4.pbd,PB 编译产物/运行库,,26624
+move,01_源码_最新/mnvo/sales/sale_ad4.pbl,01_源码/frontend/mnvo_diff/sale_ad4.pbl,PowerBuilder 源码库,,52224
+move,01_源码_最新/mnvo/sales/sale_adm.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sale_adm.pbd,PB 编译产物/运行库,,118784
+move,01_源码_最新/mnvo/sales/sale_adm.pbl,01_源码/frontend/mnvo_diff/sale_adm.pbl,PowerBuilder 源码库,,173568
+move,01_源码_最新/mnvo/sales/sms_msg.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sms_msg.pbd,PB 编译产物/运行库,,194560
+move,01_源码_最新/mnvo/sales/sms_msg.pbl,01_源码/frontend/mnvo_diff/sms_msg.pbl,PowerBuilder 源码库,,343040
+move,01_源码_最新/mnvo/sales/sqlnet.log,90_历史归档/生产排障样本_含客户信息/mnvo__sqlnet.log,生产排障样本，脱敏归档,,41344
+move,01_源码_最新/mnvo/sales/sto_1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sto_1.pbd,PB 编译产物/运行库,,120320
+move,01_源码_最新/mnvo/sales/sto_1.pbl,01_源码/frontend/mnvo_diff/sto_1.pbl,PowerBuilder 源码库,,177152
+move,01_源码_最新/mnvo/sales/sto_bj1.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sto_bj1.pbd,PB 编译产物/运行库,,272384
+move,01_源码_最新/mnvo/sales/sto_bj1.pbl,01_源码/frontend/mnvo_diff/sto_bj1.pbl,PowerBuilder 源码库,,428544
+move,01_源码_最新/mnvo/sales/sto_bj2.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sto_bj2.pbd,PB 编译产物/运行库,,1039872
+move,01_源码_最新/mnvo/sales/sto_bj2.pbl,01_源码/frontend/mnvo_diff/sto_bj2.pbl,PowerBuilder 源码库,,1714688
+move,01_源码_最新/mnvo/sales/sto_prn.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sto_prn.pbd,PB 编译产物/运行库,,26112
+move,01_源码_最新/mnvo/sales/sto_prn.pbl,01_源码/frontend/mnvo_diff/sto_prn.pbl,PowerBuilder 源码库,,41472
+move,01_源码_最新/mnvo/sales/sto_rep.pbd,99_编译产物与运行库/前端PB编译产物/mnvo_diff/sto_rep.pbd,PB 编译产物/运行库,,54784
+move,01_源码_最新/mnvo/sales/sto_rep.pbl,01_源码/frontend/mnvo_diff/sto_rep.pbl,PowerBuilder 源码库,,78336
+move,01_源码_最新/gsm/sales/admgsm.exe,99_编译产物与运行库/前端PB编译产物/gsm/admgsm.exe,PB 编译产物/运行库,,31744
+move,01_源码_最新/gsm/sales/admgsm1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm1.pbd,PB 编译产物/运行库,,218112
+move,01_源码_最新/gsm/sales/admgsm1.pbl,01_源码/frontend/gsm/admgsm1.pbl,PowerBuilder 源码库,,319488
+move,01_源码_最新/gsm/sales/admgsm2.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm2.pbd,PB 编译产物/运行库,,219136
+move,01_源码_最新/gsm/sales/admgsm2.pbl,01_源码/frontend/gsm/admgsm2.pbl,PowerBuilder 源码库,,343552
+move,01_源码_最新/gsm/sales/admgsm3.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm3.pbd,PB 编译产物/运行库,,1039872
+move,01_源码_最新/gsm/sales/admgsm3.pbl,01_源码/frontend/gsm/admgsm3.pbl,PowerBuilder 源码库,,1605120
+move,01_源码_最新/gsm/sales/admgsm4.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm4.pbd,PB 编译产物/运行库,,520192
+move,01_源码_最新/gsm/sales/admgsm4.pbl,01_源码/frontend/gsm/admgsm4.pbl,PowerBuilder 源码库,,824832
+move,01_源码_最新/gsm/sales/admgsm5.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm5.pbd,PB 编译产物/运行库,,112128
+move,01_源码_最新/gsm/sales/admgsm5.pbl,01_源码/frontend/gsm/admgsm5.pbl,PowerBuilder 源码库,,201216
+move,01_源码_最新/gsm/sales/admgsm6.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm6.pbd,PB 编译产物/运行库,,526848
+move,01_源码_最新/gsm/sales/admgsm6.pbl,01_源码/frontend/gsm/admgsm6.pbl,PowerBuilder 源码库,,894976
+move,01_源码_最新/gsm/sales/admgsm7.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm7.pbd,PB 编译产物/运行库,,227840
+move,01_源码_最新/gsm/sales/admgsm7.pbl,01_源码/frontend/gsm/admgsm7.pbl,PowerBuilder 源码库,,357888
+move,01_源码_最新/gsm/sales/admgsm8.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm8.pbd,PB 编译产物/运行库,,220160
+move,01_源码_最新/gsm/sales/admgsm8.pbl,01_源码/frontend/gsm/admgsm8.pbl,PowerBuilder 源码库,,544768
+move,01_源码_最新/gsm/sales/admgsm9.pbd,99_编译产物与运行库/前端PB编译产物/gsm/admgsm9.pbd,PB 编译产物/运行库,,603136
+move,01_源码_最新/gsm/sales/admgsm9.pbl,01_源码/frontend/gsm/admgsm9.pbl,PowerBuilder 源码库,,894464
+delete,01_源码_最新/gsm/sales/Bms.ini,,字节级重复副本,04_配置与部署/frontend/gsm/Bms.ini,867
+move,01_源码_最新/gsm/sales/bmsfunc.pbd,99_编译产物与运行库/前端PB编译产物/gsm/bmsfunc.pbd,PB 编译产物/运行库,,176128
+move,01_源码_最新/gsm/sales/bmsfunc.pbl,01_源码/frontend/gsm/bmsfunc.pbl,PowerBuilder 源码库,,246784
+move,01_源码_最新/gsm/sales/bms_acc.pbd,99_编译产物与运行库/前端PB编译产物/gsm/bms_acc.pbd,PB 编译产物/运行库,,735744
+move,01_源码_最新/gsm/sales/bms_acc.pbl,01_源码/frontend/gsm/bms_acc.pbl,PowerBuilder 源码库,,1142784
+move,01_源码_最新/gsm/sales/bms_s.pbd,99_编译产物与运行库/前端PB编译产物/gsm/bms_s.pbd,PB 编译产物/运行库,,206848
+move,01_源码_最新/gsm/sales/bms_s.pbl,01_源码/frontend/gsm/bms_s.pbl,PowerBuilder 源码库,,301056
+move,01_源码_最新/gsm/sales/bms_s19.pbd,99_编译产物与运行库/前端PB编译产物/gsm/bms_s19.pbd,PB 编译产物/运行库,,347136
+move,01_源码_最新/gsm/sales/bms_s19.pbl,01_源码/frontend/gsm/bms_s19.pbl,PowerBuilder 源码库,,551936
+move,01_源码_最新/gsm/sales/bms_s4.pbd,99_编译产物与运行库/前端PB编译产物/gsm/bms_s4.pbd,PB 编译产物/运行库,,149504
+move,01_源码_最新/gsm/sales/bms_s4.pbl,01_源码/frontend/gsm/bms_s4.pbl,PowerBuilder 源码库,,322560
+move,01_源码_最新/gsm/sales/cs_s.pbd,99_编译产物与运行库/前端PB编译产物/gsm/cs_s.pbd,PB 编译产物/运行库,,198656
+move,01_源码_最新/gsm/sales/cs_s.pbl,01_源码/frontend/gsm/cs_s.pbl,PowerBuilder 源码库,,342528
+move,01_源码_最新/gsm/sales/cw_rep.pbd,99_编译产物与运行库/前端PB编译产物/gsm/cw_rep.pbd,PB 编译产物/运行库,,62464
+move,01_源码_最新/gsm/sales/cw_rep.pbl,01_源码/frontend/gsm/cw_rep.pbl,PowerBuilder 源码库,,101888
+move,01_源码_最新/gsm/sales/dddw.pbd,99_编译产物与运行库/前端PB编译产物/gsm/dddw.pbd,PB 编译产物/运行库,,220672
+move,01_源码_最新/gsm/sales/dddw.pbl,01_源码/frontend/gsm/dddw.pbl,PowerBuilder 源码库,,492544
+delete,01_源码_最新/gsm/sales/DOSPRMPT.BAT,,字节级重复副本,04_配置与部署/frontend/gsm/DOSPRMPT.BAT,29
+move,01_源码_最新/gsm/sales/gsm.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm.pbd,PB 编译产物/运行库,,326144
+move,01_源码_最新/gsm/sales/gsm.pbl,01_源码/frontend/gsm/gsm.pbl,PowerBuilder 源码库,,1419776
+move,01_源码_最新/gsm/sales/gsmsto.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsmsto.pbd,PB 编译产物/运行库,,610304
+move,01_源码_最新/gsm/sales/gsmsto.pbl,01_源码/frontend/gsm/gsmsto.pbl,PowerBuilder 源码库,,1020928
+move,01_源码_最新/gsm/sales/gsmsto1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsmsto1.pbd,PB 编译产物/运行库,,712704
+move,01_源码_最新/gsm/sales/gsmsto1.pbl,01_源码/frontend/gsm/gsmsto1.pbl,PowerBuilder 源码库,,1261056
+move,01_源码_最新/gsm/sales/gsm_1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_1.pbd,PB 编译产物/运行库,,956416
+move,01_源码_最新/gsm/sales/gsm_1.pbl,01_源码/frontend/gsm/gsm_1.pbl,PowerBuilder 源码库,,2223616
+move,01_源码_最新/gsm/sales/gsm_2.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_2.pbd,PB 编译产物/运行库,,598016
+move,01_源码_最新/gsm/sales/gsm_2.pbl,01_源码/frontend/gsm/gsm_2.pbl,PowerBuilder 源码库,,926720
+move,01_源码_最新/gsm/sales/gsm_3.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_3.pbd,PB 编译产物/运行库,,515584
+move,01_源码_最新/gsm/sales/gsm_3.pbl,01_源码/frontend/gsm/gsm_3.pbl,PowerBuilder 源码库,,824320
+move,01_源码_最新/gsm/sales/gsm_4.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_4.pbd,PB 编译产物/运行库,,373248
+move,01_源码_最新/gsm/sales/gsm_4.pbl,01_源码/frontend/gsm/gsm_4.pbl,PowerBuilder 源码库,,689664
+move,01_源码_最新/gsm/sales/gsm_5.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_5.pbd,PB 编译产物/运行库,,680960
+move,01_源码_最新/gsm/sales/gsm_5.pbl,01_源码/frontend/gsm/gsm_5.pbl,PowerBuilder 源码库,,1131008
+move,01_源码_最新/gsm/sales/gsm_6.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_6.pbd,PB 编译产物/运行库,,314880
+move,01_源码_最新/gsm/sales/gsm_6.pbl,01_源码/frontend/gsm/gsm_6.pbl,PowerBuilder 源码库,,539648
+move,01_源码_最新/gsm/sales/gsm_ad.exe,99_编译产物与运行库/前端PB编译产物/gsm/gsm_ad.exe,PB 编译产物/运行库,,29696
+move,01_源码_最新/gsm/sales/gsm_buss.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_buss.pbd,PB 编译产物/运行库,,139264
+move,01_源码_最新/gsm/sales/gsm_buss.pbl,01_源码/frontend/gsm/gsm_buss.pbl,PowerBuilder 源码库,,211968
+move,01_源码_最新/gsm/sales/gsm_cs.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs.pbd,PB 编译产物/运行库,,196608
+move,01_源码_最新/gsm/sales/gsm_cs.pbl,01_源码/frontend/gsm/gsm_cs.pbl,PowerBuilder 源码库,,286720
+move,01_源码_最新/gsm/sales/gsm_cs1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs1.pbd,PB 编译产物/运行库,,262144
+move,01_源码_最新/gsm/sales/gsm_cs1.pbl,01_源码/frontend/gsm/gsm_cs1.pbl,PowerBuilder 源码库,,795136
+move,01_源码_最新/gsm/sales/gsm_cs2.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs2.pbd,PB 编译产物/运行库,,71680
+move,01_源码_最新/gsm/sales/gsm_cs2.pbl,01_源码/frontend/gsm/gsm_cs2.pbl,PowerBuilder 源码库,,129536
+move,01_源码_最新/gsm/sales/gsm_cs3.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs3.pbd,PB 编译产物/运行库,,443904
+move,01_源码_最新/gsm/sales/gsm_cs3.pbl,01_源码/frontend/gsm/gsm_cs3.pbl,PowerBuilder 源码库,,870912
+move,01_源码_最新/gsm/sales/gsm_cs4.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs4.pbd,PB 编译产物/运行库,,37888
+move,01_源码_最新/gsm/sales/gsm_cs4.pbl,01_源码/frontend/gsm/gsm_cs4.pbl,PowerBuilder 源码库,,58880
+move,01_源码_最新/gsm/sales/gsm_cs5.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs5.pbd,PB 编译产物/运行库,,468992
+move,01_源码_最新/gsm/sales/gsm_cs5.pbl,01_源码/frontend/gsm/gsm_cs5.pbl,PowerBuilder 源码库,,2716160
+move,01_源码_最新/gsm/sales/gsm_cs6.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs6.pbd,PB 编译产物/运行库,,327168
+move,01_源码_最新/gsm/sales/gsm_cs6.pbl,01_源码/frontend/gsm/gsm_cs6.pbl,PowerBuilder 源码库,,627200
+move,01_源码_最新/gsm/sales/gsm_cs7.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs7.pbd,PB 编译产物/运行库,,225280
+move,01_源码_最新/gsm/sales/gsm_cs7.pbl,01_源码/frontend/gsm/gsm_cs7.pbl,PowerBuilder 源码库,,469504
+move,01_源码_最新/gsm/sales/gsm_cs8.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_cs8.pbd,PB 编译产物/运行库,,249856
+move,01_源码_最新/gsm/sales/gsm_cs8.pbl,01_源码/frontend/gsm/gsm_cs8.pbl,PowerBuilder 源码库,,700416
+move,01_源码_最新/gsm/sales/gsm_prn.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_prn.pbd,PB 编译产物/运行库,,648704
+move,01_源码_最新/gsm/sales/gsm_prn.pbl,01_源码/frontend/gsm/gsm_prn.pbl,PowerBuilder 源码库,,1109504
+move,01_源码_最新/gsm/sales/gsm_rep.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_rep.pbd,PB 编译产物/运行库,,411648
+move,01_源码_最新/gsm/sales/gsm_rep.pbl,01_源码/frontend/gsm/gsm_rep.pbl,PowerBuilder 源码库,,650752
+move,01_源码_最新/gsm/sales/gsm_rep1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_rep1.pbd,PB 编译产物/运行库,,657920
+move,01_源码_最新/gsm/sales/gsm_rep1.pbl,01_源码/frontend/gsm/gsm_rep1.pbl,PowerBuilder 源码库,,1229312
+move,01_源码_最新/gsm/sales/gsm_sale.exe,99_编译产物与运行库/前端PB编译产物/gsm/gsm_sale.exe,PB 编译产物/运行库,,30720
+move,01_源码_最新/gsm/sales/gsm_ser.exe,99_编译产物与运行库/前端PB编译产物/gsm/gsm_ser.exe,PB 编译产物/运行库,,31744
+move,01_源码_最新/gsm/sales/gsm_set.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_set.pbd,PB 编译产物/运行库,,745472
+move,01_源码_最新/gsm/sales/gsm_set.pbl,01_源码/frontend/gsm/gsm_set.pbl,PowerBuilder 源码库,,1512448
+move,01_源码_最新/gsm/sales/gsm_sett.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_sett.pbd,PB 编译产物/运行库,,96256
+move,01_源码_最新/gsm/sales/gsm_sett.pbl,01_源码/frontend/gsm/gsm_sett.pbl,PowerBuilder 源码库,,138752
+move,01_源码_最新/gsm/sales/gsm_tel.exe,99_编译产物与运行库/前端PB编译产物/gsm/gsm_tel.exe,PB 编译产物/运行库,,30720
+move,01_源码_最新/gsm/sales/gsm_tel.pbd,99_编译产物与运行库/前端PB编译产物/gsm/gsm_tel.pbd,PB 编译产物/运行库,,191488
+move,01_源码_最新/gsm/sales/gsm_tel.pbl,01_源码/frontend/gsm/gsm_tel.pbl,PowerBuilder 源码库,,284672
+move,01_源码_最新/gsm/sales/g_rep1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/g_rep1.pbd,PB 编译产物/运行库,,535552
+move,01_源码_最新/gsm/sales/g_rep1.pbl,01_源码/frontend/gsm/g_rep1.pbl,PowerBuilder 源码库,,1516032
+move,01_源码_最新/gsm/sales/g_report.exe,99_编译产物与运行库/前端PB编译产物/gsm/g_report.exe,PB 编译产物/运行库,,29184
+move,01_源码_最新/gsm/sales/g_report.pbd,99_编译产物与运行库/前端PB编译产物/gsm/g_report.pbd,PB 编译产物/运行库,,108032
+move,01_源码_最新/gsm/sales/g_report.pbl,01_源码/frontend/gsm/g_report.pbl,PowerBuilder 源码库,,163328
+move,01_源码_最新/gsm/sales/g_sim.pbd,99_编译产物与运行库/前端PB编译产物/gsm/g_sim.pbd,PB 编译产物/运行库,,613376
+move,01_源码_最新/gsm/sales/g_sim.pbl,01_源码/frontend/gsm/g_sim.pbl,PowerBuilder 源码库,,1019392
+move,01_源码_最新/gsm/sales/invoice.pbd,99_编译产物与运行库/前端PB编译产物/gsm/invoice.pbd,PB 编译产物/运行库,,453632
+move,01_源码_最新/gsm/sales/invoice.pbl,01_源码/frontend/gsm/invoice.pbl,PowerBuilder 源码库,,879104
+delete,01_源码_最新/gsm/sales/MSCOMM32.DEP,,字节级重复副本,04_配置与部署/frontend/gsm/MSCOMM32.DEP,2496
+move,01_源码_最新/gsm/sales/MSCOMM32.oca,99_编译产物与运行库/前端PB编译产物/gsm/MSCOMM32.oca,PB 编译产物/运行库,,25600
+move,01_源码_最新/gsm/sales/MSCOMM32.OCX,99_编译产物与运行库/前端PB编译产物/gsm/MSCOMM32.OCX,PB 编译产物/运行库,,103744
+move,01_源码_最新/gsm/sales/pbdwe60.dll,99_编译产物与运行库/前端PB编译产物/gsm/pbdwe60.dll,PB 编译产物/运行库,,1604608
+move,01_源码_最新/gsm/sales/pbo7360.dll,99_编译产物与运行库/前端PB编译产物/gsm/pbo7360.dll,PB 编译产物/运行库,,180224
+move,01_源码_最新/gsm/sales/pbodb60.dll,99_编译产物与运行库/前端PB编译产物/gsm/pbodb60.dll,PB 编译产物/运行库,,287232
+move,01_源码_最新/gsm/sales/pbrtc60.dll,99_编译产物与运行库/前端PB编译产物/gsm/pbrtc60.dll,PB 编译产物/运行库,,816640
+move,01_源码_最新/gsm/sales/pbtra60.dll,99_编译产物与运行库/前端PB编译产物/gsm/pbtra60.dll,PB 编译产物/运行库,,35840
+move,01_源码_最新/gsm/sales/pbvm60.dll,99_编译产物与运行库/前端PB编译产物/gsm/pbvm60.dll,PB 编译产物/运行库,,3382272
+delete,01_源码_最新/gsm/sales/PB_WIZ.ini,,字节级重复副本,04_配置与部署/frontend/gsm/PB_WIZ.ini,863
+move,01_源码_最新/gsm/sales/prn1.ocx,99_编译产物与运行库/前端PB编译产物/gsm/prn1.ocx,PB 编译产物/运行库,,28672
+move,01_源码_最新/gsm/sales/prninv.txt,90_历史归档/生产排障样本_含客户信息/gsm__prninv.txt,生产排障样本，脱敏归档,,999
+move,01_源码_最新/gsm/sales/sale_ad1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sale_ad1.pbd,PB 编译产物/运行库,,136192
+move,01_源码_最新/gsm/sales/sale_ad1.pbl,01_源码/frontend/gsm/sale_ad1.pbl,PowerBuilder 源码库,,299520
+move,01_源码_最新/gsm/sales/sale_ad4.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sale_ad4.pbd,PB 编译产物/运行库,,26624
+move,01_源码_最新/gsm/sales/sale_ad4.pbl,01_源码/frontend/gsm/sale_ad4.pbl,PowerBuilder 源码库,,52224
+move,01_源码_最新/gsm/sales/sale_adm.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sale_adm.pbd,PB 编译产物/运行库,,141824
+move,01_源码_最新/gsm/sales/sale_adm.pbl,01_源码/frontend/gsm/sale_adm.pbl,PowerBuilder 源码库,,208384
+move,01_源码_最新/gsm/sales/sms_msg.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sms_msg.pbd,PB 编译产物/运行库,,165888
+move,01_源码_最新/gsm/sales/sms_msg.pbl,01_源码/frontend/gsm/sms_msg.pbl,PowerBuilder 源码库,,245248
+move,01_源码_最新/gsm/sales/sqlnet.log,90_历史归档/生产排障样本_含客户信息/gsm__sqlnet.log,生产排障样本，脱敏归档,,41344
+move,01_源码_最新/gsm/sales/sto_1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sto_1.pbd,PB 编译产物/运行库,,120320
+move,01_源码_最新/gsm/sales/sto_1.pbl,01_源码/frontend/gsm/sto_1.pbl,PowerBuilder 源码库,,177152
+move,01_源码_最新/gsm/sales/sto_bj1.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sto_bj1.pbd,PB 编译产物/运行库,,272384
+move,01_源码_最新/gsm/sales/sto_bj1.pbl,01_源码/frontend/gsm/sto_bj1.pbl,PowerBuilder 源码库,,369664
+move,01_源码_最新/gsm/sales/sto_bj2.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sto_bj2.pbd,PB 编译产物/运行库,,1040384
+move,01_源码_最新/gsm/sales/sto_bj2.pbl,01_源码/frontend/gsm/sto_bj2.pbl,PowerBuilder 源码库,,1714688
+move,01_源码_最新/gsm/sales/sto_prn.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sto_prn.pbd,PB 编译产物/运行库,,26112
+move,01_源码_最新/gsm/sales/sto_prn.pbl,01_源码/frontend/gsm/sto_prn.pbl,PowerBuilder 源码库,,41472
+move,01_源码_最新/gsm/sales/sto_rep.pbd,99_编译产物与运行库/前端PB编译产物/gsm/sto_rep.pbd,PB 编译产物/运行库,,54784
+move,01_源码_最新/gsm/sales/sto_rep.pbl,01_源码/frontend/gsm/sto_rep.pbl,PowerBuilder 源码库,,78336
+delete,01_源码_最新/gsm/sales/注册.txt,,字节级重复副本,04_配置与部署/frontend/gsm/注册.txt,17
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_add_fee_user.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_add_fee_user.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,4324
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_add_fee_user_1113.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_add_fee_user_1113.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,4334
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_callmsg_parm.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_callmsg_parm.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,6692
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_callmsg_pay.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_callmsg_pay.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,4827
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_cancel_fee_user.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_cancel_fee_user.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1522
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_CANCEL_SERVICE.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_CANCEL_SERVICE.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,9460
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_check_fee_user.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_check_fee_user.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1600
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_check_game_user_off.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_check_game_user_off.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,325
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_check_game_user_on.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_check_game_user_on.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1136
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_check_input.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_check_input.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,4772
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_chinagame.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_chinagame.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,9835
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_cmis_proc.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_cmis_proc.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,25793
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_cmis_proc_batch.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_cmis_proc_batch.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,27089
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_cmis_proc_forecast.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_cmis_proc_forecast.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,4106
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_cmis_proc_pay.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_cmis_proc_pay.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,6721
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_cmis_proc_settle.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_cmis_proc_settle.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,6504
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_delete_msglog.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_delete_msglog.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,211
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_dueto_dy.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_dueto_dy.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,3067
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_dz_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_dz_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2225
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_feesettle_month.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_feesettle_month.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,5249
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_fetch_smsswitch_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_fetch_smsswitch_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1485
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_curdate.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_curdate.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,311
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_GET_DC_INFO.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_GET_DC_INFO.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,3504
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_dc_info_test.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_dc_info_test.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,3512
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_GET_DCJH_INFO.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_GET_DCJH_INFO.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,6331
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_fee_parm.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_fee_parm.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2862
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_fee_user_parm.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_fee_user_parm.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,4703
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_feeparm_action.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_feeparm_action.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,3951
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_GET_GAME_INFO.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_GET_GAME_INFO.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,19107
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_GET_HELP_INFO.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_GET_HELP_INFO.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1147
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_GET_HELP_INFO_LT.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_GET_HELP_INFO_LT.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2295
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_GET_HELP_INFO_ONE.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_GET_HELP_INFO_ONE.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2723
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_help_yd.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_help_yd.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1507
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_longnb_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_longnb_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2007
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_sh_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_sh_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,992
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_GET_SPECIAL_INFO.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_GET_SPECIAL_INFO.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,5816
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_get_user_game_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_user_game_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,10547
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_import_old_data.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_import_old_data.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1459
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_info_delete.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_info_delete.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,526
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_insert_to_m_visa_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_insert_to_m_visa_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1634
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_ip_all_list.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_ip_all_list.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1718
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_ltmsg_parm.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_ltmsg_parm.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1040
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_MLOGIC_TEST.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_MLOGIC_TEST.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,928
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_mot_log.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_mot_log.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,3121
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_msg_filter.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_msg_filter.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1006
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_msglog_bak.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_msglog_bak.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1431
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_ordermsg_anssay.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_ordermsg_anssay.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1856
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_portsettle_daily.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_portsettle_daily.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2041
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_portsettle_month.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_portsettle_month.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1516
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_receive_mt_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_receive_mt_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1871
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_receive_mt_info_school.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_receive_mt_info_school.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1882
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_remove_game_gsm_no.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_remove_game_gsm_no.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,704
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_remove_gsm_no.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_remove_gsm_no.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1749
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_removed_gsmno_to_game.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_removed_gsmno_to_game.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2379
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_send_callmsg.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_send_callmsg.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2701
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_send_dxl.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_send_dxl.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1374
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_send_fee_old_user.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_send_fee_old_user.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2551
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_send_fee_user.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_send_fee_user.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,7748
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_send_fee_user_1113.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_send_fee_user_1113.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,7733
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_SEND_MWFEE.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_SEND_MWFEE.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1691
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_SEND_ORDERMSG.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_SEND_ORDERMSG.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,3952
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_SENDIN_CALLMSG1.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_SENDIN_CALLMSG1.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,7981
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_sms_transmit_fail.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_sms_transmit_fail.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1904
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_smsswitch_log.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_smsswitch_log.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1407
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_update_motlog_CG.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_update_motlog_CG.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1441
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_update_smsswitch_info.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_update_smsswitch_info.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,489
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/sp_visa.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_visa.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,2886
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/SP_VISA_CALL.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/SP_VISA_CALL.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,1619
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/cm_mobile_infoplatform_sp/trunc_table.prc,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/trunc_table.prc,05 模块归类：09_移动信息平台_cm_mobile_infoplatform_sp,,457
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/c_nettab.sql,05_关联系统_PLSQL/06_电子商务_ecomm/c_nettab.sql,05 模块归类：06_电子商务_ecomm,,1094
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/cmnet_get_gsmfee.sql,05_关联系统_PLSQL/06_电子商务_ecomm/cmnet_get_gsmfee.sql,05 模块归类：06_电子商务_ecomm,,2133
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/cmnet_get_subfee.sql,05_关联系统_PLSQL/06_电子商务_ecomm/cmnet_get_subfee.sql,05 模块归类：06_电子商务_ecomm,,4650
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/cmnet_release_pagenum.sql,05_关联系统_PLSQL/06_电子商务_ecomm/cmnet_release_pagenum.sql,05 模块归类：06_电子商务_ecomm,,1313
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/cmnet_sales_pager.sql,05_关联系统_PLSQL/06_电子商务_ecomm/cmnet_sales_pager.sql,05 模块归类：06_电子商务_ecomm,,3087
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/cmnet_update_gsmfee.sql,05_关联系统_PLSQL/06_电子商务_ecomm/cmnet_update_gsmfee.sql,05 模块归类：06_电子商务_ecomm,,2170
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/cmnet_update_pager.sql,05_关联系统_PLSQL/06_电子商务_ecomm/cmnet_update_pager.sql,05 模块归类：06_电子商务_ecomm,,1895
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/cmnet_update_subfee.sql,05_关联系统_PLSQL/06_电子商务_ecomm/cmnet_update_subfee.sql,05 模块归类：06_电子商务_ecomm,,7603
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/rel_net_pagenum,05_关联系统_PLSQL/06_电子商务_ecomm/rel_net_pagenum,05 模块归类：06_电子商务_ecomm,,4096000
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/rel_net_pagenum.c,05_关联系统_PLSQL/06_电子商务_ecomm/rel_net_pagenum.c,05 模块归类：06_电子商务_ecomm,,4207
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/rel_net_pagenum.o,05_关联系统_PLSQL/06_电子商务_ecomm/rel_net_pagenum.o,05 模块归类：06_电子商务_ecomm,,3896
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/rel_net_pagenum.pc,05_关联系统_PLSQL/06_电子商务_ecomm/rel_net_pagenum.pc,05 模块归类：06_电子商务_ecomm,,897
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/testupdate_gsmfee.sql,05_关联系统_PLSQL/06_电子商务_ecomm/testupdate_gsmfee.sql,05 模块归类：06_电子商务_ecomm,,197
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ecomm/testupdate_subfee.sql,05_关联系统_PLSQL/06_电子商务_ecomm/testupdate_subfee.sql,05 模块归类：06_电子商务_ecomm,,195
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/is_calld.c,05_关联系统_PLSQL/05_IP电话_ips/is_calld.c,05 模块归类：05_IP电话_ips,,5184
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/is_insert.c,05_关联系统_PLSQL/05_IP电话_ips/is_insert.c,05 模块归类：05_IP电话_ips,,2929
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/is_login.c,05_关联系统_PLSQL/05_IP电话_ips/is_login.c,05 模块归类：05_IP电话_ips,,6028
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/is_query.c,05_关联系统_PLSQL/05_IP电话_ips/is_query.c,05 模块归类：05_IP电话_ips,,7628
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/is_update.c,05_关联系统_PLSQL/05_IP电话_ips/is_update.c,05 模块归类：05_IP电话_ips,,3340
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/link_insert.c,05_关联系统_PLSQL/05_IP电话_ips/link_insert.c,05 模块归类：05_IP电话_ips,,2712
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/relay.c,05_关联系统_PLSQL/05_IP电话_ips/relay.c,05 模块归类：05_IP电话_ips,,29080
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/webpaging,05_关联系统_PLSQL/05_IP电话_ips/webpaging,05 模块归类：05_IP电话_ips,,55331
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ips/webpaging.c,05_关联系统_PLSQL/05_IP电话_ips/webpaging.c,05 模块归类：05_IP电话_ips,,12983
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/1258签证,05_关联系统_PLSQL/01_消息中心_msg/1258签证,05 模块归类：01_消息中心_msg,,1444
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/1258签证.xls,05_关联系统_PLSQL/01_消息中心_msg/1258签证.xls,05 模块归类：01_消息中心_msg,,16896
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/cmake,05_关联系统_PLSQL/01_消息中心_msg/cmake,05 模块归类：01_消息中心_msg,,213
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/com_server,05_关联系统_PLSQL/01_消息中心_msg/com_server,05 模块归类：01_消息中心_msg,,73797
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/com_server.c,05_关联系统_PLSQL/01_消息中心_msg/com_server.c,05 模块归类：01_消息中心_msg,,39854
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/com_server.pc,05_关联系统_PLSQL/01_消息中心_msg/com_server.pc,05 模块归类：01_消息中心_msg,,26539
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/com_server.pc.pc,05_关联系统_PLSQL/01_消息中心_msg/com_server.pc.pc,05 模块归类：01_消息中心_msg,,39845
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/com_server.sh,05_关联系统_PLSQL/01_消息中心_msg/com_server.sh,05 模块归类：01_消息中心_msg,,86
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/common.h,05_关联系统_PLSQL/01_消息中心_msg/common.h,05 模块归类：01_消息中心_msg,,2315
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/daemon.h,05_关联系统_PLSQL/01_消息中心_msg/daemon.h,05 模块归类：01_消息中心_msg,,646
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/do_sendmsgtolog.sql,05_关联系统_PLSQL/01_消息中心_msg/do_sendmsgtolog.sql,05 模块归类：01_消息中心_msg,,35
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/fjtqtable.sql,05_关联系统_PLSQL/01_消息中心_msg/fjtqtable.sql,05 模块归类：01_消息中心_msg,,2110
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/GroupMessenger.c,05_关联系统_PLSQL/01_消息中心_msg/GroupMessenger.c,05 模块归类：01_消息中心_msg,,3359
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/heartbeat.h,05_关联系统_PLSQL/01_消息中心_msg/heartbeat.h,05 模块归类：01_消息中心_msg,,796
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/m_callmsg_trigger.sql,05_关联系统_PLSQL/01_消息中心_msg/m_callmsg_trigger.sql,05 模块归类：01_消息中心_msg,,1111
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/makes,05_关联系统_PLSQL/01_消息中心_msg/makes,05 模块归类：01_消息中心_msg,,143
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/msgtolog.sh,05_关联系统_PLSQL/01_消息中心_msg/msgtolog.sh,05 模块归类：01_消息中心_msg,,356
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/msocket.h,05_关联系统_PLSQL/01_消息中心_msg/msocket.h,05 模块归类：01_消息中心_msg,,10458
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/my_paging.htm,05_关联系统_PLSQL/01_消息中心_msg/my_paging.htm,05 模块归类：01_消息中心_msg,,12677
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/my_paging.php,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/my_paging.htm,12677
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/my_paging_zh.htm,05_关联系统_PLSQL/01_消息中心_msg/my_paging_zh.htm,05 模块归类：01_消息中心_msg,,12860
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/p_smsswitch.sql,05_关联系统_PLSQL/01_消息中心_msg/p_smsswitch.sql,05 模块归类：01_消息中心_msg,,8855
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/pcmake,05_关联系统_PLSQL/01_消息中心_msg/pcmake,05 模块归类：01_消息中心_msg,,199
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/printinfo.h,05_关联系统_PLSQL/01_消息中心_msg/printinfo.h,05 模块归类：01_消息中心_msg,,1195
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/run_sql.pc,05_关联系统_PLSQL/01_消息中心_msg/run_sql.pc,05 模块归类：01_消息中心_msg,,2940
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sbxg.dat,05_关联系统_PLSQL/01_消息中心_msg/sbxg.dat,05 模块归类：01_消息中心_msg,,1101
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sendmsg.c,05_关联系统_PLSQL/01_消息中心_msg/sendmsg.c,05 模块归类：01_消息中心_msg,,7186
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sendmsgnew.c,05_关联系统_PLSQL/01_消息中心_msg/sendmsgnew.c,05 模块归类：01_消息中心_msg,,3416
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/serial,05_关联系统_PLSQL/01_消息中心_msg/serial,05 模块归类：01_消息中心_msg,,73796
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/serial.c,05_关联系统_PLSQL/01_消息中心_msg/serial.c,05 模块归类：01_消息中心_msg,,34635
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/serial.conf,05_关联系统_PLSQL/01_消息中心_msg/serial.conf,05 模块归类：01_消息中心_msg,,185
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/serial.ini,05_关联系统_PLSQL/01_消息中心_msg/serial.ini,05 模块归类：01_消息中心_msg,,313
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/serial.mkf,05_关联系统_PLSQL/01_消息中心_msg/serial.mkf,05 模块归类：01_消息中心_msg,,133
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/serial.pc,05_关联系统_PLSQL/01_消息中心_msg/serial.pc,05 模块归类：01_消息中心_msg,,21326
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sf_server.pc,05_关联系统_PLSQL/01_消息中心_msg/sf_server.pc,05 模块归类：01_消息中心_msg,,13478
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sock_server.pc,05_关联系统_PLSQL/01_消息中心_msg/sock_server.pc,05 模块归类：01_消息中心_msg,,22481
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_add_gztq.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_add_gztq.sql,05 模块归类：01_消息中心_msg,,1163
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_callinfo.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_callinfo.sql,05 模块归类：01_消息中心_msg,,2889
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_callmsg_parm.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_callmsg_parm.sql,05 模块归类：01_消息中心_msg,,7183
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_callmsg_pay.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_callmsg_pay.sql,05 模块归类：01_消息中心_msg,,5413
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cancel_service.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cancel_service.sql,05 模块归类：01_消息中心_msg,,7466
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_check_input.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_check_input.sql,05 模块归类：01_消息中心_msg,,5097
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_check_input_old.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_check_input_old.sql,05 模块归类：01_消息中心_msg,,3339
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_check_msgfee.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_check_msgfee.sql,05 模块归类：01_消息中心_msg,,1375
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc.sql,05 模块归类：01_消息中心_msg,,26134
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_batch.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_batch.sql,05 模块归类：01_消息中心_msg,,15870
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_batch_new.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_batch_new.sql,05 模块归类：01_消息中心_msg,,27983
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_batch_newbk.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_batch_newbk.sql,05 模块归类：01_消息中心_msg,,17881
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_forecast.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_forecast.sql,05 模块归类：01_消息中心_msg,,4428
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_forecast_fj.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_forecast_fj.sql,05 模块归类：01_消息中心_msg,,4376
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_forecast_gz.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_forecast_gz.sql,05 模块归类：01_消息中心_msg,,5905
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_forecast_gz_bk.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_forecast_gz_bk.sql,05 模块归类：01_消息中心_msg,,6062
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_old.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_old.sql,05 模块归类：01_消息中心_msg,,8795
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_pay.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_pay.sql,05 模块归类：01_消息中心_msg,,7310
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_settle.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_settle.sql,05 模块归类：01_消息中心_msg,,7080
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_proc_warn.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_proc_warn.sql,05 模块归类：01_消息中心_msg,,2926
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_cmis_settle.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_cmis_settle.sql,05 模块归类：01_消息中心_msg,,5583
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_del_xminfo.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_del_xminfo.sql,05 模块归类：01_消息中心_msg,,458
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_due_sendflag.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_due_sendflag.sql,05 模块归类：01_消息中心_msg,,141
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_dueto_dy.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_dueto_dy.sql,05 模块归类：01_消息中心_msg,,3441
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_dz_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_dz_info.sql,05 模块归类：01_消息中心_msg,,2524
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_feesettle_month.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_feesettle_month.sql,05 模块归类：01_消息中心_msg,,5287
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_fetch_switch_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_fetch_switch_info.sql,05 模块归类：01_消息中心_msg,,1800
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_dc_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_dc_info.sql,05 模块归类：01_消息中心_msg,,3813
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_dc_info_test.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_dc_info_test.sql,05 模块归类：01_消息中心_msg,,3818
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_dcjh_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_dcjh_info.sql,05 模块归类：01_消息中心_msg,,6631
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_fee_parm.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_fee_parm.sql,05 模块归类：01_消息中心_msg,,3304
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_feeparm_action.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_feeparm_action.sql,05 模块归类：01_消息中心_msg,,3559
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_game_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_game_info.sql,05 模块归类：01_消息中心_msg,,16374
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_game_info_1017.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_game_info_1017.sql,05 模块归类：01_消息中心_msg,,9471
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_game_info_szptt.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_game_info_szptt.sql,05 模块归类：01_消息中心_msg,,12489
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_game_info_test.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_game_info_test.sql,05 模块归类：01_消息中心_msg,,13316
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_help_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_help_info.sql,05 模块归类：01_消息中心_msg,,1722
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_help_info_lt.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_help_info_lt.sql,05 模块归类：01_消息中心_msg,,2788
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_help_info_one.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_help_info_one.sql,05 模块归类：01_消息中心_msg,,3111
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_sh_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_sh_info.sql,05 模块归类：01_消息中心_msg,,1200
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_special_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_special_info.sql,05 模块归类：01_消息中心_msg,,6435
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_get_stnpageno.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_get_stnpageno.sql,05 模块归类：01_消息中心_msg,,484
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_info_dele.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_info_dele.sql,05 模块归类：01_消息中心_msg,,485
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_keya.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_keya.sql,05 模块归类：01_消息中心_msg,,2067
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_lossfee_alarm.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_lossfee_alarm.sql,05 模块归类：01_消息中心_msg,,3177
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_ltbatchmsg_parm.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_ltbatchmsg_parm.sql,05 模块归类：01_消息中心_msg,,1299
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_mlogic_test.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_mlogic_test.sql,05 模块归类：01_消息中心_msg,,930
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_mot_log.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_mot_log.sql,05 模块归类：01_消息中心_msg,,2588
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_mot_log_0417.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_mot_log_0417.sql,05 模块归类：01_消息中心_msg,,2346
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_msg_filter.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_msg_filter.sql,05 模块归类：01_消息中心_msg,,959
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_msglog_bak.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_msglog_bak.sql,05 模块归类：01_消息中心_msg,,1666
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_ordermsg_anssay.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_ordermsg_anssay.sql,05 模块归类：01_消息中心_msg,,2135
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_portsettle_daily.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_portsettle_daily.sql,05 模块归类：01_消息中心_msg,,2320
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_portsettle_month.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_portsettle_month.sql,05 模块归类：01_消息中心_msg,,1755
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_receive_mt_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_receive_mt_info.sql,05 模块归类：01_消息中心_msg,,2178
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_callmsg.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_callmsg.sql,05 模块归类：01_消息中心_msg,,2913
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_callmsg1.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_callmsg1.sql,05 模块归类：01_消息中心_msg,,1317
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_dxl.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_dxl.sql,05 模块归类：01_消息中心_msg,,1372
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_mwfee.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_mwfee.sql,05 模块归类：01_消息中心_msg,,1982
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_ordermsg.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg.sql,05 模块归类：01_消息中心_msg,,4308
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_ordermsg10.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg10.sql,05 模块归类：01_消息中心_msg,,4297
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_ordermsg15.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg15.sql,05 模块归类：01_消息中心_msg,,4297
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_ordermsg30.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg30.sql,05 模块归类：01_消息中心_msg,,4297
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_send_ordermsg45.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg45.sql,05 模块归类：01_消息中心_msg,,4269
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_sendin_callmsg1.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_sendin_callmsg1.sql,05 模块归类：01_消息中心_msg,,8338
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_sms_transmit_fail.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_sms_transmit_fail.sql,05 模块归类：01_消息中心_msg,,1669
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_smsswitch_log.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_smsswitch_log.sql,05 模块归类：01_消息中心_msg,,1674
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_update_switch_info.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_update_switch_info.sql,05 模块归类：01_消息中心_msg,,792
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_v_custopen.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_v_custopen.sql,05 模块归类：01_消息中心_msg,,3289
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_v_userpoint.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_v_userpoint.sql,05 模块归类：01_消息中心_msg,,3046
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_visa.sql,,05 模块内重复脚本,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_visa.prc,2886
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/sp_visa_call.sql,05_关联系统_PLSQL/01_消息中心_msg/sp_visa_call.sql,05 模块归类：01_消息中心_msg,,1615
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/Sparker 服务器简介.doc,05_关联系统_PLSQL/01_消息中心_msg/Sparker 服务器简介.doc,05 模块归类：01_消息中心_msg,,27136
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/Sparker 用户指南.doc,05_关联系统_PLSQL/01_消息中心_msg/Sparker 用户指南.doc,05 模块归类：01_消息中心_msg,,40448
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/Sparker 维护手册.doc,05_关联系统_PLSQL/01_消息中心_msg/Sparker 维护手册.doc,05 模块归类：01_消息中心_msg,,31232
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/start_timer,05_关联系统_PLSQL/01_消息中心_msg/start_timer,05 模块归类：01_消息中心_msg,,264
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/stdafx.h,05_关联系统_PLSQL/01_消息中心_msg/stdafx.h,05 模块归类：01_消息中心_msg,,96
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/table1258.sql,05_关联系统_PLSQL/01_消息中心_msg/table1258.sql,05 模块归类：01_消息中心_msg,,175
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/table_new030402.TXT,05_关联系统_PLSQL/01_消息中心_msg/table_new030402.TXT,05 模块归类：01_消息中心_msg,,9847
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/test.sql,05_关联系统_PLSQL/01_消息中心_msg/test.sql,05 模块归类：01_消息中心_msg,,430
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/testc.sql,05_关联系统_PLSQL/01_消息中心_msg/testc.sql,05 模块归类：01_消息中心_msg,,472
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/testfilter.sql,05_关联系统_PLSQL/01_消息中心_msg/testfilter.sql,05 模块归类：01_消息中心_msg,,116
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/testp.sql,05_关联系统_PLSQL/01_消息中心_msg/testp.sql,05 模块归类：01_消息中心_msg,,480
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/testproc.sql,05_关联系统_PLSQL/01_消息中心_msg/testproc.sql,05 模块归类：01_消息中心_msg,,201
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/testsend.sql,05_关联系统_PLSQL/01_消息中心_msg/testsend.sql,05 模块归类：01_消息中心_msg,,1370
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/testsendmsg.sql,05_关联系统_PLSQL/01_消息中心_msg/testsendmsg.sql,05 模块归类：01_消息中心_msg,,289
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/teststn.sql,05_关联系统_PLSQL/01_消息中心_msg/teststn.sql,05 模块归类：01_消息中心_msg,,200
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/timer.c,05_关联系统_PLSQL/01_消息中心_msg/timer.c,05 模块归类：01_消息中心_msg,,3940
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/timer.ini,05_关联系统_PLSQL/01_消息中心_msg/timer.ini,05 模块归类：01_消息中心_msg,,2478
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/tr_ip_all_list.sql,05_关联系统_PLSQL/01_消息中心_msg/tr_ip_all_list.sql,05 模块归类：01_消息中心_msg,,1560
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/tr_m_cminfo_afterstatement.sql,05_关联系统_PLSQL/01_消息中心_msg/tr_m_cminfo_afterstatement.sql,05 模块归类：01_消息中心_msg,,573
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/tr_m_infosend.sql,05_关联系统_PLSQL/01_消息中心_msg/tr_m_infosend.sql,05 模块归类：01_消息中心_msg,,4320
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/tty.h,05_关联系统_PLSQL/01_消息中心_msg/tty.h,05 模块归类：01_消息中心_msg,,2788
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/v_getordercall.sql,05_关联系统_PLSQL/01_消息中心_msg/v_getordercall.sql,05 模块归类：01_消息中心_msg,,409
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/wpgroup.c,05_关联系统_PLSQL/01_消息中心_msg/wpgroup.c,05 模块归类：01_消息中心_msg,,6266
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/wttable.sql,05_关联系统_PLSQL/01_消息中心_msg/wttable.sql,05 模块归类：01_消息中心_msg,,2201
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/yxtable.sql,05_关联系统_PLSQL/01_消息中心_msg/yxtable.sql,05 模块归类：01_消息中心_msg,,4285
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/zy1258.sql,05_关联系统_PLSQL/01_消息中心_msg/zy1258.sql,05 模块归类：01_消息中心_msg,,532
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/信息平台SP说明.txt,05_关联系统_PLSQL/01_消息中心_msg/信息平台SP说明.txt,05 模块归类：01_消息中心_msg,,3866
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/信息平台第一期newtable.txt,05_关联系统_PLSQL/01_消息中心_msg/信息平台第一期newtable.txt,05 模块归类：01_消息中心_msg,,43021
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/信息平台速度改进和移动办公二期实现.txt,05_关联系统_PLSQL/01_消息中心_msg/信息平台速度改进和移动办公二期实现.txt,05 模块归类：01_消息中心_msg,,1083
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/珠海呼叫中心发柯软件.txt,05_关联系统_PLSQL/01_消息中心_msg/珠海呼叫中心发柯软件.txt,05 模块归类：01_消息中心_msg,,1111
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/msg/用户管理维护.txt,05_关联系统_PLSQL/01_消息中心_msg/用户管理维护.txt,05 模块归类：01_消息中心_msg,,2689
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/mupp,05_关联系统_PLSQL/07_投递_post/mupp,05 模块归类：07_投递_post,,538
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_async.sql,05_关联系统_PLSQL/07_投递_post/sp_async.sql,05 模块归类：07_投递_post,,22315
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_check.sql,05_关联系统_PLSQL/07_投递_post/sp_check.sql,05 模块归类：07_投递_post,,5618
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_postc.sql,05_关联系统_PLSQL/07_投递_post/sp_postc.sql,05 模块归类：07_投递_post,,5380
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_postd.sql,05_关联系统_PLSQL/07_投递_post/sp_postd.sql,05 模块归类：07_投递_post,,2578
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_postm.sql,05_关联系统_PLSQL/07_投递_post/sp_postm.sql,05 模块归类：07_投递_post,,8496
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_postp.sql,05_关联系统_PLSQL/07_投递_post/sp_postp.sql,05 模块归类：07_投递_post,,5703
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_postr.sql,05_关联系统_PLSQL/07_投递_post/sp_postr.sql,05 模块归类：07_投递_post,,3142
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_postw.sql,05_关联系统_PLSQL/07_投递_post/sp_postw.sql,05 模块归类：07_投递_post,,3882
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_postw_silent.sql,05_关联系统_PLSQL/07_投递_post/sp_postw_silent.sql,05 模块归类：07_投递_post,,3543
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_scan.sql,05_关联系统_PLSQL/07_投递_post/sp_scan.sql,05 模块归类：07_投递_post,,4230
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_scan_old.sql,05_关联系统_PLSQL/07_投递_post/sp_scan_old.sql,05 模块归类：07_投递_post,,5240
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_stnid.sql,05_关联系统_PLSQL/07_投递_post/sp_stnid.sql,05 模块归类：07_投递_post,,3825
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_stnid_debug.sql,05_关联系统_PLSQL/07_投递_post/sp_stnid_debug.sql,05 模块归类：07_投递_post,,3973
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_stntype.sql,05_关联系统_PLSQL/07_投递_post/sp_stntype.sql,05 模块归类：07_投递_post,,911
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_stock.sql,05_关联系统_PLSQL/07_投递_post/sp_stock.sql,05 模块归类：07_投递_post,,2606
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_temp.sql,05_关联系统_PLSQL/07_投递_post/sp_temp.sql,05 模块归类：07_投递_post,,2727
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post/sp_test.sql,05_关联系统_PLSQL/07_投递_post/sp_test.sql,05 模块归类：07_投递_post,,422
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/relay/relay_hk.c,05_关联系统_PLSQL/08_中继_relay/relay_hk.c,05 模块归类：08_中继_relay,,28076
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/relay/relay_new,05_关联系统_PLSQL/08_中继_relay/relay_new,05 模块归类：08_中继_relay,,26280
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/lauhwa.sql,05_关联系统_PLSQL/03_短信业务_sms/lauhwa.sql,05 模块归类：03_短信业务_sms,,11809
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sms_rpc_old.sql,05_关联系统_PLSQL/03_短信业务_sms/sms_rpc_old.sql,05 模块归类：03_短信业务_sms,,1510
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sms_rpcf.0506,05_关联系统_PLSQL/03_短信业务_sms/sms_rpcf.0506,05 模块归类：03_短信业务_sms,,7142
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sms_rpcf_hx.sql,05_关联系统_PLSQL/03_短信业务_sms/sms_rpcf_hx.sql,05 模块归类：03_短信业务_sms,,8208
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sms_rpcf_hx.sql.0514,05_关联系统_PLSQL/03_短信业务_sms/sms_rpcf_hx.sql.0514,05 模块归类：03_短信业务_sms,,7167
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sp_sms_add.sql,05_关联系统_PLSQL/03_短信业务_sms/sp_sms_add.sql,05 模块归类：03_短信业务_sms,,1000
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sp_sms_inquiry.sql,05_关联系统_PLSQL/03_短信业务_sms/sp_sms_inquiry.sql,05 模块归类：03_短信业务_sms,,1824
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sp_sms_post_data.sql,05_关联系统_PLSQL/03_短信业务_sms/sp_sms_post_data.sql,05 模块归类：03_短信业务_sms,,4359
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sp_transmit_data.sql,05_关联系统_PLSQL/03_短信业务_sms/sp_transmit_data.sql,05 模块归类：03_短信业务_sms,,10943
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/sp_transmit_data_new.sql,,05 模块内重复脚本,05_关联系统_PLSQL/03_短信业务_sms/lauhwa.sql,11809
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/testgmcc.sql,05_关联系统_PLSQL/03_短信业务_sms/testgmcc.sql,05 模块归类：03_短信业务_sms,,225
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/testgmccau.sql,05_关联系统_PLSQL/03_短信业务_sms/testgmccau.sql,05 模块归类：03_短信业务_sms,,225
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/testgmccdu.sql,05_关联系统_PLSQL/03_短信业务_sms/testgmccdu.sql,05 模块归类：03_短信业务_sms,,345
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/testhx.sql,05_关联系统_PLSQL/03_短信业务_sms/testhx.sql,05 模块归类：03_短信业务_sms,,343
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/testsms.sql,05_关联系统_PLSQL/03_短信业务_sms/testsms.sql,05 模块归类：03_短信业务_sms,,158
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sms/testsms2.sql,05_关联系统_PLSQL/03_短信业务_sms/testsms2.sql,05 模块归类：03_短信业务_sms,,343
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/recomp.sql,05_关联系统_PLSQL/02_短信网关_smssp/recomp.sql,05 模块归类：02_短信网关_smssp,,503
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/retemp.sql,05_关联系统_PLSQL/02_短信网关_smssp/retemp.sql,05 模块归类：02_短信网关_smssp,,22
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_111.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_111.sql,05 模块归类：02_短信网关_smssp,,4609
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_ay.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_ay.sql,05 模块归类：02_短信网关_smssp,,1162
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_ay_news.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_ay_news.sql,05 模块归类：02_短信网关_smssp,,3774
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_ay_sendnews.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_ay_sendnews.sql,05 模块归类：02_短信网关_smssp,,3258
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_ay_tt.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_ay_tt.sql,05 模块归类：02_短信网关_smssp,,3106
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_ay_tt_win.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_ay_tt_win.sql,05 模块归类：02_短信网关_smssp,,2329
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_car_weekly.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_car_weekly.sql,05 模块归类：02_短信网关_smssp,,6934
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_carlsberg.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_carlsberg.sql,05 模块归类：02_短信网关_smssp,,9885
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_chat.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_chat.sql,05 模块归类：02_短信网关_smssp,,18828
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_chk_szmobile.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_chk_szmobile.sql,05 模块归类：02_短信网关_smssp,,358
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_dg.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_dg.sql,05 模块归类：02_短信网关_smssp,,9069
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_footbaby.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_footbaby.sql,05 模块归类：02_短信网关_smssp,,7026
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_football.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_football.sql,05 模块归类：02_短信网关_smssp,,21650
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_football_award.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_football_award.sql,05 模块归类：02_短信网关_smssp,,4146
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_get_chat_id.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_get_chat_id.sql,05 模块归类：02_短信网关_smssp,,2266
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_get_chat_id_self.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_get_chat_id_self.sql,05 模块归类：02_短信网关_smssp,,8776
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_get_game_info.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_get_game_info.sql,05 模块归类：02_短信网关_smssp,,28467
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_mlogic_cancel_service.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_mlogic_cancel_service.sql,05 模块归类：02_短信网关_smssp,,11477
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_mlogic_sms_do.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_mlogic_sms_do.sql,05 模块归类：02_短信网关_smssp,,8708
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_open_mo.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_open_mo.sql,05 模块归类：02_短信网关_smssp,,1916
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_open_mt.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_open_mt.sql,05 模块归类：02_短信网关_smssp,,2250
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_paper_sales.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_paper_sales.sql,05 模块归类：02_短信网关_smssp,,8467
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_saloon.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_saloon.sql,05 模块归类：02_短信网关_smssp,,73686
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_saloon_adduser.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_saloon_adduser.sql,05 模块归类：02_短信网关_smssp,,5115
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_saloon_s.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_saloon_s.sql,05 模块归类：02_短信网关_smssp,,21099
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_sz_evening_paper_sms_do.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_sz_evening_paper_sms_do.sql,05 模块归类：02_短信网关_smssp,,25434
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_szhtautocar_broadcast.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_szhtautocar_broadcast.sql,05 模块归类：02_短信网关_smssp,,1913
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_szhtautocar_sms.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_szhtautocar_sms.sql,05 模块归类：02_短信网关_smssp,,4597
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_test_c.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_test_c.sql,05 模块归类：02_短信网关_smssp,,440
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_virtual_nomen.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_virtual_nomen.sql,05 模块归类：02_短信网关_smssp,,43512
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_vqt.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_vqt.sql,05 模块归类：02_短信网关_smssp,,5873
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_xl.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_xl.sql,05 模块归类：02_短信网关_smssp,,9217
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_xq.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_xq.sql,05 模块归类：02_短信网关_smssp,,11626
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/sp_xq_sendmsg.sql,05_关联系统_PLSQL/02_短信网关_smssp/sp_xq_sendmsg.sql,05 模块归类：02_短信网关_smssp,,3552
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/tr_ay_news.sql,05_关联系统_PLSQL/02_短信网关_smssp/tr_ay_news.sql,05 模块归类：02_短信网关_smssp,,1890
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/tr_dg.sql,05_关联系统_PLSQL/02_短信网关_smssp/tr_dg.sql,05 模块归类：02_短信网关_smssp,,6596
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/smssp/tr_dg_password.sql,05_关联系统_PLSQL/02_短信网关_smssp/tr_dg_password.sql,05 模块归类：02_短信网关_smssp,,1410
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/cmb.txt,05_关联系统_PLSQL/04_语音信箱_vms/cmb.txt,05 模块归类：04_语音信箱_vms,,19528
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/roam_chk.pc,05_关联系统_PLSQL/04_语音信箱_vms/roam_chk.pc,05 模块归类：04_语音信箱_vms,,869
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_gsmm.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_gsmm.sql,05 模块归类：04_语音信箱_vms,,2648
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_gsmp.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_gsmp.sql,05 模块归类：04_语音信箱_vms,,3602
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_gsmr.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_gsmr.sql,05 模块归类：04_语音信箱_vms,,1280
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_subf.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_subf.sql,05 模块归类：04_语音信箱_vms,,2774
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_subm.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_subm.sql,05 模块归类：04_语音信箱_vms,,2783
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_subp.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_subp.sql,05 模块归类：04_语音信箱_vms,,7660
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_subq.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_subq.sql,05 模块归类：04_语音信箱_vms,,943
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_subr.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_subr.sql,05 模块归类：04_语音信箱_vms,,1604
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_subu.sq_,05_关联系统_PLSQL/04_语音信箱_vms/rpc_subu.sq_,05 模块归类：04_语音信箱_vms,,8110
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpc_subu.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpc_subu.sql,05 模块归类：04_语音信箱_vms,,9125
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpcf.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpcf.sql,05 模块归类：04_语音信箱_vms,,423
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpcf_nno.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpcf_nno.sql,05 模块归类：04_语音信箱_vms,,1180
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/rpcf_stn.sql,05_关联系统_PLSQL/04_语音信箱_vms/rpcf_stn.sql,05 模块归类：04_语音信箱_vms,,1432
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/sms_post.sql,05_关联系统_PLSQL/04_语音信箱_vms/sms_post.sql,05 模块归类：04_语音信箱_vms,,2729
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/sms_rpcf.sql,05_关联系统_PLSQL/04_语音信箱_vms/sms_rpcf.sql,05 模块归类：04_语音信箱_vms,,1032
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/sp_gsite.sql,05_关联系统_PLSQL/04_语音信箱_vms/sp_gsite.sql,05 模块归类：04_语音信箱_vms,,1965
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/szcb_subu.sql,05_关联系统_PLSQL/04_语音信箱_vms/szcb_subu.sql,05 模块归类：04_语音信箱_vms,,10167
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/test.sql,05_关联系统_PLSQL/04_语音信箱_vms/test.sql,05 模块归类：04_语音信箱_vms,,671
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testgsm.sql,05_关联系统_PLSQL/04_语音信箱_vms/testgsm.sql,05 模块归类：04_语音信箱_vms,,426
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testgsmm.sql,05_关联系统_PLSQL/04_语音信箱_vms/testgsmm.sql,05 模块归类：04_语音信箱_vms,,426
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testhx.sql,05_关联系统_PLSQL/04_语音信箱_vms/testhx.sql,05 模块归类：04_语音信箱_vms,,173
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testin.sql,05_关联系统_PLSQL/04_语音信箱_vms/testin.sql,05 模块归类：04_语音信箱_vms,,136
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testmd.sql,,05 模块内重复脚本,05_关联系统_PLSQL/04_语音信箱_vms/testin.sql,136
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testrpc.sql,05_关联系统_PLSQL/04_语音信箱_vms/testrpc.sql,05 模块归类：04_语音信箱_vms,,426
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testrpc1.sql,05_关联系统_PLSQL/04_语音信箱_vms/testrpc1.sql,05 模块归类：04_语音信箱_vms,,426
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testrpc2.sql,05_关联系统_PLSQL/04_语音信箱_vms/testrpc2.sql,05 模块归类：04_语音信箱_vms,,426
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testsite.sql,05_关联系统_PLSQL/04_语音信箱_vms/testsite.sql,05 模块归类：04_语音信箱_vms,,131
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testsms.sql,05_关联系统_PLSQL/04_语音信箱_vms/testsms.sql,05 模块归类：04_语音信箱_vms,,174
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testsub.sql,05_关联系统_PLSQL/04_语音信箱_vms/testsub.sql,05 模块归类：04_语音信箱_vms,,474
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testsubf.sql,05_关联系统_PLSQL/04_语音信箱_vms/testsubf.sql,05 模块归类：04_语音信箱_vms,,426
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testup.sql,,05 模块内重复脚本,05_关联系统_PLSQL/04_语音信箱_vms/testin.sql,136
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/testvantive.sql,05_关联系统_PLSQL/04_语音信箱_vms/testvantive.sql,05 模块归类：04_语音信箱_vms,,149
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_f_roam.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_f_roam.sql,05 模块归类：04_语音信箱_vms,,557
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_f_subf.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_f_subf.sql,05 模块归类：04_语音信箱_vms,,1338
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_rmstop.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_rmstop.sql,05 模块归类：04_语音信箱_vms,,409
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_roam.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_roam.sql,05 模块归类：04_语音信箱_vms,,833
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_roamfe.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_roamfe.sql,05 模块归类：04_语音信箱_vms,,783
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_roamin.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_roamin.sql,05 模块归类：04_语音信箱_vms,,3145
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_roammd.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_roammd.sql,05 模块归类：04_语音信箱_vms,,3160
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/v_roamup.sql,05_关联系统_PLSQL/04_语音信箱_vms/v_roamup.sql,05 模块归类：04_语音信箱_vms,,2069
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/vantive_trans,05_关联系统_PLSQL/04_语音信箱_vms/vantive_trans,05 模块归类：04_语音信箱_vms,,3899392
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/vantive_trans.c,05_关联系统_PLSQL/04_语音信箱_vms/vantive_trans.c,05 模块归类：04_语音信箱_vms,,4202
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/vantive_trans.o,05_关联系统_PLSQL/04_语音信箱_vms/vantive_trans.o,05 模块归类：04_语音信箱_vms,,3728
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/vantive_trans.pc,05_关联系统_PLSQL/04_语音信箱_vms/vantive_trans.pc,05 模块归类：04_语音信箱_vms,,894
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/vms/vantive_trans.sql,05_关联系统_PLSQL/04_语音信箱_vms/vantive_trans.sql,05 模块归类：04_语音信箱_vms,,1741
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/1258.sql,05_关联系统_PLSQL/07_测试与临时/1258.sql,05 模块归类：07_测试与临时,,295
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/2003-8-14-10-44.txt,05_关联系统_PLSQL/09_说明与笔记/2003-8-14-10-44.txt,05 模块归类：09_说明与笔记,,512
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/2003-8-21.txt,05_关联系统_PLSQL/09_说明与笔记/2003-8-21.txt,05 模块归类：09_说明与笔记,,180096
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/aa.sql,05_关联系统_PLSQL/07_测试与临时/aa.sql,05 模块归类：07_测试与临时,,831
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/AddTable030729.sql,05_关联系统_PLSQL/05_批量作业/AddTable030729.sql,05 模块归类：05_批量作业,,587
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/alter.sql,05_关联系统_PLSQL/05_批量作业/alter.sql,05 模块归类：05_批量作业,,1966
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/alter2.sql,05_关联系统_PLSQL/05_批量作业/alter2.sql,05 模块归类：05_批量作业,,753
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/bat_post.sql,05_关联系统_PLSQL/01_投递与队列/bat_post.sql,05 模块归类：01_投递与队列,,659
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/bat_post_modify.sql,05_关联系统_PLSQL/01_投递与队列/bat_post_modify.sql,05 模块归类：01_投递与队列,,7041
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/bb.sql,05_关联系统_PLSQL/07_测试与临时/bb.sql,05 模块归类：07_测试与临时,,391
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/BP_DAILY.SQL,05_关联系统_PLSQL/04_报表与统计/BP_DAILY.SQL,05 模块归类：04_报表与统计,,2337
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/c_ers.sql,05_关联系统_PLSQL/05_批量作业/c_ers.sql,05 模块归类：05_批量作业,,7554
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/c_szcx.sql,05_关联系统_PLSQL/05_批量作业/c_szcx.sql,05 模块归类：05_批量作业,,3186
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/c_tc.sql,05_关联系统_PLSQL/05_批量作业/c_tc.sql,05 模块归类：05_批量作业,,1133
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/CDR查询.sql,05_关联系统_PLSQL/90_未归类散件/CDR查询.sql,05 模块归类：90_未归类散件,,1153
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/conychen.sql,05_关联系统_PLSQL/90_未归类散件/conychen.sql,05 模块归类：90_未归类散件,,1766
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/data_server.c,05_关联系统_PLSQL/08_C与ProC源码/data_server.c,05 模块归类：08_C与ProC源码,,7060
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/debit.sql,05_关联系统_PLSQL/05_批量作业/debit.sql,05 模块归类：05_批量作业,,1623
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/do_smsc_check.sql,05_关联系统_PLSQL/02_短信与消息/do_smsc_check.sql,05 模块归类：02_短信与消息,,571
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/f_get_new_page_no.sql,05_关联系统_PLSQL/90_未归类散件/f_get_new_page_no.sql,05 模块归类：90_未归类散件,,972
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/f_get_stn_id.sql,05_关联系统_PLSQL/90_未归类散件/f_get_stn_id.sql,05 模块归类：90_未归类散件,,1560
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/fee.sql,05_关联系统_PLSQL/03_计费与账务/fee.sql,05 模块归类：03_计费与账务,,1710
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_ASSURE.SQL,05_关联系统_PLSQL/05_批量作业/G_ASSURE.SQL,05 模块归类：05_批量作业,,4253
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_AUTOPY.SQL,05_关联系统_PLSQL/05_批量作业/G_AUTOPY.SQL,05 模块归类：05_批量作业,,3811
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_AUTORD.SQL,05_关联系统_PLSQL/05_批量作业/G_AUTORD.SQL,05 模块归类：05_批量作业,,1639
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_AUTOWF.SQL,05_关联系统_PLSQL/05_批量作业/G_AUTOWF.SQL,05 模块归类：05_批量作业,,3138
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_CHECK.SQL,05_关联系统_PLSQL/05_批量作业/G_CHECK.SQL,05 模块归类：05_批量作业,,1239
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_CHECKB.SQL,05_关联系统_PLSQL/05_批量作业/G_CHECKB.SQL,05 模块归类：05_批量作业,,1187
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_DELOP.SQL,05_关联系统_PLSQL/05_批量作业/G_DELOP.SQL,05 模块归类：05_批量作业,,3005
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_DELR2.SQL,05_关联系统_PLSQL/05_批量作业/G_DELR2.SQL,05 模块归类：05_批量作业,,2311
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_DELREC.SQL,05_关联系统_PLSQL/05_批量作业/G_DELREC.SQL,05 模块归类：05_批量作业,,7463
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_DELSTP.SQL,05_关联系统_PLSQL/05_批量作业/G_DELSTP.SQL,05 模块归类：05_批量作业,,1484
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_F_GACC.SQL,05_关联系统_PLSQL/03_计费与账务/G_F_GACC.SQL,05 模块归类：03_计费与账务,,3133
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_F_GIDD.SQL,05_关联系统_PLSQL/03_计费与账务/G_F_GIDD.SQL,05 模块归类：03_计费与账务,,583
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_F_GRM.SQL,05_关联系统_PLSQL/03_计费与账务/G_F_GRM.SQL,05 模块归类：03_计费与账务,,592
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_F_GSS.SQL,05_关联系统_PLSQL/03_计费与账务/G_F_GSS.SQL,05 模块归类：03_计费与账务,,2289
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_F_GST.SQL,05_关联系统_PLSQL/03_计费与账务/G_F_GST.SQL,05 模块归类：03_计费与账务,,714
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_F_NTSB.SQL,05_关联系统_PLSQL/03_计费与账务/G_F_NTSB.SQL,05 模块归类：03_计费与账务,,578
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_FINDEL.SQL,05_关联系统_PLSQL/05_批量作业/G_FINDEL.SQL,05 模块归类：05_批量作业,,2197
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_HFEEIN.SQL,05_关联系统_PLSQL/03_计费与账务/G_HFEEIN.SQL,05 模块归类：03_计费与账务,,672
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_HSTOP.SQL,05_关联系统_PLSQL/05_批量作业/G_HSTOP.SQL,05 模块归类：05_批量作业,,3495
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_INSOPF.SQL,05_关联系统_PLSQL/05_批量作业/G_INSOPF.SQL,05 模块归类：05_批量作业,,1384
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_LATEF.SQL,05_关联系统_PLSQL/05_批量作业/G_LATEF.SQL,05 模块归类：05_批量作业,,3260
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_LIC.SQL,05_关联系统_PLSQL/05_批量作业/G_LIC.SQL,05 模块归类：05_批量作业,,885
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_MDFEE.SQL,05_关联系统_PLSQL/03_计费与账务/G_MDFEE.SQL,05 模块归类：03_计费与账务,,17682
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_MDUPDT.SQL,05_关联系统_PLSQL/05_批量作业/G_MDUPDT.SQL,05 模块归类：05_批量作业,,29324
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_MONTH.SQL,05_关联系统_PLSQL/05_批量作业/G_MONTH.SQL,05 模块归类：05_批量作业,,9011
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_OPFEE.SQL,05_关联系统_PLSQL/03_计费与账务/G_OPFEE.SQL,05 模块归类：03_计费与账务,,9397
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_OPUPDT.SQL,05_关联系统_PLSQL/05_批量作业/G_OPUPDT.SQL,05 模块归类：05_批量作业,,5108
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_POST.SQL,05_关联系统_PLSQL/05_批量作业/G_POST.SQL,05 模块归类：05_批量作业,,5931
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_POST_R.SQL,05_关联系统_PLSQL/05_批量作业/G_POST_R.SQL,05 模块归类：05_批量作业,,657
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_RECUP.SQL,05_关联系统_PLSQL/05_批量作业/G_RECUP.SQL,05 模块归类：05_批量作业,,5948
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/g_report.sql,05_关联系统_PLSQL/04_报表与统计/g_report.sql,05 模块归类：04_报表与统计,,8272
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_REVMD.SQL,05_关联系统_PLSQL/05_批量作业/G_REVMD.SQL,05 模块归类：05_批量作业,,19882
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_SCANRP.SQL,05_关联系统_PLSQL/05_批量作业/G_SCANRP.SQL,05 模块归类：05_批量作业,,2569
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_SCANSD.SQL,05_关联系统_PLSQL/05_批量作业/G_SCANSD.SQL,05 模块归类：05_批量作业,,1700
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_SETTLE.SQL,05_关联系统_PLSQL/05_批量作业/G_SETTLE.SQL,05 模块归类：05_批量作业,,4784
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_SFEEIN.SQL,05_关联系统_PLSQL/03_计费与账务/G_SFEEIN.SQL,05 模块归类：03_计费与账务,,4251
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_STOP.SQL,05_关联系统_PLSQL/05_批量作业/G_STOP.SQL,05 模块归类：05_批量作业,,3637
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_UPDCOD.SQL,05_关联系统_PLSQL/05_批量作业/G_UPDCOD.SQL,05 模块归类：05_批量作业,,791
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_V_WA1.SQL,05_关联系统_PLSQL/02_短信与消息/G_V_WA1.SQL,05 模块归类：02_短信与消息,,1907
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_V_WA2.SQL,05_关联系统_PLSQL/02_短信与消息/G_V_WA2.SQL,05 模块归类：02_短信与消息,,1893
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_V_WCHF.SQL,05_关联系统_PLSQL/02_短信与消息/G_V_WCHF.SQL,05 模块归类：02_短信与消息,,1977
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_V_WHF.SQL,05_关联系统_PLSQL/02_短信与消息/G_V_WHF.SQL,05 模块归类：02_短信与消息,,724
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_V_WMVF.SQL,05_关联系统_PLSQL/02_短信与消息/G_V_WMVF.SQL,05 模块归类：02_短信与消息,,1736
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_V_WVMS.SQL,05_关联系统_PLSQL/02_短信与消息/G_V_WVMS.SQL,05 模块归类：02_短信与消息,,1413
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_VMSGT.SQL,05_关联系统_PLSQL/05_批量作业/G_VMSGT.SQL,05 模块归类：05_批量作业,,1148
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_VMSSD.SQL,05_关联系统_PLSQL/05_批量作业/G_VMSSD.SQL,05 模块归类：05_批量作业,,2424
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/G_VMSSET.SQL,05_关联系统_PLSQL/05_批量作业/G_VMSSET.SQL,05 模块归类：05_批量作业,,2457
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/grouppaging.c,05_关联系统_PLSQL/08_C与ProC源码/grouppaging.c,05 模块归类：08_C与ProC源码,,6743
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMHSTOP.SQL,05_关联系统_PLSQL/90_未归类散件/GSMHSTOP.SQL,05 模块归类：90_未归类散件,,226
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMLATEF.SQL,05_关联系统_PLSQL/90_未归类散件/GSMLATEF.SQL,05 模块归类：90_未归类散件,,223
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMONTH.SQL,05_关联系统_PLSQL/90_未归类散件/GSMONTH.SQL,05 模块归类：90_未归类散件,,271
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMPOST.SQL,05_关联系统_PLSQL/90_未归类散件/GSMPOST.SQL,05 模块归类：90_未归类散件,,175
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMRPOST.SQL,05_关联系统_PLSQL/90_未归类散件/GSMRPOST.SQL,05 模块归类：90_未归类散件,,225
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMSETT.SQL,05_关联系统_PLSQL/90_未归类散件/GSMSETT.SQL,05 模块归类：90_未归类散件,,253
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMSP.SQL,05_关联系统_PLSQL/90_未归类散件/GSMSP.SQL,05 模块归类：90_未归类散件,,258
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/GSMSTOP.SQL,05_关联系统_PLSQL/90_未归类散件/GSMSTOP.SQL,05 模块归类：90_未归类散件,,215
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/hello.sql,05_关联系统_PLSQL/07_测试与临时/hello.sql,05 模块归类：07_测试与临时,,2279
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/inter.sql,05_关联系统_PLSQL/01_投递与队列/inter.sql,05 模块归类：01_投递与队列,,6130
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ip_call_trigger.sql,05_关联系统_PLSQL/90_未归类散件/ip_call_trigger.sql,05 模块归类：90_未归类散件,,1150
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/M_COM.SQL,05_关联系统_PLSQL/90_未归类散件/M_COM.SQL,05 模块归类：90_未归类散件,,2803
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/M_CUST.SQL,05_关联系统_PLSQL/90_未归类散件/M_CUST.SQL,05 模块归类：90_未归类散件,,6090
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/MAIN.SQL,05_关联系统_PLSQL/05_批量作业/MAIN.SQL,05 模块归类：05_批量作业,,3273
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/MON.SQL,05_关联系统_PLSQL/04_报表与统计/MON.SQL,05 模块归类：04_报表与统计,,15981
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/myskt.c,05_关联系统_PLSQL/08_C与ProC源码/myskt.c,05 模块归类：08_C与ProC源码,,1772
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/newyears.sql,05_关联系统_PLSQL/06_客户与号码/newyears.sql,05 模块归类：06_客户与号码,,2551
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/p_smsswitch_web.sql,05_关联系统_PLSQL/02_短信与消息/p_smsswitch_web.sql,05 模块归类：02_短信与消息,,1629
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/pkg_smsc_card.sql,05_关联系统_PLSQL/02_短信与消息/pkg_smsc_card.sql,05 模块归类：02_短信与消息,,8555
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/pkg_smsc_card_head.sql,05_关联系统_PLSQL/02_短信与消息/pkg_smsc_card_head.sql,05 模块归类：02_短信与消息,,605
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/post_mupp.sql,05_关联系统_PLSQL/01_投递与队列/post_mupp.sql,05 模块归类：01_投递与队列,,3978
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/psend.pc,05_关联系统_PLSQL/01_投递与队列/psend.pc,05 模块归类：01_投递与队列,,8174
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/reco_pag.sql,05_关联系统_PLSQL/02_短信与消息/reco_pag.sql,05 模块归类：02_短信与消息,,3593
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/relay_hk.c,05_关联系统_PLSQL/08_C与ProC源码/relay_hk.c,05 模块归类：08_C与ProC源码,,23360
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/relayhk.c,05_关联系统_PLSQL/08_C与ProC源码/relayhk.c,05 模块归类：08_C与ProC源码,,30788
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/roamproc.sql,05_关联系统_PLSQL/05_批量作业/roamproc.sql,05 模块归类：05_批量作业,,34042
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/s_dms.sql,05_关联系统_PLSQL/05_批量作业/s_dms.sql,05 模块归类：05_批量作业,,11706
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/s_test.sql,05_关联系统_PLSQL/90_未归类散件/s_test.sql,05 模块归类：90_未归类散件,,8322
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/scanroam.pc,05_关联系统_PLSQL/01_投递与队列/scanroam.pc,05 模块归类：01_投递与队列,,3288
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/send_a5530.sql,05_关联系统_PLSQL/06_客户与号码/send_a5530.sql,05 模块归类：06_客户与号码,,7425
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/send_a_new.sql,05_关联系统_PLSQL/06_客户与号码/send_a_new.sql,05 模块归类：06_客户与号码,,9815
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/send_a_old.sql,05_关联系统_PLSQL/06_客户与号码/send_a_old.sql,05 模块归类：06_客户与号码,,6087
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ser_stop.sql,05_关联系统_PLSQL/01_投递与队列/ser_stop.sql,05 模块归类：01_投递与队列,,6455
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ser_stop5530.sql,05_关联系统_PLSQL/01_投递与队列/ser_stop5530.sql,05 模块归类：01_投递与队列,,5880
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ser_stop5530_new.sql,05_关联系统_PLSQL/01_投递与队列/ser_stop5530_new.sql,05 模块归类：01_投递与队列,,5915
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/ser_stop_new.sql,05_关联系统_PLSQL/01_投递与队列/ser_stop_new.sql,05 模块归类：01_投递与队列,,5821
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sf_check_account.sql,05_关联系统_PLSQL/03_计费与账务/sf_check_account.sql,05 模块归类：03_计费与账务,,575
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sf_upper.sql,05_关联系统_PLSQL/03_计费与账务/sf_upper.sql,05 模块归类：03_计费与账务,,928
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sf_upper_money.sql,05_关联系统_PLSQL/03_计费与账务/sf_upper_money.sql,05 模块归类：03_计费与账务,,2408
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sf_upp~2.sql,05_关联系统_PLSQL/03_计费与账务/sf_upp~2.sql,05 模块归类：03_计费与账务,,3098
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/SG_CODE.TXT,05_关联系统_PLSQL/09_说明与笔记/SG_CODE.TXT,05 模块归类：09_说明与笔记,,2935
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/slt.sql,05_关联系统_PLSQL/90_未归类散件/slt.sql,05 模块归类：90_未归类散件,,3086
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/SMSC.SQL,05_关联系统_PLSQL/02_短信与消息/SMSC.SQL,05 模块归类：02_短信与消息,,322
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_1258_chk.sql,05_关联系统_PLSQL/06_客户与号码/sp_1258_chk.sql,05 模块归类：06_客户与号码,,2356
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_1258_vol.sql,05_关联系统_PLSQL/06_客户与号码/sp_1258_vol.sql,05 模块归类：06_客户与号码,,9431
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_1258_web.sql,05_关联系统_PLSQL/06_客户与号码/sp_1258_web.sql,05 模块归类：06_客户与号码,,1317
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_acc_location_report.txt,05_关联系统_PLSQL/03_计费与账务/sp_acc_location_report.txt,05 模块归类：03_计费与账务,,3525
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_acc_report.sql,05_关联系统_PLSQL/03_计费与账务/sp_acc_report.sql,05 模块归类：03_计费与账务,,6598
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_async.sql,05_关联系统_PLSQL/01_投递与队列/sp_async.sql,05 模块归类：01_投递与队列,,29666
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_async_bpgsm.sql,05_关联系统_PLSQL/01_投递与队列/sp_async_bpgsm.sql,05 模块归类：01_投递与队列,,27228
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_async_bpgsm_old.sql,05_关联系统_PLSQL/01_投递与队列/sp_async_bpgsm_old.sql,05 模块归类：01_投递与队列,,26883
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_back_no.sql,05_关联系统_PLSQL/03_计费与账务/sp_back_no.sql,05 模块归类：03_计费与账务,,3202
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_back_no_month.sql,05_关联系统_PLSQL/03_计费与账务/sp_back_no_month.sql,05 模块归类：03_计费与账务,,2950
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_bat_sendsms.sql,05_关联系统_PLSQL/90_未归类散件/sp_bat_sendsms.sql,05 模块归类：90_未归类散件,,798
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_bazaar_open.sql,05_关联系统_PLSQL/06_客户与号码/sp_bazaar_open.sql,05 模块归类：06_客户与号码,,12342
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_bazaar_open_rpc.sql,05_关联系统_PLSQL/06_客户与号码/sp_bazaar_open_rpc.sql,05 模块归类：06_客户与号码,,1458
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_bazaar_open_rpc_chk.sql,05_关联系统_PLSQL/06_客户与号码/sp_bazaar_open_rpc_chk.sql,05 模块归类：06_客户与号码,,2359
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_bazaar_test.sql,05_关联系统_PLSQL/06_客户与号码/sp_bazaar_test.sql,05 模块归类：06_客户与号码,,542
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_bp_daily.sql,05_关联系统_PLSQL/03_计费与账务/sp_bp_daily.sql,05 模块归类：03_计费与账务,,32585
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_build_bpgsm_data.sql,05_关联系统_PLSQL/01_投递与队列/sp_build_bpgsm_data.sql,05 模块归类：01_投递与队列,,26226
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_build_smsc_data.sql,05_关联系统_PLSQL/01_投递与队列/sp_build_smsc_data.sql,05 模块归类：01_投递与队列,,3408
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_build_smsc_paging.sql,05_关联系统_PLSQL/01_投递与队列/sp_build_smsc_paging.sql,05 模块归类：01_投递与队列,,15665
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cacu_guarant.sql,05_关联系统_PLSQL/03_计费与账务/sp_cacu_guarant.sql,05 模块归类：03_计费与账务,,1717
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_calcu_bas.sql,05_关联系统_PLSQL/03_计费与账务/sp_calcu_bas.sql,05 模块归类：03_计费与账务,,4292
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_calcu_free.sql,05_关联系统_PLSQL/03_计费与账务/sp_calcu_free.sql,05 模块归类：03_计费与账务,,6179
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_calcu_free_fee.sql,05_关联系统_PLSQL/03_计费与账务/sp_calcu_free_fee.sql,05 模块归类：03_计费与账务,,3977
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_calcu_temp.sql,05_关联系统_PLSQL/03_计费与账务/sp_calcu_temp.sql,05 模块归类：03_计费与账务,,3085
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_calcu_test.sql,05_关联系统_PLSQL/03_计费与账务/sp_calcu_test.sql,05 模块归类：03_计费与账务,,934
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_callmsg_parm.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_callmsg_parm.sql,7183
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_callmsg_pay.sql,05_关联系统_PLSQL/02_短信与消息/sp_callmsg_pay.sql,05 模块归类：02_短信与消息,,5563
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_callmsg_pay_030605.sql,05_关联系统_PLSQL/02_短信与消息/sp_callmsg_pay_030605.sql,05 模块归类：02_短信与消息,,7047
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cancel_service.sql,05_关联系统_PLSQL/90_未归类散件/sp_cancel_service.sql,05 模块归类：90_未归类散件,,7305
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check.sql,,05 模块内重复脚本,05_关联系统_PLSQL/07_投递_post/sp_check.sql,5618
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_account.sql,05_关联系统_PLSQL/04_报表与统计/sp_check_account.sql,05 模块归类：04_报表与统计,,13251
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_account_bk.sql,05_关联系统_PLSQL/04_报表与统计/sp_check_account_bk.sql,05 模块归类：04_报表与统计,,10779
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_balance.sql,05_关联系统_PLSQL/90_未归类散件/sp_check_balance.sql,05 模块归类：90_未归类散件,,925
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_capcode.sql,05_关联系统_PLSQL/90_未归类散件/sp_check_capcode.sql,05 模块归类：90_未归类散件,,692
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_input.sql,05_关联系统_PLSQL/90_未归类散件/sp_check_input.sql,05 模块归类：90_未归类散件,,5238
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_input_0417.sql,05_关联系统_PLSQL/90_未归类散件/sp_check_input_0417.sql,05 模块归类：90_未归类散件,,2179
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_input_0507.sql,05_关联系统_PLSQL/90_未归类散件/sp_check_input_0507.sql,05 模块归类：90_未归类散件,,3440
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_check_user_account.sql,05_关联系统_PLSQL/90_未归类散件/sp_check_user_account.sql,05 模块归类：90_未归类散件,,1373
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_chpag.sql,05_关联系统_PLSQL/02_短信与消息/sp_chpag.sql,05 模块归类：02_短信与消息,,7048
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cmis_proc.sql,05_关联系统_PLSQL/03_计费与账务/sp_cmis_proc.sql,05 模块归类：03_计费与账务,,26730
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cmis_proc_batch.sql,05_关联系统_PLSQL/03_计费与账务/sp_cmis_proc_batch.sql,05 模块归类：03_计费与账务,,28308
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cmis_proc_forecast.sql,05_关联系统_PLSQL/03_计费与账务/sp_cmis_proc_forecast.sql,05 模块归类：03_计费与账务,,4437
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cmis_proc_pay.sql,05_关联系统_PLSQL/03_计费与账务/sp_cmis_proc_pay.sql,05 模块归类：03_计费与账务,,7499
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cmis_proc_settle.sql,05_关联系统_PLSQL/03_计费与账务/sp_cmis_proc_settle.sql,05 模块归类：03_计费与账务,,6892
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_cust_lost_1258.sql,05_关联系统_PLSQL/06_客户与号码/sp_cust_lost_1258.sql,05 模块归类：06_客户与号码,,3233
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_debit_note.sql,05_关联系统_PLSQL/03_计费与账务/sp_debit_note.sql,05 模块归类：03_计费与账务,,1272
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_debit_note_det.sql,05_关联系统_PLSQL/03_计费与账务/sp_debit_note_det.sql,05 模块归类：03_计费与账务,,3317
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_debit_note_receipt.sql,05_关联系统_PLSQL/03_计费与账务/sp_debit_note_receipt.sql,05 模块归类：03_计费与账务,,1772
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_debit_note_report.sql,05_关联系统_PLSQL/03_计费与账务/sp_debit_note_report.sql,05 模块归类：03_计费与账务,,1757
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_del_smscust.sql,05_关联系统_PLSQL/06_客户与号码/sp_del_smscust.sql,05 模块归类：06_客户与号码,,3046
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_delete1258.sql,05_关联系统_PLSQL/06_客户与号码/sp_delete1258.sql,05 模块归类：06_客户与号码,,718
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_delete_smscust.sql,05_关联系统_PLSQL/06_客户与号码/sp_delete_smscust.sql,05 模块归类：06_客户与号码,,2670
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_modi_fee.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_modi_fee.sql,05 模块归类：06_客户与号码,,1424
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_modi_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_modi_info.sql,05 模块归类：06_客户与号码,,5556
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_open.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_open.sql,05 模块归类：06_客户与号码,,3322
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_open_fee.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_open_fee.sql,05 模块归类：06_客户与号码,,1978
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_post.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_post.sql,05 模块归类：06_客户与号码,,5081
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_receipt.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_receipt.sql,05 模块归类：06_客户与号码,,3005
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_receipt_fee.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_receipt_fee.sql,05 模块归类：06_客户与号码,,2721
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dms_voild.sql,05_关联系统_PLSQL/06_客户与号码/sp_dms_voild.sql,05 模块归类：06_客户与号码,,5387
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dueto_dy.sql,05_关联系统_PLSQL/90_未归类散件/sp_dueto_dy.sql,05 模块归类：90_未归类散件,,3443
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_dz_info.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_dz_info.sql,2524
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_ers_date_report.sql,05_关联系统_PLSQL/03_计费与账务/sp_ers_date_report.sql,05 模块归类：03_计费与账务,,4857
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_ers_outprice.sql,05_关联系统_PLSQL/03_计费与账务/sp_ers_outprice.sql,05 模块归类：03_计费与账务,,2220
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_ers_site_report.sql,05_关联系统_PLSQL/03_计费与账务/sp_ers_site_report.sql,05 模块归类：03_计费与账务,,4778
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_exchange_data.sql,05_关联系统_PLSQL/06_客户与号码/sp_exchange_data.sql,05 模块归类：06_客户与号码,,2255
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_feesettle_month.sql,05_关联系统_PLSQL/03_计费与账务/sp_feesettle_month.sql,05 模块归类：03_计费与账务,,5471
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_fetch_switch_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_fetch_switch_info.sql,05 模块归类：06_客户与号码,,1483
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_fina.sql,05_关联系统_PLSQL/03_计费与账务/sp_fina.sql,05 模块归类：03_计费与账务,,4135
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_gen_daily_report.sql,05_关联系统_PLSQL/04_报表与统计/sp_gen_daily_report.sql,05 模块归类：04_报表与统计,,4618
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_cs_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_cs_info.sql,05 模块归类：06_客户与号码,,2672
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_curdate.sql,,05 模块内重复脚本,05_关联系统_PLSQL/09_移动信息平台_cm_mobile_infoplatform_sp/sp_get_curdate.prc,311
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_dc_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_dc_info.sql,05 模块归类：06_客户与号码,,3805
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_dc_info_test.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_get_dc_info_test.sql,3818
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_dcjh_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_dcjh_info.sql,05 模块归类：06_客户与号码,,6117
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_fee_parm.sql,05_关联系统_PLSQL/03_计费与账务/sp_get_fee_parm.sql,05 模块归类：03_计费与账务,,3400
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_fee_parm0507.sql,05_关联系统_PLSQL/03_计费与账务/sp_get_fee_parm0507.sql,05 模块归类：03_计费与账务,,2465
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_feeparm_action.prc,05_关联系统_PLSQL/03_计费与账务/sp_get_feeparm_action.prc,05 模块归类：03_计费与账务,,3120
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_feeparm_action.sql,05_关联系统_PLSQL/03_计费与账务/sp_get_feeparm_action.sql,05 模块归类：03_计费与账务,,3665
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_feeparm_action0507.sql,05_关联系统_PLSQL/03_计费与账务/sp_get_feeparm_action0507.sql,05 模块归类：03_计费与账务,,2758
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/SP_GET_GAME_INFO.prc,05_关联系统_PLSQL/06_客户与号码/SP_GET_GAME_INFO.prc,05 模块归类：06_客户与号码,,16383
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_game_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_game_info.sql,05 模块归类：06_客户与号码,,19961
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_game_info_0417.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_game_info_0417.sql,05 模块归类：06_客户与号码,,13844
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_game_info_0507.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_game_info_0507.sql,05 模块归类：06_客户与号码,,13855
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_game_info_0722.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_game_info_0722.sql,05 模块归类：06_客户与号码,,19536
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_help_info.sql,05_关联系统_PLSQL/02_短信与消息/sp_get_help_info.sql,05 模块归类：02_短信与消息,,1568
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_help_info_lt.sql,05_关联系统_PLSQL/02_短信与消息/sp_get_help_info_lt.sql,05 模块归类：02_短信与消息,,2981
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_help_info_one.sql,05_关联系统_PLSQL/02_短信与消息/sp_get_help_info_one.sql,05 模块归类：02_短信与消息,,3310
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_help_yd.sql,05_关联系统_PLSQL/02_短信与消息/sp_get_help_yd.sql,05 模块归类：02_短信与消息,,1995
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_longnb_info.sql,05_关联系统_PLSQL/02_短信与消息/sp_get_longnb_info.sql,05 模块归类：02_短信与消息,,2306
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_sh_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_get_sh_info.sql,05 模块归类：06_客户与号码,,1237
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_special_info.sql,05_关联系统_PLSQL/02_短信与消息/sp_get_special_info.sql,05 模块归类：02_短信与消息,,6411
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_get_user_game_info.prc,05_关联系统_PLSQL/06_客户与号码/sp_get_user_game_info.prc,05 模块归类：06_客户与号码,,10532
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/SP_GMPR.SQL,05_关联系统_PLSQL/90_未归类散件/SP_GMPR.SQL,05 模块归类：90_未归类散件,,1866
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_gsm_daily.sql,05_关联系统_PLSQL/04_报表与统计/sp_gsm_daily.sql,05 模块归类：04_报表与统计,,26552
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_gsm_daily_all.sql,05_关联系统_PLSQL/04_报表与统计/sp_gsm_daily_all.sql,05 模块归类：04_报表与统计,,24136
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_gsm_opr_daily.sql,05_关联系统_PLSQL/04_报表与统计/sp_gsm_opr_daily.sql,05 模块归类：04_报表与统计,,23108
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_gsm_test.sql,05_关联系统_PLSQL/90_未归类散件/sp_gsm_test.sql,05 模块归类：90_未归类散件,,5243
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_gz.sql,05_关联系统_PLSQL/90_未归类散件/sp_gz.sql,05 模块归类：90_未归类散件,,1267
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_info_change.sql,05_关联系统_PLSQL/06_客户与号码/sp_info_change.sql,05 模块归类：06_客户与号码,,6787
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_info_dele.sql,05_关联系统_PLSQL/06_客户与号码/sp_info_dele.sql,05 模块归类：06_客户与号码,,803
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_insert_msglog.sql,05_关联系统_PLSQL/02_短信与消息/sp_insert_msglog.sql,05 模块归类：02_短信与消息,,1033
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_insert_oldcust.sql.txt,05_关联系统_PLSQL/09_说明与笔记/sp_insert_oldcust.sql.txt,05 模块归类：09_说明与笔记,,3619
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_insert_to_m_visa_info.sql,05_关联系统_PLSQL/90_未归类散件/sp_insert_to_m_visa_info.sql,05 模块归类：90_未归类散件,,1676
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_inv.sql,05_关联系统_PLSQL/03_计费与账务/sp_inv.sql,05 模块归类：03_计费与账务,,1001
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_ip_all_list.sql,05_关联系统_PLSQL/06_客户与号码/sp_ip_all_list.sql,05 模块归类：06_客户与号码,,1760
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_ltbatchmsg_parm.sql,05_关联系统_PLSQL/02_短信与消息/sp_ltbatchmsg_parm.sql,05 模块归类：02_短信与消息,,1301
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_m_debit.sql,05_关联系统_PLSQL/03_计费与账务/sp_m_debit.sql,05 模块归类：03_计费与账务,,877
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_mlogic_test.sql,05_关联系统_PLSQL/90_未归类散件/sp_mlogic_test.sql,05 模块归类：90_未归类散件,,962
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_mon_addvol_order.sql,05_关联系统_PLSQL/06_客户与号码/sp_mon_addvol_order.sql,05 模块归类：06_客户与号码,,1129
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_mot_log.sql,05_关联系统_PLSQL/02_短信与消息/sp_mot_log.sql,05 模块归类：02_短信与消息,,2665
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_mot_log_0507.sql,05_关联系统_PLSQL/02_短信与消息/sp_mot_log_0507.sql,05 模块归类：02_短信与消息,,2416
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_msg_filter.sql,05_关联系统_PLSQL/02_短信与消息/sp_msg_filter.sql,05 模块归类：02_短信与消息,,1284
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_msglog_bak.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_msglog_bak.sql,1666
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_mvno_web_report.sql,05_关联系统_PLSQL/04_报表与统计/sp_mvno_web_report.sql,05 模块归类：04_报表与统计,,1824
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_ordermsg_anssay.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_ordermsg_anssay.sql,2135
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_paging_get_sub_fee.sql,05_关联系统_PLSQL/06_客户与号码/sp_paging_get_sub_fee.sql,05 模块归类：06_客户与号码,,16815
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_portsettle_daily.sql,05_关联系统_PLSQL/04_报表与统计/sp_portsettle_daily.sql,05 模块归类：04_报表与统计,,2391
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_portsettle_month.sql,05_关联系统_PLSQL/04_报表与统计/sp_portsettle_month.sql,05 模块归类：04_报表与统计,,1820
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_post_ip.sql,05_关联系统_PLSQL/01_投递与队列/sp_post_ip.sql,05 模块归类：01_投递与队列,,3690
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_post_tran.sql,05_关联系统_PLSQL/01_投递与队列/sp_post_tran.sql,05 模块归类：01_投递与队列,,3413
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postc.sql,05_关联系统_PLSQL/01_投递与队列/sp_postc.sql,05 模块归类：01_投递与队列,,6658
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postd.sql,05_关联系统_PLSQL/01_投递与队列/sp_postd.sql,05 模块归类：01_投递与队列,,3833
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postd_mupp.sql,05_关联系统_PLSQL/01_投递与队列/sp_postd_mupp.sql,05 模块归类：01_投递与队列,,2584
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postm.sql,05_关联系统_PLSQL/01_投递与队列/sp_postm.sql,05 模块归类：01_投递与队列,,10584
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postm_daniel.sql,05_关联系统_PLSQL/01_投递与队列/sp_postm_daniel.sql,05 模块归类：01_投递与队列,,10941
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postp.sql,05_关联系统_PLSQL/01_投递与队列/sp_postp.sql,05 模块归类：01_投递与队列,,7424
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postp_long.sql,05_关联系统_PLSQL/01_投递与队列/sp_postp_long.sql,05 模块归类：01_投递与队列,,5768
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postp_mupp.sql,05_关联系统_PLSQL/01_投递与队列/sp_postp_mupp.sql,05 模块归类：01_投递与队列,,5740
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postr.sql,,05 模块内重复脚本,05_关联系统_PLSQL/07_投递_post/sp_postr.sql,3142
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postw.sql,05_关联系统_PLSQL/01_投递与队列/sp_postw.sql,05 模块归类：01_投递与队列,,5544
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postw2.sql,05_关联系统_PLSQL/01_投递与队列/sp_postw2.sql,05 模块归类：01_投递与队列,,4919
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postw_mupp.sql,05_关联系统_PLSQL/01_投递与队列/sp_postw_mupp.sql,05 模块归类：01_投递与队列,,4034
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postw_silent.sql,05_关联系统_PLSQL/01_投递与队列/sp_postw_silent.sql,05 模块归类：01_投递与队列,,5219
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_postw_silent_nodel.sql,05_关联系统_PLSQL/01_投递与队列/sp_postw_silent_nodel.sql,05 模块归类：01_投递与队列,,4969
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_receive_mt_info.sql,05_关联系统_PLSQL/02_短信与消息/sp_receive_mt_info.sql,05 模块归类：02_短信与消息,,2241
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_reply_bank_del.sql,05_关联系统_PLSQL/04_报表与统计/sp_reply_bank_del.sql,05 模块归类：04_报表与统计,,7054
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_reply_km_bank_del.txt,05_关联系统_PLSQL/04_报表与统计/sp_reply_km_bank_del.txt,05 模块归类：04_报表与统计,,7079
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_reply_kmsh_bank.txt,05_关联系统_PLSQL/04_报表与统计/sp_reply_kmsh_bank.txt,05 模块归类：04_报表与统计,,9701
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_reply_sh_bank.sql,05_关联系统_PLSQL/04_报表与统计/sp_reply_sh_bank.sql,05 模块归类：04_报表与统计,,9668
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_ret_guarant.sql,05_关联系统_PLSQL/03_计费与账务/sp_ret_guarant.sql,05 模块归类：03_计费与账务,,4186
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_scan.sql,,05 模块内重复脚本,05_关联系统_PLSQL/07_投递_post/sp_scan.sql,4230
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send1258.sql,05_关联系统_PLSQL/02_短信与消息/sp_send1258.sql,05 模块归类：02_短信与消息,,996
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_callmsg.sql,05_关联系统_PLSQL/02_短信与消息/sp_send_callmsg.sql,05 模块归类：02_短信与消息,,2940
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_callmsg1.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_send_callmsg1.sql,1317
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_dxl.sql,05_关联系统_PLSQL/02_短信与消息/sp_send_dxl.sql,05 模块归类：02_短信与消息,,1407
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_fee_for_oldcust.sql,05_关联系统_PLSQL/02_短信与消息/sp_send_fee_for_oldcust.sql,05 模块归类：02_短信与消息,,3166
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_info.sql,05_关联系统_PLSQL/02_短信与消息/sp_send_info.sql,05 模块归类：02_短信与消息,,1222
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_mwfee.sql,05_关联系统_PLSQL/02_短信与消息/sp_send_mwfee.sql,05 模块归类：02_短信与消息,,2031
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_ordermsg.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg.sql,4308
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_ordermsg10.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg10.sql,4297
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_ordermsg15.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg15.sql,4297
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_ordermsg30.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg30.sql,4297
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_ordermsg45.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_send_ordermsg45.sql,4269
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_send_shortnews.sql,05_关联系统_PLSQL/02_短信与消息/sp_send_shortnews.sql,05 模块归类：02_短信与消息,,2564
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sendin_callmsg1.sql,05_关联系统_PLSQL/02_短信与消息/sp_sendin_callmsg1.sql,05 模块归类：02_短信与消息,,7979
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sendsms_info.sql,05_关联系统_PLSQL/02_短信与消息/sp_sendsms_info.sql,05 模块归类：02_短信与消息,,404
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sendto_callmsg1.sql,05_关联系统_PLSQL/02_短信与消息/sp_sendto_callmsg1.sql,05 模块归类：02_短信与消息,,7251
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_card_open.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_card_open.sql,05 模块归类：02_短信与消息,,5362
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_delete.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_delete.sql,05 模块归类：02_短信与消息,,2120
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_fromhx.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_fromhx.sql,05 模块归类：02_短信与消息,,8036
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_getdata_fromhx.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_getdata_fromhx.sql,05 模块归类：02_短信与消息,,8858
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_inquiry.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_inquiry.sql,05 模块归类：02_短信与消息,,1927
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_post_data.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_post_data.sql,05 模块归类：02_短信与消息,,4954
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_post_data_plus.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_post_data_plus.sql,05 模块归类：02_短信与消息,,1154
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_post_data_silence.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_post_data_silence.sql,05 模块归类：02_短信与消息,,5011
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_scan.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_scan.sql,05 模块归类：02_短信与消息,,1212
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_transmit_data.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_transmit_data.sql,05 模块归类：02_短信与消息,,11690
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sms_transmit_fail.sql,05_关联系统_PLSQL/02_短信与消息/sp_sms_transmit_fail.sql,05 模块归类：02_短信与消息,,1971
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_card_open.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_card_open.sql,05 模块归类：02_短信与消息,,4492
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_card_pay.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_card_pay.sql,05 模块归类：02_短信与消息,,4388
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_copy.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_copy.sql,05 模块归类：02_短信与消息,,995
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_open.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_open.sql,05 模块归类：02_短信与消息,,8053
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_open_gsm.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_open_gsm.sql,05 模块归类：02_短信与消息,,10444
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_report.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_report.sql,05 模块归类：02_短信与消息,,1656
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_report_jx.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_report_jx.sql,05 模块归类：02_短信与消息,,1657
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_report_sh.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_report_sh.sql,05 模块归类：02_短信与消息,,2144
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_send_check.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_send_check.sql,05 模块归类：02_短信与消息,,7089
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_write.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_write.sql,05 模块归类：02_短信与消息,,2914
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsc_write_silent.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsc_write_silent.sql,05 模块归类：02_短信与消息,,2758
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_smsswitch_log.sql,05_关联系统_PLSQL/02_短信与消息/sp_smsswitch_log.sql,05 模块归类：02_短信与消息,,1726
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_stnid.sql,05_关联系统_PLSQL/01_投递与队列/sp_stnid.sql,05 模块归类：01_投递与队列,,4456
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_syl_paging_subfee.sql,05_关联系统_PLSQL/06_客户与号码/sp_syl_paging_subfee.sql,05 模块归类：06_客户与号码,,3142
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_syl_paging_subfee_q_amount.sql,05_关联系统_PLSQL/06_客户与号码/sp_syl_paging_subfee_q_amount.sql,05 模块归类：06_客户与号码,,2693
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_syl_paging_subfee_update.sql,05_关联系统_PLSQL/06_客户与号码/sp_syl_paging_subfee_update.sql,05 模块归类：06_客户与号码,,10928
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sz_newcust.sql,05_关联系统_PLSQL/06_客户与号码/sp_sz_newcust.sql,05 模块归类：06_客户与号码,,4379
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_sznewcust.sql,05_关联系统_PLSQL/06_客户与号码/sp_sznewcust.sql,05 模块归类：06_客户与号码,,1622
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_test.sql,05_关联系统_PLSQL/07_测试与临时/sp_test.sql,05 模块归类：07_测试与临时,,895
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_transmit_data.sql,05_关联系统_PLSQL/06_客户与号码/sp_transmit_data.sql,05 模块归类：06_客户与号码,,10489
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_update_switch_info.sql,05_关联系统_PLSQL/06_客户与号码/sp_update_switch_info.sql,05 模块归类：06_客户与号码,,819
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_vip_class.sql,05_关联系统_PLSQL/04_报表与统计/sp_vip_class.sql,05 模块归类：04_报表与统计,,2136
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_vip_count.sql,05_关联系统_PLSQL/04_报表与统计/sp_vip_count.sql,05 模块归类：04_报表与统计,,961
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_visa.sql,05_关联系统_PLSQL/06_客户与号码/sp_visa.sql,05 模块归类：06_客户与号码,,2971
+delete,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_visa_call.sql,,05 模块内重复脚本,05_关联系统_PLSQL/01_消息中心_msg/sp_visa_call.sql,1615
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/sp_xxb_addvol_order.sql,05_关联系统_PLSQL/06_客户与号码/sp_xxb_addvol_order.sql,05 模块归类：06_客户与号码,,23288
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/STN_UP.SQL,05_关联系统_PLSQL/90_未归类散件/STN_UP.SQL,05 模块归类：90_未归类散件,,1424
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/szcb_subu.sql,05_关联系统_PLSQL/07_测试与临时/szcb_subu.sql,05 模块归类：07_测试与临时,,9679
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/table.txt,05_关联系统_PLSQL/09_说明与笔记/table.txt,05 模块归类：09_说明与笔记,,4413
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/TEMP.txt,05_关联系统_PLSQL/07_测试与临时/TEMP.txt,05 模块归类：07_测试与临时,,19882
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/test.sql,05_关联系统_PLSQL/07_测试与临时/test.sql,05 模块归类：07_测试与临时,,18290
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testc.sql,05_关联系统_PLSQL/07_测试与临时/testc.sql,05 模块归类：07_测试与临时,,425
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testcancel.sql,05_关联系统_PLSQL/07_测试与临时/testcancel.sql,05 模块归类：07_测试与临时,,642
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testcheck.sql,05_关联系统_PLSQL/07_测试与临时/testcheck.sql,05 模块归类：07_测试与临时,,475
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testcomid.sql,05_关联系统_PLSQL/07_测试与临时/testcomid.sql,05 模块归类：07_测试与临时,,293
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testdc.sql,05_关联系统_PLSQL/07_测试与临时/testdc.sql,05 模块归类：07_测试与临时,,427
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testdel.sql,05_关联系统_PLSQL/07_测试与临时/testdel.sql,05 模块归类：07_测试与临时,,341
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testdy.sql,05_关联系统_PLSQL/07_测试与临时/testdy.sql,05 模块归类：07_测试与临时,,276
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testdzinfo.sql,05_关联系统_PLSQL/07_测试与临时/testdzinfo.sql,05 模块归类：07_测试与临时,,260
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testfee.sql,05_关联系统_PLSQL/07_测试与临时/testfee.sql,05 模块归类：07_测试与临时,,336
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testgame.sql,05_关联系统_PLSQL/07_测试与临时/testgame.sql,05 模块归类：07_测试与临时,,630
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testgsm.sql,05_关联系统_PLSQL/07_测试与临时/testgsm.sql,05 模块归类：07_测试与临时,,94
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testhelp.sql,05_关联系统_PLSQL/07_测试与临时/testhelp.sql,05 模块归类：07_测试与临时,,622
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testkeya.sql,05_关联系统_PLSQL/07_测试与临时/testkeya.sql,05 模块归类：07_测试与临时,,288
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testlogic.sql,05_关联系统_PLSQL/07_测试与临时/testlogic.sql,05 模块归类：07_测试与临时,,272
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testmo.sql,05_关联系统_PLSQL/07_测试与临时/testmo.sql,05 模块归类：07_测试与临时,,278
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testopen.sql,05_关联系统_PLSQL/07_测试与临时/testopen.sql,05 模块归类：07_测试与临时,,206
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testp.sql,05_关联系统_PLSQL/07_测试与临时/testp.sql,05 模块归类：07_测试与临时,,510
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testparm.sql,05_关联系统_PLSQL/07_测试与临时/testparm.sql,05 模块归类：07_测试与临时,,469
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testpay.sql,05_关联系统_PLSQL/07_测试与临时/testpay.sql,05 模块归类：07_测试与临时,,349
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testsh.sql,05_关联系统_PLSQL/07_测试与临时/testsh.sql,05 模块归类：07_测试与临时,,431
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testsms.sql,05_关联系统_PLSQL/07_测试与临时/testsms.sql,05 模块归类：07_测试与临时,,295
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/testspe.sql,05_关联系统_PLSQL/07_测试与临时/testspe.sql,05 模块归类：07_测试与临时,,300
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/tr_callmsg1.sql,05_关联系统_PLSQL/02_短信与消息/tr_callmsg1.sql,05 模块归类：02_短信与消息,,1115
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/tr_m_callmsg.sql,05_关联系统_PLSQL/02_短信与消息/tr_m_callmsg.sql,05 模块归类：02_短信与消息,,1069
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/tr_m_inti.sql,05_关联系统_PLSQL/02_短信与消息/tr_m_inti.sql,05 模块归类：02_短信与消息,,875
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/update.sql,05_关联系统_PLSQL/05_批量作业/update.sql,05 模块归类：05_批量作业,,6000
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/update_undo.sql,05_关联系统_PLSQL/05_批量作业/update_undo.sql,05 模块归类：05_批量作业,,5820
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/web_act.sql,05_关联系统_PLSQL/90_未归类散件/web_act.sql,05 模块归类：90_未归类散件,,1936
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/work.sql,05_关联系统_PLSQL/05_批量作业/work.sql,05 模块归类：05_批量作业,,3582
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/zhhjzxtable.sql,05_关联系统_PLSQL/05_批量作业/zhhjzxtable.sql,05 模块归类：05_批量作业,,1564
+move,ORACLE PL SQL/润迅内部应用系统ORACLE PL SQL/zhtable.sql,05_关联系统_PLSQL/05_批量作业/zhtable.sql,05 模块归类：05_批量作业,,847

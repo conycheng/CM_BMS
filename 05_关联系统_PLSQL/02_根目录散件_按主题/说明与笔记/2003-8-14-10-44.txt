@@ -1,0 +1,15 @@
+发行卡的数量:10
+面额为:10元
+卡的有效期至:2004-2-14
+
+CardNo=CN00046373,PassWord=V3BLM45R
+CardNo=CN00046374,PassWord=W9QYG52A
+CardNo=CN00046375,PassWord=J3NRX49C
+CardNo=CN00046376,PassWord=P6BLQ28R
+CardNo=CN00046377,PassWord=S7MMF63G
+CardNo=CN00046378,PassWord=Q3VLQ36Z
+CardNo=CN00046379,PassWord=P6AEB96D
+CardNo=CN00046380,PassWord=K8EXP35U
+CardNo=CN00046381,PassWord=Q4CCP67H
+CardNo=CN00046382,PassWord=Y8KKG54C
+

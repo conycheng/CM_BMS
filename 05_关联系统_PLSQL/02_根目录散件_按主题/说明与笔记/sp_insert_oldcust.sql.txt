@@ -1,0 +1,114 @@
+CREATE OR REPLACE PROCEDURE sp_insert_oldcust
+(v_cust_id  IN VARCHAR2,
+ num  OUT number) IS
+v_due_date DATE;
+v_open_date DATE;
+v_service_plan VARCHAR2(20);
+v_stn_id   VARCHAR2(4);
+v_page_no  NUMBER;
+v_stn_id1  VARCHAR2(4);
+v_page_no1 NUMBER;
+v_stn_id2  VARCHAR2(4);
+v_page_no2 NUMBER;
+v_stn_id3  VARCHAR2(4);
+v_page_no3 NUMBER;
+v_stn_id4  VARCHAR2(4);
+v_page_no4 NUMBER;
+v_stn_count  NUMBER:=0;
+v_freq1	  VARCHAR2(5);
+v_capcode1 VARCHAR2(9);
+v_freq2	  VARCHAR2(5);
+v_capcode2 VARCHAR2(9);
+v_model_code VARCHAR2(15);
+v_serial_no VARCHAR2(16);
+v_type		VARCHAR2(1);
+v_name		VARCHAR2(60);
+v_zipcode 	VARCHAR2(6);
+v_address	VARCHAR2(100);
+v_tele		VARCHAR2(15);
+v_home_tele	VARCHAR2(15);
+v_fax			VARCHAR2(15);
+v_cert_no	VARCHAR2(30);
+v_sex			VARCHAR2(1);
+v_birthday	DATe;
+v_education	VARCHAR2(10);
+v_career		VARCHAR2(16);
+v_title		VARCHAR2(10);
+v_interest	VARCHAR2(30);
+v_act_addr	VARCHAR2(4);
+v_clubcard_type	VARCHAR2(1);
+v_clubcard_no		VARCHAR2(9);
+v_clubcard_date	DATE;
+v_memo		VARCHAR2(200);
+v_resp    NUMBER;
+v_rtext   VARCHAR2(100);
+CURSOR c_stn IS
+	 SELECT stn_id,page_no
+		FROM pag_ser_det
+			where cust_id = v_cust_id;
+BEGIN
+   OPEN c_stn;
+     LOOP
+       FETCH c_stn INTO v_stn_id,v_page_no;
+       EXIT WHEN c_stn%NOTFOUND;
+	v_stn_count := v_stn_count + 1;
+	IF v_stn_count = 1 THEN
+		v_stn_id1 :=v_stn_id ;
+		v_page_no1 := v_page_no;
+	ELSIF v_stn_count = 2 THEN
+		v_stn_id2 :=v_stn_id ;
+		v_page_no2 := v_page_no;
+	ELSIF v_stn_count = 3 THEN
+		v_stn_id3 :=v_stn_id ;
+		v_page_no3 := v_page_no;
+	ELSIF v_stn_count = 4 THEN
+		v_stn_id4 :=v_stn_id ;
+		v_page_no4 := v_page_no;
+	END IF;
+	END LOOP;
+	CLOSE c_stn;
+	SELECT p.model_code,p.freq1,p.capcode1,p.freq2,p.capcode2 INTO
+		v_model_code, v_freq1,v_capcode1, v_freq2, v_capcode2
+		FROM pager p, pag_ser ps
+			WHERE p.serial_no = ps.serial_no AND
+					ps.cust_id = v_cust_id;
+	SELECT serial_no,service_plan INTO v_serial_no,v_service_plan
+	FROM pag_ser
+	WHERE cust_id = v_cust_id;
+	SELECT type,name,zipcode,address,tele,home_tele,fax,
+			cert_no,sex,birthday,education,career,title,interest,
+			act_addr,clubcard_type,clubcard_no,clubcard_date,memo
+		INTO v_type,v_name,v_zipcode,v_address,v_tele,
+			  v_home_tele,v_fax,v_cert_no,v_sex,v_birthday,
+			  v_education,v_career,v_title,v_interest,v_act_addr,
+			  v_clubcard_type,v_clubcard_no,v_clubcard_date,v_memo
+			FROM cust
+				WHERE cust_id = v_cust_id;
+ /* insert into old_cust */
+  INSERT INTO old_cust (
+	cust_id ,type,flag,name,zipcode,address,tele,home_tele,fax,cert_no,
+	sex,birthday,education,career,title,interest,act_addr,clubcard_type,
+	clubcard_no,clubcard_date,memo,stn_id1,page_no1,stn_id2,page_no2,
+	stn_id3,page_no3,stn_id4,page_no4,service_plan,freq1,capcode1,
+	freq2,capcode2,model_code,due_date,tran_date,open_date) VALUES
+		(v_cust_id,v_type,'B',v_name,v_zipcode,v_address,v_tele,
+		 v_home_tele,v_fax,v_cert_no,v_sex,v_birthday,v_education,
+		 v_career,v_title,v_interest,v_act_addr,v_clubcard_type,
+		 v_clubcard_no,v_clubcard_date,v_memo,v_stn_id1,v_page_no1,
+		 v_stn_id2,v_page_no2,v_stn_id3,v_page_no3,v_stn_id4,v_page_no4,
+		 v_service_plan,v_freq1,v_capcode1,v_freq2,v_capcode2,
+	    v_model_code,v_due_date,sysdate,v_open_date);
+  COMMIT;
+  EXCEPTION
+	WHEN NO_DATA_FOUND THEN
+	ROLLBACK;
+	INSERT INTO chk_result VALUES (
+         sysdate,v_cust_id,v_stn_id,v_page_no,'' ,'NO_DATA_FOUND','insert oldcust');
+	COMMIT;
+	WHEN OTHERS THEN
+	 ROLLBACK;
+	INSERT INTO chk_result VALUES (
+         sysdate,v_cust_id,v_stn_id,v_page_no,'','OTHERS','insert oldcust');
+	COMMIT;
+END;
+

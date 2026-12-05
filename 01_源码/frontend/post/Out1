@@ -1,0 +1,2004 @@
+
+
+
+curses(3)							    curses(3)
+
+
+
+NAME
+
+  ccuurrsseess - Terminal screen-handling and	optimization package
+
+SYNOPSIS
+
+  cc8899 [[_f_l_a_g ...] _f_i_l_e --ll ccuurrsseess	[_l_i_b_r_a_r_y ...]
+
+  cccc [[_f_l_a_g ...]	_f_i_l_e --llccuurrsseess [--ll_l_i_b_r_a_r_y ...]
+
+  ##iinncclluuddee <<ccuurrsseess..hh>>
+
+DESCRIPTION
+
+  The Curses library routines give the user a terminal-independent method of
+  updating character screens with reasonable optimization.  A C	program	using
+  these	routines must be compiled with the --ll ccuurrsseess operand. (The cccc command
+  supports only	--llccuurrsseess as an operand.	The cc8899	command	supports --llccuurrsseess in
+  addition to the space-separated format.) See NOTES for information about
+  compiling in the different definition	environments required for the stan-
+  dard and backward compatible subsets of functions, macros, and other defin-
+  itions that the library supports.
+
+  The Curses package allows: overall screen, window, and pad manipulation;
+  output to windows and	pads; reading terminal input; control over terminal
+  and Curses input and output options; environment query routines; color
+  manipulation;	use of soft label keys;	tteerrmmiinnffoo database access; and access
+  to low-level Curses routines.
+
+  Screen, Windows, and Terminals
+
+
+  A screen is the physical output device of the	terminal.  In Curses, a
+  SSCCRREEEENN data type is an opaque	data type associated with a terminal.  Each
+  window (described later) is associated with a	SSCCRREEEENN.
+
+  The Curses library permits manipulation of data structures, called _w_i_n_d_o_w_s,
+  which	can be thought of as two-dimensional arrays of characters and their
+  renditions representing all or part of a terminal's physical screen. Win-
+  dows do not have to correspond to the	entire screen. It is possible to
+  create smaller windows and also to indicate that a window is only partially
+  visible on the screen. It is possible	to create windows larger than the
+  terminal screen by using pads.  A default window called ssttddssccrr, which	is
+  the size of the terminal screen, is supplied.	 Other windows may be created
+  with the nneewwtteerrmm or nneewwwwiinn function.
+
+  Windows are referred to by variables declared	as WWIINNDDOOWW **.  These data
+  structures are manipulated with routines described on	Section	3 reference
+  pages	whose names begin ``ccuurrss__''.  Among the	most basic routines are	mmoovvee
+  and aaddddcchh, which manipulate the default window ssttddssccrr, and rreeffrreesshh, which
+  tells	Curses to update the user's terminal screen from ssttddssccrr.  More gen-
+  eral versions	of these routines enable specific windows to be	manipulated
+  and refreshed.
+
+  Each window has a flag to indicate whether the information in	the window
+  could	differ from the	information displayed on the terminal device.  Making
+  any change to	the contents of	the window, moving or modifying	the window,
+  or setting the window's cursor position sets this flag (in other words,
+  _t_o_u_c_h_e_s the window).	Refreshing the window clears this flag.
+
+  A _s_u_b_w_i_n_d_o_w is a window, created within another window called	the _p_a_r_e_n_t
+  _w_i_n_d_o_w, and positioned relative to the parent	window.	 A subwindow can be
+  created by calling ddeerrwwiinn, ssuubbppaadd, or	ssuubbwwiinn.	 Changes to either the parent
+  window or the	subwindow affect both.	Window clipping	is not a property of
+  subwindows.
+
+  The term _a_n_c_e_s_t_o_r refers to a	window's parent, or its	parent,	or so on.
+
+  Derived windows are subwindows whose position	is defined by reference	to
+  the parent window rather than	in absolute screen coordinates.	 Otherwise,
+  derived windows are no different from	subwindows.
+
+  Special windows called _p_a_d_s may also be manipulated.	Pads are windows that
+  are not necessarily associated with a	viewable part of the screen. Pads can
+  be larger than the size of the screen. Use a pad whenever the	application
+  requires a window that is larger than	the terminal screen. A subpad is a
+  specialized case of a	subwindow created within a pad.	 See ccuurrss__ppaadd(3) for
+  more information.
+
+  A terminal is	the logical input and output device through which character-
+  based	applications interact with the user.  TTEERRMMIINNAALL is an opaque data type
+  associated with a terminal.  A TTEERRMMIINNAALL data structure primarily contains
+  information about the	capabilities of	the terminal, as defined by the	tteerr--
+  mmiinnffoo	database.  A TTEERRMMIINNAALL data structure also contains information about
+  the terminal modes and current state for input and output operations.	 Each
+  screen is associated with a TTEERRMMIINNAALL data structure.
+
+  In addition to drawing characters on the screen, applications	can include
+  video	attributes and colors, causing the characters to show up in such
+  modes	as underlined, reverse video, or color on terminals that support such
+  display enhancements.	 Applications can also specify line-drawing charac-
+  ters as output.  On input, Curses can	translate arrow	and function keys
+  that transmit	escape sequences into single values.  The video	attributes,
+  line-drawing characters, and input values use	names, such as AA__RREEVVEERRSSEE,
+  WWAA__UUNNDDEERRLLIINNEE,	AACCSS__VVLLIINNEE, AACCSS__HHLLIINNEE, and KKEEYY__LLEEFFTT, that are defined in
+  ccuurrsseess..hh.  If	the environment	variables LLIINNEESS	and CCOOLLUUMMNNSS are	set, or	if
+  the program is executing in a	window environment, line and column informa-
+  tion in the environment overrides information	read from the tteerrmmiinnffoo data-
+  base.	 This would affect a program running in	a window environment, for
+  example, where the size of a screen is changeable.
+
+  If the environment variable TTEERRMMIINNFFOO is defined, Curses checks for a local
+  terminal definition before checking in the standard place.  For example, if
+  TTEERRMM is set to wwyyssee115500, then the standard pathname of	the compiled terminal
+  definition is	//uussrr//sshhaarree//lliibb//tteerrmmiinnffoo//ww//wwyyssee115500.  (The ww in this path	is
+  copied from the first	letter of wwyyssee115500 to avoid creation of huge direc-
+  tories.) However, if TTEERRMMIINNFFOO	is set to $$HHOOMMEE//mmyytteerrmmss, Curses	first checks
+  for $$HHOOMMEE//mmyytteerrmmss//ww//wwyyssee115500 and, if no definition is found, then checks for
+  //uussrr//sshhaarree//lliibb//tteerrmmiinnffoo//ww//wwyyssee115500.  The search path beginning	with $$HHOOMMEE is
+  useful for developing	and testing experimental definitions or	when write
+  permission in	//uussrr//sshhaarree//lliibb//tteerrmmiinnffoo	is not available.
+
+  The integer variables	LLIINNEESS and CCOOLLSS are defined in ccuurrsseess..hh and are filled
+  in by	iinniittssccrr	with the size of the screen.  The constants TTRRUUEE and FFAALLSSEE
+  have the values 11 and	00, respectively.
+
+  The Curses routines also define the WWIINNDDOOWW ** variable	ccuurrssccrr,	which is used
+  for certain low-level	operations like	clearing and redrawing a screen	con-
+  taining garbage.  The	ccuurrssccrr variable	can be used in only a few routines.
+
+  Multicolumn Characters
+
+
+  Some character sets define _m_u_l_t_i_c_o_l_u_m_n _c_h_a_r_a_c_t_e_r_s that occupy	more than one
+  column position when displayed on the	screen.
+
+  Writing a character whose width is greater than the width of the destina-
+  tion window is an error.
+
+  Attributes
+
+
+  Each character can be	displayed with _a_t_t_r_i_b_u_t_e_s, such	as underlining,
+  reverse video, or color on terminals that support such display enhance-
+  ments.  Current attributes of	a window are applied to	all characters that
+  are written into the window by wwaaddddcchh, wwaadddd__wwcchh, wwaaddddssttrr, wwaaddddcchhssttrr,
+  wwaaddddwwssttrr, wwaaddddwwcchhssttrr,	or wwpprriinnttww.  Attributes	can be combined.
+
+  The ccuurrsseess..hh file defines constants that applications	use to specify attri-
+  butes. Names of these	constants start	with AA__.  The AA__ constants manipulate
+  attributes in	objects	of type	iinntt.  Additional attributes can	be specified
+  using	constants with the WWAA__ prefix.	The WWAA__	constants manipulate attri-
+  butes	in objects of type aattttrr__tt.
+
+  Two constants	that begin with	AA__ and WWAA__ and that represent the same termi-
+  nal capability refer to the same attribute in	the tteerrmmiinnffoo database and in
+  the window data structure.  The effect on a window does not differ depend-
+  ing on whether the application specifies AA__ or WWAA__ constants.	 For example,
+  when an application updates window attributes	using the interfaces that
+  support the AA__ values, a query of the	window attribute using the function
+  that returns WWAA__ values reflects this	update.	 When it updates window
+  attributes using the interfaces that support the WWAA__ values, for which
+  corresponding	AA__ values exist, a query of the	window attribute using the
+  function that	returns	AA__ values reflects this	update.
+
+  Rendition
+
+
+  The _r_e_n_d_i_t_i_o_n	of a character displayed on the	screen is its attributes and
+  a color pair.
+
+  The rendition	of a character written to the screen becomes a property	of
+  the character	and moves with the character through any of the	following
+  operations:
+
+    oo++  Scrolling
+
+    oo++  Line or character insertion
+
+    oo++  Line or character deletion
+
+  To the extent	possible on a particular terminal, a character's rendition
+  corresponds to the graphic rendition of the character	put on the screen.
+
+  If a given terminal does not support a rendition that	an application pro-
+  gram is trying to use, Curses	may substitute a different rendition.
+
+  Colors are always used in pairs (referred to as color-pairs).	 A color-pair
+  consists of a	foreground color (for characters) and a	background color (for
+  the field on which the characters are	displayed).
+
+  Nonspacing Characters
+
+
+
+  Some character sets may contain _n_o_n_s_p_a_c_i_n_g _c_h_a_r_a_c_t_e_r_s. Nonspacing charac-
+  ters are those for which wwccwwiiddtthh returns a width of zero. The	application
+  may write nonspacing characters to a window.	Every nonspacing character in
+  a window is associated with a	spacing	character and modifies the spacing
+  character.  Nonspacing characters in a window	cannot be addressed
+  separately.  A nonspacing character is implicitly addressed whenever a
+  Curses operation affects the spacing character with which the	nonspacing
+  character is associated.
+
+  Nonspacing characters	do not support attributes.  For	interfaces that	use
+  wide characters and attributes, the attributes are ignored if	the wide
+  character is a nonspacing character.	Multicolumn characters have a single
+  set of attributes for	all columns.  The association of nonspacing charac-
+  ters with spacing characters can be controlled by the	application using the
+  wide character interfaces.  The wide-character string	functions provide
+  codeset-dependent association.
+
+  Two typical effects of a nonspacing character	associated with	a spacing
+  character called _c, are as follows:
+
+    oo++  The nonspacing character	may modify the appearance of _c.	For instance,
+       there may be nonspacing characters that add diacritical marks to	char-
+       acters.	However, there may also	be spacing characters with built-in
+       diacritical marks.
+
+    oo++  The nonspacing character	may bridge _c to	the character following	_c.
+       Examples	of this	usage are the formation	of ligatures and the conver-
+       sion of characters into compound	display	forms, words, or ideograms.
+
+  Complex Characters
+
+
+  A _c_o_m_p_l_e_x _c_h_a_r_a_c_t_e_r is a set of associated characters, which may include a
+  spacing character, any nonspacing characters associated with it, or both.
+  A _s_p_a_c_i_n_g _c_o_m_p_l_e_x _c_h_a_r_a_c_t_e_r is a spacing character followed by its associ-
+  ated nonspacing characters.  A _n_o_n_s_p_a_c_i_n_g _c_o_m_p_l_e_x _c_h_a_r_a_c_t_e_r is one or	more
+  nonspacing characters	without	an associated spacing character.  An example
+  of a coded character set that	has complex characters is IISSOO//IIEECC 1100664466--
+  11::11999933.
+
+  A complex character can be written to	the screen. If the complex character
+  does not include a spacing character,	any nonspacing characters are associ-
+  ated with the	spacing	complex	character that exists at the specified screen
+  position.  When the application reads	information back from the screen, it
+  obtains spacing complex characters.
+
+  The cccchhaarr__tt data type	represents a complex character and its rendition.
+  When cccchhaarr__tt represents a complex character without a	spacing	character,
+  then its rendition is	not used; when it is written to	the screen, it uses
+  the rendition	specified by the spacing character already displayed.
+
+  An object of type cccchhaarr__tt can	be initialized by using	sseettcccchhaarr and the
+  object's contents can	be extracted by	using ggeettcccchhaarr.	 The behavior of
+  functions that take a	cccchhaarr__tt	input argument is undefined if the applica-
+  tion provides	a cccchhaarr__tt value	that was not initialized in this way.
+
+  Window Properties
+
+
+  Windows have the following properties	that affect the	placing	of characters
+  in the window:
+
+  WWiinnddooww RReennddiittiioonn
+      Each window has a	rendition, which is combined with the rendition	com-
+      ponent of	the window's background	property (described next).
+
+  WWiinnddooww BBaacckkggrroouunndd
+      Each window has a	background property.  The background property speci-
+      fies the following:
+
+      --	 A spacing complex character (the background character)	that will be
+	 used in a variety of situations where visible information is deleted
+	 from the screen.
+
+      --	 A rendition to	use in displaying the background character in those
+	 situations, and in other situations.
+
+  Screen Addressing
+
+
+  Many Curses functions	use a coordinate pair for screen addressing.  In the
+  DDEESSCCRRIIPPTTIIOONN, coordinate locations are	represented as ((yy,, xx)) since the	yy
+  argument always precedes the xx argument in the function call.	 These coor-
+  dinates denote a line/column position, not a character position.
+
+  The coordinate yy always refers to the	row (of	the window), and xx always
+  refers to the	column.	 The first row and the first column are	numbered 00,
+  not 11.  The position ((00,, 00)) is the window's _o_r_i_g_i_n.
+
+  For example, for terminals that display the IISSOO 88885599--11 character set (with
+  left-to-right	writing), ((00,, 00)) represents the	upper left-hand	corner of the
+  screen.
+
+  Functions that start with mmvv take arguments that specify a ((yy,, xx)) position
+  and move the cursor (as though mmoovvee were called) before performing the
+  requested action.  As	part of	the requested action, further cursor movement
+  may occur as specified on the	respective reference page.
+
+  Adding (Overwriting) Characters
+
+
+  The Curses functions that contain the	word add, such as aaddddcchh, specify one
+  or more characters to	replace	(overwrite) characters already in the window.
+  If these functions specify only nonspacing characters, they are appended to
+  a spacing character already in the window.
+
+  When replacing a multicolumn character with a	character that requires	fewer
+  columns, the new character is	added starting at the specified	or implied
+  column position.  All	columns	that the former	multicolumn character occu-
+  pied that the	new character does not require are _o_r_p_h_a_n_e_d _c_o_l_u_m_n_s, which
+  are filled using the background character and	window rendition.
+
+  Replacing a character	with a character that requires more columns also
+  replaces one or more subsequent characters on	the line.  This	process	may
+  also produce orphaned	columns.
+
+  Truncation, Wrapping,	and Scrolling
+
+
+  If the application specifies a character or a	string of characters such
+  that writing them to a window	would extend beyond the	end of the line	(for
+  example, if the application tries to deposit any multicolumn character at
+  the last column in a line), the behavior depends on whether the function
+  supports line	wrapping:
+
+    oo++  If the function does not	wrap, it fails.
+
+    oo++  If the function wraps, then it places one or more characters in the
+       window at the start of the next line, beginning with the	first charac-
+       ter that	would not completely fit on the	original line.
+
+       If the final character on the line is a multicolumn character that
+       does not	completely fit on the line, the	entire character wraps to the
+       next line, and columns at the end of the	original line may be
+       orphaned.
+
+       If the original line was	the last line in the window, the wrap may
+       cause a scroll to occur as follows:
+
+       --  If scrolling is enabled, a scroll occurs.  The contents of the
+	  first	line of	the window are lost.  The contents of each remaining
+	  line in the window move to the previous line.	 The last line of the
+	  window is filled with	any characters that wrapped.  Any remaining
+	  space	on the last line is filled with	the background character and
+	  rendition.
+
+       --  If scrolling is disabled, any	characters that	would extend beyond
+	  the last column of the last line are truncated.
+
+       --  The ssccrroollllookk function	enables	and disables scrolling.
+
+  Some aadddd functions move the cursor just beyond the end of the	last charac-
+  ter added.  If this position is beyond the end of a line, wrapping and
+  scrolling occur under	the conditions specified in the	preceding list.
+
+  Inserting Characters
+
+
+  Insertion functions (such as iinnsscchh) insert characters	immediately before
+  the character	at the specified or current cursor position.
+
+  The insertion	shifts all characters that were	formerly at or beyond the
+  cursor position on the cursor	line toward the	end of that line.  The dispo-
+  sition of the	characters that	would thus extend beyond the end of the	line
+  depends on whether the function supports wrapping:
+
+    oo++  If the function does not	wrap, those characters are removed from	the
+       window.	This may produce orphaned columns.
+
+    oo++  If the function supports	wrapping, the effect is	as described earlier.
+
+  If multicolumn characters are	displayed, some	cursor positions are within a
+  multicolumn character	but not	at the beginning of a character. Any request
+  to insert data at a position that is not the beginning of a multicolumn
+  character will be adjusted so	that the actual	cursor position	is at the
+  beginning of the multicolumn character in which the requested	position
+  occurs.
+
+  There	are no warning indications relative to cursor relocation. The appli-
+  cation should	not maintain an	image of the cursor position, since this con-
+  stitutes placing terminal-specific information in the	application and
+  defeats the purpose of using Curses.
+
+  Portable applications	cannot assume that a cursor position specified in an
+  insert function is a reusable	indication of the actual cursor	position.
+
+  Deleting Characters
+
+
+  Deletion functions (such as ddeellcchh) delete the	simple or complex character
+  at the specified or implied cursor position. Regardless of which column of
+  the character	on which the cursor is positioned, all column positions	are
+  replaced by the background character and window rendition. The cursor	is
+  not relocated.  If a character-deletion operation would cause	a previous
+  wrapping operation to	be undone, then	the results are	unspecified.
+
+
+
+  Window Operations
+
+
+  Overlapping a	window (that is, placing one window on top of another) and
+  overwriting a	window (that is, copying the contents of one window into
+  another) follows the operation of overwriting	multicolumn glyphs around its
+  edge.	 Any orphaned columns are handled as described in the preceding	sec-
+  tions	on character operations.
+
+  Characters that Straddle the Subwindow Border
+
+
+  A subwindow can be defined such that multicolumn characters straddle the
+  subwindow border.  The character operations deal with	these straddling
+  characters as	follows:
+
+    oo++  Reading the subwindow with a function such as iinn__wwcchh reads the entire
+       straddling character.
+
+    oo++  Adding, inserting, or deleting characters in the	subwindow deletes the
+       entire straddling character before the requested	operation begins and
+       does not	relocate the cursor.
+
+    oo++  Scrolling lines in the subwindow	has the	following effects:
+
+       --  A straddling character at the	start of the line is completely
+	  erased before	the scroll operation begins.
+
+       --  A straddling character at the	end of the line	moves in the direc-
+	  tion of the scroll and continues to straddle the subwindow border.
+	  Column positions outside the subwindow at the	straddling
+	  character's former position are orphaned unless another straddling
+	  character scrolls into those positions.
+
+  If the application calls a function such as bboorrddeerr, the preceding situa-
+  tions	do not occur because writing the border	on the subwindow deletes any
+  straddling characters.
+
+  In the preceding cases involving multicolumn characters, operations con-
+  fined	to a subwindow can modify the screen outside the subwindow.  There-
+  fore,	saving a subwindow, performing operations within the subwindow,	and
+  then restoring the subwindow may disturb the appearance of the screen.  To
+  overcome these effects (for example, for pop-up windows), the	application
+  should refresh the entire screen.
+
+  Special Characters
+
+
+  The following	table describes	cursor movement	that results from processing
+  of special characters.
+
+  In Curses functions that do not move the cursor based	on the information
+  placed in the	window,	special	characters are used only within	a string to
+  affect the placement of subsequent characters. In this case, the cursor
+  movement described in	the table does not persist in the visible cursor
+  beyond the end of the	operation.
+
+  In functions that do move the	cursor,	the special characters can be used to
+  affect the placement of subsequent characters	and to achieve movement	of
+  the visible cursor.
+
+  __________________________________________________
+  Special Character   Effect on	Cursor
+  __________________________________________________
+
+
+  backspace
+
+		      Unless the cursor	was already
+		      in column	0, backspace moves
+		      the cursor one column toward
+		      the start	of the current line;
+		      any characters after the back-
+		      space are	added or inserted
+		      starting there.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  carriage return
+
+		      Unless the cursor	was already
+		      in column	0, carriage return
+		      moves the	cursor to the start
+		      of the current line.  Any
+		      characters after the carriage
+		      return are added or inserted
+		      starting there.
+
+  newline
+
+		      In an add	operation, Curses
+		      adds the background character
+		      into successive columns until
+		      reaching the end of the line.
+		      Scrolling	occurs as described
+		      earlier.	Any characters after
+		      the newline character are
+		      inserted starting	at the start
+		      of the new line.
+
+
+
+		      In an insert operation, new-
+		      line moves the cursor to the
+		      start of a new line.  Any
+		      characters after the newline
+		      character	are placed at the
+		      start of the new line.
+
+
+
+		      The ffiilltteerr function may inhi-
+		      bit this processing.
+
+  tab
+
+		      Tab characters in	text move
+		      subsequent characters to the
+		      next horizontal tab stop.	 By
+		      default, tab stops are in
+		      column 0,	8, 16, and so on.
+
+
+
+		      In an insert or add operation,
+		      Curses inserts or	adds,
+		      respectively, the	background
+		      character	into successive
+		      columns until reaching the
+		      next tab stop.  If there are
+		      no more tab stops	in the
+		      current line, wrapping and
+		      scrolling	occur as described
+		      earlier.
+  __________________________________________________
+
+  Control Characters
+
+
+  The Curses functions that perform special-character processing conceptually
+  convert control characters to	the caret (^^) character, followed by a second
+  character (which is an uppercase letter if it	is alphabetic),	and write
+  this string to the window in place of	the control character.	The functions
+  that retrieve	text from the window do	not retrieve the original control
+  character.
+
+  Rendition of Characters Placed into a	Window
+
+
+
+  When the application adds or inserts characters into a window, assuming the
+  character is not the space character,	then the window	receives the follow-
+  ing:
+
+    oo++  The character that the application specifies
+
+    oo++  The color that the application specifies	or the window color if the
+       application does	not specify a color
+
+    oo++  The attributes specified
+
+       In this case, a logically inclusive OR operation	combines the speci-
+       fied attributes with the	window attributes.
+
+  If the character that	the application	adds or	inserts	into a window is the
+  space	character, then	the window receives:
+
+    oo++  The background character
+
+    oo++  The color that the application specifies, or the	window color if	the
+       application does	not specify a color
+
+    oo++  The attributes specified
+
+       In this case, a logically inclusive OR operation	combines the speci-
+       fied attributes with the	window attributes.
+
+  Input	Processing
+
+
+  The Curses input model provides a variety of ways to obtain input from the
+  keyboard.
+
+  Keypad Processing
+
+
+  The application can enable or	disable	_k_e_y_p_a_d _t_r_a_n_s_l_a_t_i_o_n by calling kkeeyyppaadd.
+  When translation is enabled, Curses attempts to translate a sequence of
+  terminal input that represents the pressing of a function key	into a single
+  key code.  When translation is disabled, Curses passes terminal input	to
+  the application without such translation, and	the application	must inter-
+  pret the input.
+
+  The complete set of key codes	for keypad keys	that Curses can	process	is
+  specified by the constants defined in	ccuurrsseess..hh whose names begin with	KKEEYY__.
+  Each terminal	type described in the tteerrmmiinnffoo database	may support some or
+  all of these key codes. The tteerrmmiinnffoo database	specifies the sequence of
+  input	characters from	the terminal type that correspond to each key code.
+
+  Curses cannot	translate keypad keys on terminals where pressing the keys
+  does not transmit a unique sequence.
+
+  When translation is enabled and a character that could be the	beginning of
+  a function key (such as escape) is received, Curses notes the	time and
+  begins accumulating characters.  If Curses receives additional characters
+  that represent the pressing of a keypad key, within an unspecified interval
+  from the time	the first character was	received, then Curses converts this
+  input	to a key code for presentation to the application.  If such charac-
+  ters are not received	during this interval, translation of this input	does
+  not occur and	the individual characters are presented	to the application
+  separately.  (Because	Curses waits for this interval to accumulate a key
+  code,	many terminals experience a delay between the time a user presses the
+  escape key and the time the escape is	returned to the	application.)
+
+  In addition, No Timeout Mode provides	that in	any case where Curses has
+  received part	of a function key sequence, Curses waits indefinitely for the
+  complete key sequence.  The ``unspecified interval'' in the previous para-
+  graph	becomes	infinite in No Timeout Mode.  No Timeout Mode allows the use
+  of function keys over	slow communication lines.  No Timeout Mode not only
+  lets the user	type the individual characters of a function key sequence but
+  also delays application response when	the user types a character (not	a
+  function key)	that begins the	function key sequence.	For this reason, in
+  No Timeout Mode, many	terminals will appear to hang between the time a user
+  presses the escape key and the time another key is pressed.  No Timeout
+  Mode is switchable by	calling	nnoottiimmeeoouutt.
+
+  If any special characters are	defined	or redefined to	be characters that
+  are members of a function key	sequence, then Curses will be unable to
+  recognize and	translate those	function keys.
+
+  Several of the modes discussed in the	next section are described in terms
+  of availability of input.  If	keypad translation is enabled, then input is
+  not available	from the time Curses begins receiving a	keypad sequence	until
+  the sequence is completely received or until the interval has	elapsed.
+
+  Input	Modes
+
+
+  Four mutually-exclusive Curses input modes let the application control the
+  effect of certain characters.	In the following table,	the term ``special
+  characters'' represents flow-control characters, the interrupt character,
+  the erase character, and the kill character:
+  ________________________________________________
+    Input Mode			Effect
+  ________________________________________________
+  Cooked Mode
+
+		    This mode achieves normal
+		    line-at-a-time processing with
+		    all	special	characters handled
+		    outside the	application.
+		    Cooked mode	achieves the same
+		    effect as canonical-mode input
+		    processing as specified in the
+		    XXBBDD	specification.	The state
+		    of the IISSIIGG	and IIXXOONN flags are
+		    not	changed	upon entering this
+		    mode by calling ccbbrreeaakk, and
+		    are	set upon entering this
+		    mode by calling nnoorraaww.
+
+  cbreak Mode
+
+		    Characters typed by	the user
+		    are	immediately available to
+		    the	application and	Curses
+		    does not perform special pro-
+		    cessing on either the erase
+		    character or the kill charac-
+		    ter.  An application can
+		    select cbreak mode to do its
+		    own	line editing but to let
+		    the	abort character	be used	to
+		    abort the task.  This mode
+		    achieves the same effect as
+		    noncanonical mode, Case B
+		    input processing (with MIN set
+		    to 1 and ICRNL cleared) as
+		    specified in the XXBBDD specifi-
+		    cation.  The state of the ISIG
+		    and	IXON flags are not changed
+		    upon entering this mode.
+
+
+
+
+  Half-Delay Mode
+
+		    The	effect is the same as
+		    cbreak Mode, except	that input
+		    functions wait until a charac-
+		    ter	is available or	an inter-
+		    val	defined	by the application
+		    elapses, whichever comes
+		    first.  This mode achieves the
+		    same effect	as noncanonical
+		    mode, Case C input processing
+		    (with TIME set to the value
+		    specified by the application)
+		    as specified in the	XBD
+		    specification.  The	state of
+		    the	ISIG and IXON flags are
+		    not	changed	upon entering this
+		    mode.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Raw Mode
+
+		    Raw	mode gives the application
+		    maximum control over terminal
+		    input.  The	application sees
+		    each character as it is typed.
+		    This achieves the same effect
+		    as noncanonical mode, Case D
+		    input processing as	specified
+		    in the XBD specification.  The
+		    ISIG and IXON flags	are
+		    cleared upon entering this
+		    mode.
+  ________________________________________________
+
+  The terminal interface settings are recorded when the	process	calls iinniittssccrr
+  or nneewwtteerrmm to	initialize Curses and restores these settings when eennddwwiinn is
+  called.  The initial input mode for Curses operations	is ccbbrreeaakk mode.
+
+  The behavior of the Break key	depends	on other bits in the display driver
+  that are not set by Curses.
+
+  Delay	Modes
+
+
+  Two mutually-exclusive delay modes specify how quickly certain Curses	func-
+  tions	return to the application when there is	no terminal input waiting
+  when the function is called:
+
+  No Delay     The function fails.
+
+  Delay
+
+	       The application waits until
+	       the implementation passes text
+	       through to the application.
+	       If cbreak or Raw	Mode is	set,
+	       the application waits until
+	       after one character is passed.
+	       Otherwise, the application
+	       waits until after the first
+	       newline,	end-of-line, or	end-
+	       of-file character.
+
+  The effect of	No Delay Mode on function key processing is unspecified.
+
+  Echo Processing
+
+
+  Echo mode determines whether Curses echoes typed characters to the screen.
+  The effect of	Echo mode is analogous to the effect of	the EECCHHOO flag in the
+  local	mode field of the tteerrmmiiooss structure associated with the	terminal dev-
+  ice connected	to the window.	However, Curses	always clears the EECCHHOO flag
+  while	it is operating, to inhibit the	operating system from performing
+  echoing.  The	method of echoing characters is	not identical to the operat-
+  ing system's method of echoing characters because Curses performs addi-
+  tional processing of terminal	input.
+
+  If in	Echo mode, Curses performs its own echoing. Any	visible	input charac-
+  ter is stored	in the current or specified window by the input	function that
+  the application called, at that window's cursor position, as though aaddddcchh
+  were called, with all	consequent effects such	as cursor movement and wrap-
+  ping.
+
+  If not in Echo mode, the application must perform any	echoing	of input.
+  Applications usually disable Echo Mode because they often perform their own
+  echoing in a controlled area of the screen or	do not echo at all.
+
+
+
+  Initializing the Curses Environment
+
+
+  To initialize	the Curses environment,	the application	must call the iinniittssccrr
+  or nneewwtteerrmm routine before using any of the other routines that deal with
+  windows and screens.	The application	must call the eennddwwiinn routine before
+  exiting.  To get character-at-a-time input without echoing (most interac-
+  tive,	screen-oriented	programs want this), applications should use the fol-
+  lowing sequence:
+
+       initscr();
+       cbreak();
+       noecho();
+
+  Most applications also use the following sequence:
+
+       nonl();
+       intrflush(stdscr,FALSE);
+       keypad(stdscr,TRUE);
+
+  Before a Curses program is run, the tab stops	of the terminal	should be set
+  and its initialization strings, if defined, must be output.  Applications
+  can do this by executing the ttppuutt iinniitt command after exporting the shell
+  environment variable TTEERRMM.  (See tteerrmmiinnffoo(4) for further details.)
+
+  Function Name	Conventions
+
+
+  The reference	pages often present families of	Curses functions.  The names
+  of different functions in each family	include	a basic	name, which is com-
+  bined	with prefixes and infixes to indicate specific programming options.
+  The following	list explains the naming conventions for Curses	functions:
+
+    oo++  A function with the basic name operates on the window ssttddssccrr.  A	func-
+       tion with the same name plus the	ww prefix operates on a window speci-
+       fied by the wwiinn argument.
+
+       When the	reference page for a function family refers to the ``current
+       or specified window,'' this means ssttddssccrr	for the	functions whose	names
+       begin with the basic name and the window	specified by wwiinn for the
+       functions whose names begin with	ww.
+
+       Functions whose names have the pp	prefix require an argument that	is a
+       pad instead of a	window.
+
+    oo++  A function with the basic name operates based on	the current cursor
+       position	(of the	current	or specified window, as	described above).  A
+       function	with the same name plus	the mmvv prefix moves the	cursor to a
+       position	specified by the yy and xx arguments before performing the
+       specified operation.
+
+       When the	reference page for a function family refers to the ``current
+       or specified position,''	this means the cursor position for the func-
+       tions whose names begin with the	basic name and the position ((yy,,	xx))
+       for functions whose names begin with mmvv.
+
+       The mmvvww prefix also exists and combines the mmvv semantics	discussed
+       here with the ww semantics discussed in the preceding list item.	In
+       the function argument list, the window argument is always specified
+       before the arguments for	coordinates.
+
+    oo++  A function with the basic name is often provided	for historical compa-
+       tibility	and operates only on single-byte characters.  A	function with
+       the same	name plus the ww	infix operates on wide (multibyte) charac-
+       ters.  A	function with the same name plus the __ww	infix operates on
+       complex characters and their renditions.	 A particular reference	page
+       discusses functions in only one of these	three categories.
+
+    oo++  When a function with the	basic name operates on a single	character or
+       a null-terminated string, there is sometimes a function with the	same
+       name plus the nn infix that operates on a	specific number	of charac-
+       ters.  In this case, the	function includes an _n argument	that speci-
+       fies the	number of characters to	process.  The respective reference
+       page specifies the outcome if the value of _n is inappropriate.
+
+  Function Families
+
+
+  The following	table lists each family	of Curses functions.  The ``s'',
+  ``w,'' and ``c'' columns, whose entries are more fully explained in the
+  Legend following the table, indicate whether the function processes special
+  characters, performs wrapping, and advances the cursor.
+
+  Function families include most, but not all, the functions in	the Curses
+  library. See the section titled ``Index of Routine Names'' for a complete
+  and alphabetically ordered list of Curses functions, along with the refer-
+  ence pages where they	are described.
+
+  ___________________________________________________________________________
+  Function Names       Description					s w c
+  ___________________________________________________________________________
+		       Add (Overwrite) Family
+
+  [mv][w]addch	       Add a character					Y Y Y
+  [mv][w]addch[n]str   Add a character string				N N N
+  [mv][w]add[n]str     Add a string					Y Y Y
+  [mv][w]add[n]wstr    Add a wide character string			Y Y Y
+  [mv][w]add_wch       Add a wide character and	rendition		Y Y Y
+  [mv][w]add_wch[n]str Add an array of wide characters and renditions	? N N
+  ___________________________________________________________________________
+		       Change Renditions Family
+
+  [mv][w]chgat	       Change renditions of characters in a window	- N N
+  ___________________________________________________________________________
+		       Delete Family
+
+  [mv][w]delch	       Delete a	character				- - N
+  ___________________________________________________________________________
+		       Get Family (Get Input from Keyboard to Window)
+
+  [mv][w]getch	       Get a character					Y Y Y
+  [mv][w]get[n]str     Get a character string				Y Y Y
+  [mv][w]get_wch       Get a wide character				Y Y Y
+  [mv][w]get[n]_wstr   Get an array of wide characters and key codes	Y Y Y
+  ___________________________________________________________________________
+		       Explicit	Cursor Movement	Family
+
+  [w]move	       Move the	cursor					- - -
+  ___________________________________________________________________________
+		       Input Family (Read Back From Window)
+
+  [mv][w]inch	       Input a character				- - -
+  [mv][w]inch[n]str    Input an	array of characters and	attributes	- - -
+  [mv][w]in[n]str      Input a string					- - -
+  [mv][w]in[n]wstr     Input a string of wide characters		- - -
+  [mv][w]in_wch	       Input a wide character and rendition		- - -
+  [mv][w]in_wch[n]str  Input an	array of wide characters and renditions	- - -
+  ___________________________________________________________________________
+		       Insert Family
+
+  [mv][w]insch	       Insert a	character				Y N N
+  [mv][w]ins[n]str     Insert a	character string			Y N N
+  [mv][w]ins_[n]wstr   Insert a	wide-character string			Y N N
+  [mv][w]ins_wch       Insert a	wide character				Y N N
+  ___________________________________________________________________________
+		       Print and Scan Family
+
+  [mv][w]printw	       Print formatted output				- - -
+  [mv][w]scanw	       Convert formatted output				- - -
+  ___________________________________________________________________________
+
+  LLeeggeenndd
+
+  The following	notation indicates the effect when characters are moved	to
+  the screen.  (For functions in the Get family, this effect applies only
+  when echoing is enabled.)
+
+  s	       Y means these functions perform special-character processing.
+	       N means they do not.
+	       ? means the results are unspecified when	these functions
+		 are applied to	special	characters.
+	       - means this attribute does not apply to	these functions.
+
+  w	       Y means these functions perform wrapping.
+	       N means they do not.
+	       - means this attribute does not apply to	these functions.
+
+  c	       Y means these functions advance the cursor.
+	       N means they do not.
+	       - means this attribute does not apply to	these functions.
+
+  Index	of Routine Names
+
+
+  The following	index lists each Curses	routine	and the	name of	the reference
+  page on which	the routine is described. An asterisk following	the routine
+  name indicates that it conforms to the X/Open	UNIX standard (Version 4 of
+  the X/Open Curses CAE	specification).
+
+  aadddd__wwcchh *	     ccuurrss__aadddd__wwcchh(3)
+
+  aadddd__wwcchhnnssttrr *	     ccuurrss__aadddd__wwcchhssttrr(3)
+
+  aadddd__wwcchhssttrr *	     ccuurrss__aadddd__wwcchhssttrr(3)
+
+  aaddddcchh	*	     ccuurrss__aaddddcchh(3)
+
+  aaddddcchhnnssttrr *	     ccuurrss__aaddddcchhssttrr(3)
+
+  aaddddcchhssttrr *	     ccuurrss__aaddddcchhssttrr(3)
+
+  aaddddnnssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  aaddddnnwwssttrr *	     ccuurrss__aaddddwwssttrr(3)
+
+  aaddddssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  aaddddwwcchh	     ccuurrss__aaddddwwcchh(3)
+
+  aaddddwwcchhnnssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  aaddddwwcchhssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  aaddddwwssttrr *	     ccuurrss__aaddddwwssttrr(3)
+
+  aattttrr__ggeett *	     ccuurrss__aattttrr__ggeett(3)
+
+  aattttrr__ooffff *	     ccuurrss__aattttrr__ggeett(3)
+
+  aattttrr__oonn *	     ccuurrss__aattttrr__ggeett(3)
+
+  aattttrr__sseett *	     ccuurrss__aattttrr__ggeett(3)
+
+  aattttrrooffff *	     ccuurrss__aattttrr(3)
+
+  aattttrroonn *	     ccuurrss__aattttrr(3)
+
+  aattttrrsseett *	     ccuurrss__aattttrr(3)
+
+  bbaauuddrraattee *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  bbeeeepp *	     ccuurrss__bbeeeepp(3)
+
+  bbkkggdd *	     ccuurrss__bbkkggdd(3)
+
+  bbkkggddsseett *	     ccuurrss__bbkkggdd(3)
+
+  bbkkggrrnndd *	     ccuurrss__bbkkggrrnndd(3)
+
+  bbkkggrrnnddsseett *	     ccuurrss__bbkkggrrnndd(3)
+
+  bboorrddeerr *	     ccuurrss__bboorrddeerr(3)
+
+  bboorrddeerr__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  bbooxx *		     ccuurrss__bboorrddeerr(3)
+
+  bbooxx__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  ccaann__cchhaannggee__ccoolloorr * ccuurrss__ccoolloorr(3)
+
+  ccbbrreeaakk *	     ccuurrss__iinnooppttss(3)
+
+  cchhggaatt	*	     ccuurrss__cchhggaatt(3)
+
+  cclleeaarr	*	     ccuurrss__cclleeaarr(3)
+
+  cclleeaarrookk *	     ccuurrss__oouuttooppttss(3)
+
+  ccllrrttoobboott *	     ccuurrss__cclleeaarr(3)
+
+  ccllrrttooeeooll *	     ccuurrss__cclleeaarr(3)
+
+  ccoolloorr__ccoonntteenntt	*    ccuurrss__ccoolloorr(3)
+
+  CCOOLLOORR__PPAAIIRR *	     ccuurrss__ccoolloorr(3)
+
+  ccoolloorr__sseett	     ccuurrss__aattttrr__ggeett(3)
+
+  ccooppyywwiinn *	     ccuurrss__oovveerrllaayy(3)
+
+  ccuurrss__sseett *	     ccuurrss__kkeerrnneell(3)
+
+  ddeeff__pprroogg__mmooddee	*    ccuurrss__kkeerrnneell(3)
+
+  ddeeff__sshheellll__mmooddee *   ccuurrss__kkeerrnneell(3)
+
+  ddeell__ccuurrtteerrmm	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ddeellaayy__oouuttppuutt *     ccuurrss__uuttiill(3)
+
+  ddeellcchh	*	     ccuurrss__ddeellcchh(3)
+
+  ddeelleetteellnn *	     ccuurrss__ddeelleetteellnn(3)
+
+  ddeellssccrreeeenn *	     ccuurrss__iinniittssccrr(3)
+
+  ddeellwwiinn *	     ccuurrss__wwiinnddooww(3)
+
+  ddeerrwwiinn *	     ccuurrss__wwiinnddooww(3)
+
+  ddoouuppddaattee *	     ccuurrss__rreeffrreesshh(3)
+
+  ddrraaiinnoo	     ccuurrss__uuttiill(3)
+
+  dduuppwwiinn *	     ccuurrss__wwiinnddooww(3)
+
+  eecchhoo *	     ccuurrss__iinnooppttss(3)
+
+  eecchhoo__wwcchhaarr *	     ccuurrss__aadddd__wwcchh(3)
+
+  eecchhoocchhaarr *	     ccuurrss__aaddddcchh(3)
+
+  eecchhoowwcchhaarr	     ccuurrss__aaddddwwcchh(3)
+
+  eennddwwiinn *	     ccuurrss__iinniittssccrr(3)
+
+  eerraassee	*	     ccuurrss__cclleeaarr(3)
+
+  eerraasseecchhaarr *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  eerraasseewwcchhaarr *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  ffiilltteerr *	     ccuurrss__uuttiill(3)
+
+  ffllaasshh	*	     ccuurrss__bbeeeepp(3)
+
+  fflluusshhiinnpp *	     ccuurrss__uuttiill(3)
+
+  ggeett__wwcchh *	     ccuurrss__ggeett__wwcchh(3)
+
+  ggeett__wwssttrr *	     ccuurrss__ggeett__wwssttrr(3)
+
+  ggeettbbeeggyyxx *	     ccuurrss__ggeettyyxx(3)
+
+  ggeettbbkkggrrnndd *	     ccuurrss__bbkkggrrnndd(3)
+
+  ggeettcchh	*	     ccuurrss__ggeettcchh(3)
+
+  ggeettcccchhaarr *	     ccuurrss__ggeettcccchhaarr(3)
+
+  ggeettmmaaxxyyxx *	     ccuurrss__ggeettyyxx(3)
+
+  ggeettnn__wwssttrr *	     ccuurrss__ggeett__wwssttrr(3)
+
+  ggeettnnssttrr *	     ccuurrss__ggeettssttrr(3)
+
+  ggeettnnwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  ggeettppaarryyxx *	     ccuurrss__ggeettyyxx(3)
+
+  ggeettssttrr *	     ccuurrss__ggeettssttrr(3)
+
+  ggeettwwcchh	     ccuurrss__ggeettwwcchh(3)
+
+  ggeettwwiinn *	     ccuurrss__uuttiill(3)
+
+  ggeettwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  ggeettyyxx	*	     ccuurrss__ggeettyyxx(3)
+
+  hhaallffddeellaayy *	     ccuurrss__iinnooppttss(3)
+
+  hhaass__ccoolloorrss *	     ccuurrss__ccoolloorr(3)
+
+  hhaass__iicc *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  hhaass__iill *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  hhlliinnee	*	     ccuurrss__bboorrddeerr(3)
+
+  hhlliinnee__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  iiddccookk	*	     ccuurrss__oouuttooppttss(3)
+
+  iiddllookk	*	     ccuurrss__oouuttooppttss(3)
+
+  iimmmmeeddookk *	     ccuurrss__oouuttooppttss(3)
+
+  iinn__wwcchh *	     ccuurrss__iinn__wwcchh(3)
+
+  iinn__wwcchhnnssttrr *	     ccuurrss__iinn__wwcchhssttrr(3)
+
+  iinn__wwcchhssttrr *	     ccuurrss__iinn__wwcchhssttrr(3)
+
+  iinncchh *	     ccuurrss__iinncchh(3)
+
+  iinncchhnnssttrr *	     ccuurrss__iinncchhssttrr(3)
+
+  iinncchhssttrr *	     ccuurrss__iinncchhssttrr(3)
+
+  iinniitt__ccoolloorr *	     ccuurrss__ccoolloorr(3)
+
+  iinniitt__ppaaiirr *	     ccuurrss__ccoolloorr(3)
+
+  iinniittssccrr *	     ccuurrss__iinniittssccrr(3)
+
+  iinnnnssttrr *	     ccuurrss__iinnssttrr(3)
+
+  iinnnnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  iinnss__nnwwssttrr *	     ccuurrss__iinnss__wwssttrr(3)
+
+  iinnss__wwcchh *	     ccuurrss__iinnss__wwcchh(3)
+
+  iinnss__wwssttrr *	     ccuurrss__iinnss__wwssttrr(3)
+
+  iinnsscchh	*	     ccuurrss__iinnsscchh(3)
+
+  iinnssddeellllnn *	     ccuurrss__ddeelleetteellnn(3)
+
+  iinnsseerrttllnn *	     ccuurrss__ddeelleetteellnn(3)
+
+  iinnssnnssttrr *	     ccuurrss__iinnssssttrr(3)
+
+  iinnssnnwwssttrr	     ccuurrss__iinnsswwssttrr(3)
+
+  iinnssssttrr	     ccuurrss__iinnssssttrr(3)
+
+  iinnssttrr		     ccuurrss__iinnssttrr(3)
+
+  iinnsswwcchh	     ccuurrss__iinnsswwcchh(3)
+
+  iinnsswwssttrr	     ccuurrss__iinnsswwssttrr(3)
+
+  iinnttrrfflluusshh *	     ccuurrss__iinnooppttss(3)
+
+  iinnwwcchh		     ccuurrss__iinnwwcchh(3)
+
+  iinnwwcchhnnssttrr	     ccuurrss__iinnwwcchhssttrr(3)
+
+  iinnwwcchhssttrr	     ccuurrss__iinnwwcchhssttrr(3)
+
+  iinnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  iiss__lliinneettoouucchheedd *   ccuurrss__ttoouucchh(3)
+
+  iiss__wwiinnttoouucchheedd	*    ccuurrss__ttoouucchh(3)
+
+  iisseennddwwiinn *	     ccuurrss__iinniittssccrr(3)
+
+  kkeeyy__nnaammee *	     ccuurrss__uuttiill(3)
+
+  kkeeyynnaammee *	     ccuurrss__uuttiill(3)
+
+  kkeeyyppaadd *	     ccuurrss__iinnooppttss(3)
+
+  kkiillllcchhaarr *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  lleeaavveeookk *	     ccuurrss__oouuttooppttss(3)
+
+  lloonnggnnaammee *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  mmeettaa *	     ccuurrss__iinnooppttss(3)
+
+  mmoovvee *	     ccuurrss__mmoovvee(3)
+
+  mmvvaadddd__wwcchh *	     ccuurrss__aadddd__wwcchh(3)
+
+  mmvvaadddd__wwcchhnnssttrr	*    ccuurrss__aadddd__wwcchhssttrr(3)
+
+  mmvvaadddd__wwcchhssttrr *     ccuurrss__aadddd__wwcchhssttrr(3)
+
+  mmvvaaddddcchh *	     ccuurrss__aaddddcchh(3)
+
+  mmvvaaddddcchhnnssttrr *	     ccuurrss__aaddddcchhssttrr(3)
+
+  mmvvaaddddcchhssttrr *	     ccuurrss__aaddddcchhssttrr(3)
+
+  mmvvaaddddnnssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  mmvvaaddddnnwwssttrr *	     ccuurrss__aaddddwwssttrr(3)
+
+  mmvvaaddddssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  mmvvaaddddwwcchh	     ccuurrss__aaddddwwcchh(3)
+
+  mmvvaaddddwwcchhnnssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  mmvvaaddddwwcchhssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  mmvvaaddddwwssttrr *	     ccuurrss__aaddddwwssttrr(3)
+
+  mmvvcchhggaatt *	     ccuurrss__cchhggaatt(3)
+
+  mmvvccuurr	*	     ccuurrss__tteerrmmiinnffoo(3)
+
+  mmvvddeellcchh *	     ccuurrss__ddeellcchh(3)
+
+  mmvvddeerrwwiinn *	     ccuurrss__wwiinnddooww(3)
+
+  mmvvggeett__wwcchh *	     ccuurrss__ggeett__wwcchh(3)
+
+  mmvvggeett__wwssttrr *	     ccuurrss__ggeett__wwssttrr(3)
+
+  mmvvggeettcchh *	     ccuurrss__ggeettcchh(3)
+
+  mmvvggeettnn__wwssttrr *	     ccuurrss__ggeett__wwssttrr(3)
+
+  mmvvggeettnnssttrr *	     ccuurrss__ggeettssttrr(3)
+
+  mmvvggeettnnwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  mmvvggeettssttrr *	     ccuurrss__ggeettssttrr(3)
+
+  mmvvggeettwwcchh	     ccuurrss__ggeettwwcchh(3)
+
+  mmvvggeettwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  mmvvhhlliinnee *	     ccuurrss__bboorrddeerr(3)
+
+  mmvvhhlliinnee__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  mmvviinn__wwcchh *	     ccuurrss__iinn__wwcchh(3)
+
+  mmvviinn__wwcchhnnssttrr *     ccuurrss__iinn__wwcchhssttrr(3)
+
+  mmvviinn__wwcchhssttrr *	     ccuurrss__iinn__wwcchhssttrr(3)
+
+  mmvviinncchh *	     ccuurrss__iinncchh(3)
+
+  mmvviinncchhnnssttrr *	     ccuurrss__iinncchhssttrr(3)
+
+  mmvviinncchhssttrr *	     ccuurrss__iinncchhssttrr(3)
+
+  mmvviinnnnssttrr *	     ccuurrss__iinnssttrr(3)
+
+  mmvviinnnnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  mmvviinnss__nnwwssttrr *	     ccuurrss__iinnss__wwssttrr(3)
+
+  mmvviinnss__wwcchh *	     ccuurrss__iinnss__wwcchh(3)
+
+  mmvviinnsscchh *	     ccuurrss__iinnsscchh(3)
+
+  mmvviinnssnnssttrr *	     ccuurrss__iinnssssttrr(3)
+
+  mmvviinnssnnwwssttrr	     ccuurrss__iinnsswwssttrr(3)
+
+  mmvviinnssssttrr *	     ccuurrss__iinnssssttrr(3)
+
+  mmvviinnssttrr *	     ccuurrss__iinnssttrr(3)
+
+  mmvviinnsswwcchh	     ccuurrss__iinnsswwcchh(3)
+
+  mmvviinnsswwssttrr	     ccuurrss__iinnsswwssttrr(3)
+
+  mmvviinnwwcchh	     ccuurrss__iinnwwcchh(3)
+
+  mmvviinnwwcchhnnssttrr	     ccuurrss__iinnwwcchhssttrr(3)
+
+  mmvviinnwwcchhssttrr	     ccuurrss__iinnwwcchhssttrr(3)
+
+  mmvviinnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  mmvvpprriinnttww *	     ccuurrss__pprriinnttww(3)
+
+  mmvvssccaannww *	     ccuurrss__ssccaannww(3)
+
+  mmvvvvlliinnee *	     ccuurrss__bboorrddeerr(3)
+
+  mmvvvvlliinnee__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  mmvvwwaadddd__wwcchh *	     ccuurrss__aadddd__wwcchh(3)
+
+  mmvvwwaadddd__wwcchhnnssttrr *   ccuurrss__aadddd__wwcchhssttrr(3)
+
+  mmvvwwaadddd__wwcchhssttrr	*    ccuurrss__aadddd__wwcchhssttrr(3)
+
+  mmvvwwaaddddcchh *	     ccuurrss__aaddddcchh(3)
+
+  mmvvwwaaddddcchhnnssttrr *     ccuurrss__aaddddcchhssttrr(3)
+
+  mmvvwwaaddddcchhssttrr *	     ccuurrss__aaddddcchhssttrr(3)
+
+  mmvvwwaaddddnnssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  mmvvwwaaddddnnwwssttrr *	     ccuurrss__aaddddwwssttrr(3)
+
+  mmvvwwaaddddssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  mmvvwwaaddddwwcchh	     ccuurrss__aaddddwwcchh(3)
+
+  mmvvwwaaddddwwcchhnnssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  mmvvwwaaddddwwcchhssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  mmvvwwaaddddwwssttrr	     ccuurrss__aaddddwwssttrr(3)
+
+  mmvvwwcchhggaatt *	     ccuurrss__cchhggaatt(3)
+
+  mmvvwwddeellcchh *	     ccuurrss__ddeellcchh(3)
+
+  mmvvwwggeett__wwcchh *	     ccuurrss__ggeett__wwcchh(3)
+
+  mmvvwwggeett__wwssttrr *	     ccuurrss__ggeett__wwssttrr(3)
+
+  mmvvwwggeettcchh *	     ccuurrss__ggeettcchh(3)
+
+  mmvvwwggeettnn__wwssttrr *     ccuurrss__ggeett__wwssttrr(3)
+
+  mmvvwwggeettnnssttrr **	     ccuurrss__ggeettssttrr(3)
+
+  mmvvwwggeettnnwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  mmvvwwggeettssttrr *	     ccuurrss__ggeettssttrr(3)
+
+  mmvvwwggeettwwcchh	     ccuurrss__ggeettwwcchh(3)
+
+  mmvvwwggeettwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  mmvvwwhhlliinnee *	     ccuurrss__bboorrddeerr(3)
+
+  mmvvwwhhlliinnee__sseett *     ccuurrss__bboorrddeerr__sseett(3)
+
+  mmvvwwiinn	*	     ccuurrss__wwiinnddooww(3)
+
+  mmvvwwiinn__wwcchh *	     ccuurrss__iinn__wwcchh(3)
+
+  mmvvwwiinn__wwcchhnnssttrr	*    ccuurrss__iinn__wwcchhssttrr(3)
+
+  mmvvwwiinn__wwcchhssttrr *     ccuurrss__iinn__wwcchhssttrr(3)
+
+  mmvvwwiinncchh *	     ccuurrss__iinncchh(3)
+
+  mmvvwwiinncchhnnssttrr *	     ccuurrss__iinncchhssttrr(3)
+
+  mmvvwwiinncchhssttrr *	     ccuurrss__iinncchhssttrr(3)
+
+  mmvvwwiinnnnssttrr *	     ccuurrss__iinnssttrr(3)
+
+  mmvvwwiinnnnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  mmvvwwiinnss__nnwwssttrr *     ccuurrss__iinnss__wwssttrr(3)
+
+  mmvvwwiinnss__wwcchh *	     ccuurrss__iinnss__wwcchh(3)
+
+  mmvvwwiinnss__wwssttrr *	     ccuurrss__iinnss__wwssttrr(3)
+
+  mmvvwwiinnsscchh *	     ccuurrss__iinnsscchh(3)
+
+  mmvvwwiinnssnnssttrr *	     ccuurrss__iinnssssttrr(3)
+
+  mmvvwwiinnssssttrr *	     ccuurrss__iinnssssttrr(3)
+
+  mmvvwwiinnssttrr *	     ccuurrss__iinnssttrr(3)
+
+  mmvvwwiinnsswwcchh	     ccuurrss__iinnsswwcchh(3)
+
+  mmvvwwiinnsswwssttrr	     ccuurrss__iinnsswwssttrr(3)
+
+  mmvvwwiinnwwcchh	     ccuurrss__iinnwwcchh(3)
+
+  mmvvwwiinnwwcchhnnssttrr	     ccuurrss__iinnwwcchhssttrr(3)
+
+  mmvvwwiinnwwcchhssttrr	     ccuurrss__iinn__wwcchhssttrr(3)
+
+  mmvvwwiinnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  mmvvwwpprriinnttww *	     ccuurrss__pprriinnttww(3)
+
+  mmvvwwssccaannww *	     ccuurrss__ssccaannww(3)
+
+  mmvvwwvvlliinnee *	     ccuurrss__bboorrddeerr(3)
+
+  mmvvwwvvlliinnee__sseett *     ccuurrss__bboorrddeerr__sseett(3)
+
+  nnaappmmss	*	     ccuurrss__kkeerrnneell(3)
+
+  nneewwppaadd *	     ccuurrss__ppaadd(3)
+
+  nneewwtteerrmm *	     ccuurrss__iinniittssccrr(3)
+
+  nneewwwwiinn *	     ccuurrss__wwiinnddooww(3)
+
+  nnll *		     ccuurrss__oouuttooppttss(3)
+
+  nnooccbbrreeaakk *	     ccuurrss__iinnooppttss(3)
+
+  nnooddeellaayy *	     ccuurrss__iinnooppttss(3)
+
+  nnooeecchhoo *	     ccuurrss__iinnooppttss(3)
+
+  nnoonnll *	     ccuurrss__oouuttooppttss(3)
+
+  nnooqqiifflluusshh *	     ccuurrss__iinnooppttss(3)
+
+  nnoorraaww	*	     ccuurrss__iinnooppttss(3)
+
+  nnoottiimmeeoouutt *	     ccuurrss__iinnooppttss(3)
+
+  oovveerrllaayy *	     ccuurrss__oovveerrllaayy(3)
+
+  oovveerrwwrriittee *	     ccuurrss__oovveerrllaayy(3)
+
+  ppaaiirr__ccoonntteenntt *     ccuurrss__ccoolloorr(3)
+
+  PPAAIIRR__NNUUMMBBEERR *	     ccuurrss__ccoolloorr(3)
+
+  ppeecchhoocchhaarr *	     ccuurrss__ppaadd(3)
+
+  ppeecchhoo__wwcchhaarr *	     ccuurrss__ppaadd(3)
+
+  ppeecchhoowwcchhaarr	     ccuurrss__ppaadd(3)
+
+  ppnnoouuttrreeffrreesshh *     ccuurrss__ppaadd(3)
+
+  pprreeffrreesshh *	     ccuurrss__ppaadd(3)
+
+  pprriinnttww *	     ccuurrss__pprriinnttww(3)
+
+  ppuuttpp *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ppuuttwwiinn *	     ccuurrss__uuttiill(3)
+
+  qqiifflluusshh *	     ccuurrss__iinnooppttss(3)
+
+  rraaww *		     ccuurrss__iinnooppttss(3)
+
+  rreeddrraawwwwiinn *	     ccuurrss__rreeffrreesshh(3)
+
+  rreeffrreesshh *	     ccuurrss__rreeffrreesshh(3)
+
+  rreesseett__pprroogg__mmooddee *  ccuurrss__kkeerrnneell(3)
+
+  rreesseett__sshheellll__mmooddee * ccuurrss__kkeerrnneell(3)
+
+  rreesseettttyy *	     ccuurrss__kkeerrnneell(3)
+
+  rreessttaarrtttteerrmm *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  rriippoofffflliinnee *	     ccuurrss__kkeerrnneell(3)
+
+  ssaavveettttyy *	     ccuurrss__kkeerrnneell(3)
+
+  ssccaannww	*	     ccuurrss__ssccaannww(3)
+
+  ssccrr__dduummpp *	     ccuurrss__ssccrr__dduummpp(3)
+
+  ssccrr__iinniitt *	     ccuurrss__ssccrr__dduummpp(3)
+
+  ssccrr__rreessttoorree *	     ccuurrss__ssccrr__dduummpp(3)
+
+  ssccrr__sseett *	     ccuurrss__ssccrr__dduummpp(3)
+
+  ssccrrll *	     ccuurrss__ssccrroollll(3)
+
+  ssccrroollll *	     ccuurrss__ssccrroollll(3)
+
+  ssccrroollllookk *	     ccuurrss__oouuttooppttss(3)
+
+  sseettcccchhaarr *	     ccuurrss__ggeettcccchhaarr(3)
+
+  sseett__ccuurrtteerrmm *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  sseett__tteerrmm *	     ccuurrss__iinniittssccrr(3)
+
+  sseettssccrrrreegg *	     ccuurrss__oouuttooppttss(3)
+
+  sseettuupptteerrmm *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ssllkk__aattttrrooffff *	     ccuurrss__ssllkk(3)
+
+  ssllkk__aattttrr__ooffff *     ccuurrss__ssllkk(3)
+
+  ssllkk__aattttrroonn *	     ccuurrss__ssllkk(3)
+
+  ssllkk__aattttrr__oonn *	     ccuurrss__ssllkk(3)
+
+  ssllkk__aattttrrsseett *	     ccuurrss__ssllkk(3)
+
+  ssllkk__aattttrr__sseett *     ccuurrss__ssllkk(3)
+
+  ssllkk__cclleeaarr *	     ccuurrss__ssllkk(3)
+
+  ssllkk__ccoolloorr	     ccuurrss__ssllkk(3)
+
+  ssllkk__iinniitt *	     ccuurrss__ssllkk(3)
+
+  ssllkk__llaabbeell *	     ccuurrss__ssllkk(3)
+
+  ssllkk__nnoouuttrreeffrreesshh *  ccuurrss__ssllkk(3)
+
+  ssllkk__rreeffrreesshh *	     ccuurrss__ssllkk(3)
+
+  ssllkk__rreessttoorree *	     ccuurrss__ssllkk(3)
+
+  ssllkk__sseett *	     ccuurrss__ssllkk(3)
+
+  ssllkk__ttoouucchh *	     ccuurrss__ssllkk(3)
+
+  ssllkk__wwsseett *	     ccuurrss__ssllkk(3)
+
+  ssttaannddeenndd *	     ccuurrss__aattttrr(3)
+
+  ssttaannddoouutt *	     ccuurrss__aattttrr(3)
+
+  ssttaarrtt__ccoolloorr *	     ccuurrss__ccoolloorr(3)
+
+  ssuubbppaadd *	     ccuurrss__ppaadd(3)
+
+  ssuubbwwiinn *	     ccuurrss__wwiinnddooww(3)
+
+  ssyynnccookk *	     ccuurrss__wwiinnddooww(3)
+
+  tteerrmm__aattttrrss
+
+  tteerrmmaattttrrss *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  tteerrmmaattttrrss *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  tteerrmmnnaammee *	     ccuurrss__tteerrmmaattttrrss(3)
+
+  ttggeetteenntt *	     ccuurrss__tteerrmmccaapp(3)
+
+  ttggeettffllaagg *	     ccuurrss__tteerrmmccaapp(3)
+
+  ttggeettnnuumm *	     ccuurrss__tteerrmmccaapp(3)
+
+  ttggeettssttrr *	     ccuurrss__tteerrmmccaapp(3)
+
+  ttggoottoo	*	     ccuurrss__tteerrmmccaapp(3)
+
+  ttiiggeettffllaagg *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ttiiggeettnnuumm *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ttiiggeettssttrr *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ttiimmeeoouutt *	     ccuurrss__iinnooppttss(3)
+
+  ttoouucchhlliinnee *	     ccuurrss__ttoouucchh(3)
+
+  ttoouucchhwwiinn *	     ccuurrss__ttoouucchh(3)
+
+  ttppaarrmm	*	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ttppuuttss	*	     ccuurrss__tteerrmmccaapp(3)
+
+  ttppuuttss	*	     ccuurrss__tteerrmmiinnffoo(3)
+
+  ttyyppeeaahheeaadd *	     ccuurrss__iinnooppttss(3)
+
+  uunnccttrrll *	     ccuurrss__uuttiill(3)
+
+  uunnggeett__wwcchh *	     ccuurrss__ggeett__wwcchh(3)
+
+  uunnggeettcchh *	     ccuurrss__ggeettcchh(3)
+
+  uunnggeettwwcchh	     ccuurrss__ggeettwwcchh(3)
+
+  uunnttoouucchhwwiinn *	     ccuurrss__ttoouucchh(3)
+
+  uussee__eennvv *	     ccuurrss__uuttiill(3)
+
+  vviiddaattttrr *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  vviiddppuuttss *	     ccuurrss__tteerrmmiinnffoo(3)
+
+  vvlliinnee	*	     ccuurrss__bboorrddeerr(3)
+
+  vvlliinnee__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  vvww__pprriinnttww *	     ccuurrss__pprriinnttww(3)
+
+  vvwwpprriinnttww *	     ccuurrss__pprriinnttww(3)
+
+  vvww__ssccaannww *	     ccuurrss__ssccaannww(3)
+
+  vvwwssccaannww *	     ccuurrss__ssccaannww(3)
+
+  wwaadddd__wwcchh *	     ccuurrss__aadddd__wwcchh(3)
+
+  wwaadddd__wwcchhnnssttrr *     ccuurrss__aadddd__wwcchhssttrr(3)
+
+  wwaadddd__wwcchhssttrr *	     ccuurrss__aadddd__wwcchhssttrr(3)
+
+  wwaaddddcchh *	     ccuurrss__aaddddcchh(3)
+
+  wwaaddddcchhnnssttrr *	     ccuurrss__aaddddcchhssttrr(3)
+
+  wwaaddddcchhssttrr *	     ccuurrss__aaddddcchhssttrr(3)
+
+  wwaaddddnnssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  wwaaddddnnwwssttrr	     ccuurrss__aaddddwwssttrr(3)
+
+  wwaaddddssttrr *	     ccuurrss__aaddddssttrr(3)
+
+  wwaaddddwwcchh	     ccuurrss__aaddddwwcchh(3)
+
+  wwaaddddwwcchhnnssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  wwaaddddwwcchhssttrr	     ccuurrss__aaddddwwcchhssttrr(3)
+
+  wwaaddddwwssttrr	     ccuurrss__aaddddwwssttrr(3)
+
+  wwaattttrr__ggeett *	     ccuurrss__aattttrr__ggeett(3)
+
+  wwaattttrr__ooffff *	     ccuurrss__aattttrr__ggeett(3)
+
+  wwaattttrr__oonn *	     ccuurrss__aattttrr__ggeett(3)
+
+  wwaattttrr__sseett *	     ccuurrss__aattttrr__ggeett(3)
+
+  wwaattttrrooffff *	     ccuurrss__aattttrr(3)
+
+  wwaattttrroonn *	     ccuurrss__aattttrr(3)
+
+  wwaattttrrsseett *	     ccuurrss__aattttrr(3)
+
+  wwbbkkggdd	*	     ccuurrss__bbkkggdd(3)
+
+  wwbbkkggddsseett *	     ccuurrss__bbkkggdd(3)
+
+  wwbbkkggrrnndd *	     ccuurrss__bbkkggrrnndd(3)
+
+  wwbbkkggrrnnddsseett *	     ccuurrss__bbkkggrrnndd(3)
+
+  wwbboorrddeerr *	     ccuurrss__bboorrddeerr(3)
+
+  wwbboorrddeerr__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  wwcchhggaatt *	     ccuurrss__cchhggaatt(3)
+
+  wwcclleeaarr *	     ccuurrss__cclleeaarr(3)
+
+  wwccllrrttoobboott *	     ccuurrss__cclleeaarr(3)
+
+  wwccllrrttooeeooll *	     ccuurrss__cclleeaarr(3)
+
+  wwccoolloorr__sseett	     ccuurrss__aattttrr__ggeett(3)
+
+  wwccuurrssyynnccuupp *	     ccuurrss__wwiinnddooww(3)
+
+  wwddeellcchh *	     ccuurrss__ddeellcchh(3)
+
+  wwddeelleetteellnn *	     ccuurrss__ddeelleetteellnn(3)
+
+  wweecchhoocchhaarr *	     ccuurrss__aaddddcchh(3)
+
+  wweecchhoowwcchhaarr	     ccuurrss__aaddddwwcchh(3)
+
+  wweecchhoo__wwcchhaarr *	     ccuurrss__aadddd__wwcchh(3)
+
+  wweerraassee *	     ccuurrss__cclleeaarr(3)
+
+  wwggeettnn__wwssttrr *	     ccuurrss__ggeett__wwssttrr(3)
+
+  wwggeett__wwcchh *	     ccuurrss__ggeett__wwcchh(3)
+
+  wwggeett__wwssttrr *	     ccuurrss__ggeett__wwssttrr(3)
+
+  wwggeettcchh *	     ccuurrss__ggeettcchh(3)
+
+  wwggeettnnssttrr *	     ccuurrss__ggeettssttrr(3)
+
+  wwggeettnnwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  wwggeettbbkkggrrnndd *	     ccuurrss__bbkkggrrnndd(3)
+
+  wwggeettssttrr *	     ccuurrss__ggeettssttrr(3)
+
+  wwggeettwwcchh	     ccuurrss__ggeettwwcchh(3)
+
+  wwggeettwwssttrr	     ccuurrss__ggeettwwssttrr(3)
+
+  wwhhlliinnee *	     ccuurrss__bboorrddeerr(3)
+
+  wwhhlliinnee__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+  wwiinn__wwcchh *	     ccuurrss__iinn__wwcchh(3)
+
+  wwiinn__wwcchhnnssttrr *	     ccuurrss__iinn__wwcchhssttrr(3)
+
+  wwiinn__wwcchhssttrr *	     ccuurrss__iinn__wwcchhssttrr(3)
+
+  wwiinncchh	*	     ccuurrss__iinncchh(3)
+
+  wwiinncchhnnssttrr **	     ccuurrss__iinncchhssttrr(3)
+
+  wwiinncchhssttrr **	     ccuurrss__iinncchhssttrr(3)
+
+  wwiinnnnssttrr *	     ccuurrss__iinnssttrr(3)
+
+  wwiinnnnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  wwiinnss__nnwwssttrr *	     ccuurrss__iinnss__wwssttrr(3)
+
+  wwiinnss__wwcchh *	     ccuurrss__iinnss__wwcchh(3)
+
+  wwiinnss__wwssttrr *	     ccuurrss__iinnss__wwssttrr(3)
+
+  wwiinnsscchh *	     ccuurrss__iinnsscchh(3)
+
+  wwiinnssddeellllnn *	     ccuurrss__ddeelleetteellnn(3)
+
+  wwiinnsseerrttllnn *	     ccuurrss__ddeelleetteellnn(3)
+
+  wwiinnssnnssttrr *	     ccuurrss__iinnssssttrr(3)
+
+  wwiinnssnnwwssttrr	     ccuurrss__iinnsswwssttrr(3)
+
+  wwiinnssssttrr *	     ccuurrss__iinnssssttrr(3)
+
+  wwiinnssttrr *	     ccuurrss__iinnssttrr(3)
+
+  wwiinnsswwcchh	     ccuurrss__iinnsswwcchh(3)
+
+  wwiinnsswwssttrr	     ccuurrss__iinnsswwssttrr(3)
+
+  wwiinnwwcchh	     ccuurrss__iinnwwcchh(3)
+
+  wwiinnwwcchhnnssttrr	     ccuurrss__iinnwwcchhssttrr(3)
+
+  wwiinnwwcchhssttrr	     ccuurrss__iinnwwcchhssttrr(3)
+
+  wwiinnwwssttrr *	     ccuurrss__iinnwwssttrr(3)
+
+  wwmmoovvee	*	     ccuurrss__mmoovvee(3)
+
+  wwnnoouuttrreeffrreesshh *     ccuurrss__rreeffrreesshh(3)
+
+  wwpprriinnttww *	     ccuurrss__pprriinnttww(3)
+
+  wwrreeddrraawwllnn *	     ccuurrss__rreeffrreesshh(3)
+
+  wwrreeffrreesshh *	     ccuurrss__rreeffrreesshh(3)
+
+  wwssccaannww *	     ccuurrss__ssccaannww(3)
+
+  wwssccrrll	*	     ccuurrss__ssccrroollll(3)
+
+  wwsseettssccrrrreegg *	     ccuurrss__oouuttooppttss(3)
+
+  wwssttaannddeenndd *	     ccuurrss__aattttrr(3)
+
+  wwssttaannddoouutt *	     ccuurrss__aattttrr(3)
+
+  wwssyynnccddoowwnn *	     ccuurrss__wwiinnddooww(3)
+
+  wwssyynnccuupp *	     ccuurrss__wwiinnddooww(3)
+
+  wwttiimmeeoouutt *	     ccuurrss__iinnooppttss(3)
+
+  wwttoouucchhllnn *	     ccuurrss__ttoouucchh(3)
+
+  wwuunnccttrrll *	     ccuurrss__uuttiill(3)
+
+  wwvvlliinnee *	     ccuurrss__bboorrddeerr(3)
+
+  wwvvlliinnee__sseett *	     ccuurrss__bboorrddeerr__sseett(3)
+
+NOTES
+
+  The header file ccuurrsseess..hh automatically includes the header file ssttddiioo..hh.
+
+  The header files that	supply function	prototypes and other definitions for
+  the Curses library support different definition environments for either
+  X/Open UNIX standard conformance or compatibility with DIGITAL UNIX
+  releases earlier than	Version	4.0.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  The following	list names and describes the macros that select	these defini-
+  tion environments:
+
+  __XXOOPPEENN__SSOOUURRCCEE__EEXXTTEENNDDEEDD
+      Selects APIs that	conform	to Version 4 of	the X/Open Curses CAE specif-
+      ication and automatically	defines	_XOPEN_SOURCE.
+
+      These APIs were not available in the Curses library provided by operat-
+      ing system versions prior	to DIGITAL UNIX	Version	4.0. The
+      __XXOOPPEENN__SSOOUURRCCEE__EEXXTTEENNDDEEDD macro defines the recommended compilation
+      environment for all new Curses applications.  Note that the cc8899 command
+      defines __XXOOPPEENN__SSOOUURRCCEE__EEXXTTEENNDDEEDD by	default	but the	cccc command does	not.
+
+  __XXOOPPEENN__SSOOUURRCCEE
+      Selects the APIs that conform to Version 3 of the	X/Open Curses CAE
+      specification.
+
+      These APIs were also available in	the Curses library provided by
+      operating	system versions	prior to DIGITAL UNIX Version 4.0.  However,
+      as of Version 4.0, these APIs are	defined	within the __XXOOPPEENN__SSOOUURRCCEE
+      definition environment to	meet the requirements of the X/Open Curses
+      CAE specification.
+
+  __OOSSFF__SSOOUURRCCEE
+      Selects the System V Multi-National Language Standard (MNLS) APIs,
+      which are	Curses library extensions for handling multibyte characters.
+
+      These APIs were also available in	the Curses library provided by
+      operating	system versions	prior to DIGITAL UNIX Version 4.0.  MNLS APIs
+      are supported only for backward compatibility and	are not	recommended
+      for use in new Curses applications.  The __OOSSFF__SSOOUURRCCEE definition
+      environment should be used along with the	__XXOOPPEENN__SSOOUURRCCEE environment, so
+      applications can access MNLS extensions along with generic Curses	func-
+      tions.  Digital does not recommend use of	the MNLS extensions with the
+      __XXOOPPEENN__SSOOUURRCCEE__EEXXTTEENNDDEEDD definition	environment, which contains a dif-
+      ferent set of functions for handling multibyte characters.
+
+  __BBSSDD
+      Selects the BSD Curses APIs.
+
+      These APIs were also available in	the Curses library provided by
+      operating	system versions	prior to DIGITAL UNIX Version 4.0. BSD APIs
+      are supported only for backward compatibility and	are not	recommended
+      for use in new Curses applications. The BSD definition environment is
+      incompatible with	all other definition environments.
+
+  MMIINNIICCUURRSSEESS
+      Selects the Minicurses APIs.
+
+      These APIs were available	in the Curses library provided by operating
+      system versions prior to DIGITAL UNIX Version 4.0.  Minicurses APIs are
+      supported	only for backward compatibility	and are	not recommended	for
+      use in new Curses	applications.
+
+  Refer	to the ssttaannddaarrddss(5) reference page for more information	about the
+  relationship between compilation definition environments and industry	stan-
+  dards.
+
+RETURN VALUES
+
+  Unless otherwise noted in the	routine	descriptions, routines that return an
+  integer return EERRRR upon failure and an integer value other than EERRRR upon
+  successful completion.
+
+  Routines that	return pointers	return NNUULLLL on error.
+
+RELATED	INFORMATION
+
+  See tteerrmmiinnffoo(4) and the Section 3 reference pages whose names	begin with
+  ``ccuurrss__'' for	detailed routine descriptions.
+
+

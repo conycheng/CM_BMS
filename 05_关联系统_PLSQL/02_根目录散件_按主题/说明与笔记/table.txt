@@ -1,0 +1,135 @@
+//1:公司表  new kevin modify at 2001.11.27
+
+drop table m_company;
+create table m_company
+(com_id      varchar2(8)   not null,
+ name        varchar2(50)  not null,
+ alias       varchar2(10)  ,      //别名 可用于以后WEB供用户登陆用 new
+ passwd      varchar2(6)   not null,
+ status      varchar2(1)    ,  //A-正常 S--暂停
+ debit_type  varchar2(1)    ,  //D--月结用户 I--即时付费用户
+ pay_type    varchar2(1)    ,  //付费方式 M--自己付费  O--他人付费 new
+ service_type varchar2(10)  ,  //特殊处理标志  new
+ address     varchar2(50)   ,
+ tel_no      varchar2(15)   ,
+ fax_no      varchar2(15)   ,
+ email_add   varchar2(50)   ,
+ commucator   varchar2(20)    ,
+ bank_account  varchar2(20) ,
+ install_fee  number        ,
+ port_fee     number        ,
+ info_fee     number        ,
+ productor    varchar2(50)  ,
+ start_date   date          ,
+ end_date     date          ,
+ term         varchar2(50)  ,
+ opr          varchar2(8)   ,
+ tran_date    date          ,
+ memo         varchar2(30)  
+ );
+ALTER TABLE m_company
+        ADD (CONSTRAINT m_company_pk
+                PRIMARY KEY (com_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 1M NEXT 100K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+//2:客户表
+drop table m_cust;
+create table m_cust
+(cust_id    varchar2(8)  not null,     //pk
+ name       varchar2(20) ,
+ alias      varchar2(10) ,    //别名  用于客户登陆WEB用 new
+ passwd     varchar2(6)   not null,
+ sex        varchar2(2),
+ cert_no    varchar2(20) ,   //身份证号
+ stock_flag varchar2(1) , //Y/N
+ voice      varchar2(20) , //语音信箱
+ card_id    varchar2(10) , //储值卡号
+ tel_no     varchar2(15) ,
+ debit_type varchar2(1),  //I 即时付费  D 包月制
+ open_date  date,
+ status     varchar2(1) , //A/S
+ due_date   date ,    //when debit_type='D'
+ amount     number(7,2),  //when debit_type='I'
+ com_id     varchar2(5),
+memo        varchar2(30)
+) ;
+ALTER TABLE m_cust
+        ADD (CONSTRAINT m_cust_pk
+                PRIMARY KEY (cust_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 10M NEXT 5M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+//new table 
+create table m_cust_ser     //客户服务表
+(cust_id   varchar2(10)   not null,
+ ser_type  varchar2(3)    not null,   //服务类型，可用于记费和做程序处理
+ term_flag  varchar2(1),  // P/M/T
+ sms_port   varchar2(3) , //ZYD --中移动 ZLT--中联通
+ stn_id     varchar2(7),
+ user_no    varchar2(12),  //传呼号或手机号码
+ other_no   varchar2(20),
+ car_no     varchar2(15),   //车牌号等
+ status     varchar2(1)  ,  //A/S
+ due_date   date,
+ memo
+);
+
+ 
+//3:储值卡
+drop table m_card;
+create table m_card
+(card_id    varchar2(10)  not null,
+  password  varchar2(6)   not null,
+  status    varchar2(1),   //-A/E
+  amount    number(7,2),
+  due_date  date           //卡的有效期
+) tablespace index1
+storage (initial 10M next 5M minextents 1 maxextents 121 pctincrease 0);
+ALTER TABLE m_card
+        ADD (CONSTRAINT m_card_pk
+                PRIMARY KEY (card_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 10M NEXT 5M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+//4：交易 m_sertran
+drop table m_sertran;
+create table m_sertran
+(tran_id      varchar2(10)   not null ,
+cust_id       varchar2(10)  not null,
+tran_type   varchar2(2),      //01开户  02 交费 03 扣款
+card_id     varchar2(10),
+descript    varchar2(50),   //-交易描述
+opr     varchar2(8),       //USER（客户）/BMS（我司用户做的交易）
+tran_date  date
+) tablespace index1
+storage (initial 15M next 10M minextents 1 maxextents 121 pctincrease 0);
+ALTER TABLE m_sertran
+        ADD (CONSTRAINT m_sertran_pk
+                PRIMARY KEY (tran_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 10M NEXT 5M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+//sequence
+drop sequence m_custid_seq;
+ 
+CREATE SEQUENCE m_custid_seq
+    START WITH 10000000
+    MAXVALUE 19999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+
+drop sequence m_comid_seq;
+CREATE SEQUENCE m_comid_seq
+    START WITH 80000000
+    MAXVALUE 89999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+
+drop sequence m_tranid_seq;
+CREATE SEQUENCE m_tranid_seq
+    START WITH 1
+    MAXVALUE 9999999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+

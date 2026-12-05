@@ -1,0 +1,22 @@
+# 归档仓库：保留原始字节（含 GBK 编码与 CRLF/LF 混用），禁止 Git 自动换行转换
+* -text
+
+# 二进制资产
+*.pbl binary
+*.PBL binary
+*.pbd binary
+*.PBD binary
+*.exe binary
+*.EXE binary
+*.dll binary
+*.DLL binary
+*.ocx binary
+*.OCX binary
+*.o binary
+*.bmp binary
+*.BMP binary
+*.doc binary
+*.xls binary
+*.docx binary
+*.db binary
+*.dat binary

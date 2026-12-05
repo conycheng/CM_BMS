@@ -1,0 +1,3 @@
+nohup post post_a.ini 1>/dev/null &
+nohup post post_b.ini 1>/dev/null &
+nohup post post_c.ini 1>/dev/null &

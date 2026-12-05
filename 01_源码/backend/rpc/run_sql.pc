@@ -1,0 +1,125 @@
+/******************************************************** 
+run_sql.pc
+Function: used to run sql script instead of using
+          sqlplus __SET_AT_DEPLOY__ @ to run sql, 
+          this will hide userid and password 
+ Author : Jonson 
+ Created: Jan 15, 1999 
+ History:
+*********************************************************/  
+
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <sqlca.h>
+#include <fcntl.h>
+#include <termio.h>
+#include <termios.h>
+#include <time.h>
+#include <unistd.h>
+
+#define  F_CONN_STR    "__SET_AT_DEPLOY__"
+#define  S_CONN_USER   "bms/"
+
+/* Declare error handling function. */
+void sql_error();
+
+void str_cut(char *str, int s_len)
+{ int i;
+  for (i=s_len-1; i>=0; i--)
+   if (str[i] == ' ' || str[i] == '\0')
+      str[i] = '\0';
+   else
+      break;
+   return;
+}
+
+void write_log(char *command_str)
+{
+  int log_fd;
+  time_t clock;
+  struct tm *tptr;
+  char tmp[80];
+
+  time(&clock);
+  tptr = localtime(&clock);
+
+  if ((log_fd = open("run_sql.log", O_RDWR | O_CREAT, 0666))<0)
+  { printf("open Error Log File!\n");
+     exit(1);
+  }
+  lseek(log_fd, 0L, SEEK_END);
+  sprintf(tmp, "%02d-%02d %02d:%02d ",tptr->tm_mon+1,
+                  tptr->tm_mday, tptr->tm_hour, tptr->tm_min);
+  write(log_fd,tmp,strlen(tmp));
+  strcpy(tmp,command_str);
+  write(log_fd,tmp,strlen(tmp));
+  write(log_fd,"\n",1);
+  close(log_fd);
+}
+
+void main(int argc, char **argv)
+{
+  char ls_resptext[20];
+  char F_Conn_Str[40];
+  char S_Conn_Str[40];
+  char SqlFileName[40],msg[40];
+  char Exec_Command[500];
+
+  if (argc != 2) {
+     printf("Usage: run_sql <sql script> \n");
+     printf("Example: run_sql sp_test.sql \n");
+     exit(0);
+  };
+ 
+  strcpy(SqlFileName, argv[1]); 
+  strcpy(F_Conn_Str, F_CONN_STR);  
+  EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE error--\n");
+  EXEC SQL CONNECT __SET_AT_DEPLOY__;
+
+  /* get send connect string */
+
+  EXEC SQL EXECUTE
+    BEGIN
+      bms.sp_get_bms_password(:ls_resptext); 
+    END;
+  END-EXEC;
+  
+  strcpy(S_Conn_Str,S_CONN_USER);
+  strcat(S_Conn_Str,ls_resptext);
+  str_cut(S_Conn_Str,strlen(S_Conn_Str));
+
+  /* second connect to oracle use bms */
+  EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE error--\n");
+  EXEC SQL CONNECT __SET_AT_DEPLOY__;
+  
+  strcpy(Exec_Command,"nohup sqlplus ");
+  strcat(Exec_Command,S_Conn_Str);
+  strcat(Exec_Command," @");
+  strcat(Exec_Command, SqlFileName);
+  strcat(Exec_Command, " 1>/dev/null 2>/dev/null &");
+
+  write_log(Exec_Command);
+
+  system(Exec_Command);
+  EXEC SQL COMMIT WORK RELEASE;
+  exit(0);
+}
+
+void sql_error(msg)
+char *msg;
+{
+    char err_msg[128];
+    int buf_len, msg_len;
+
+    EXEC SQL WHENEVER SQLERROR CONTINUE;
+
+    printf("\n%s\n", msg);
+    buf_len = sizeof (err_msg);
+    sqlglm(err_msg, &buf_len, &msg_len);
+    printf("%.*s\n", msg_len, err_msg);
+
+    EXEC SQL ROLLBACK RELEASE;
+    exit(1);
+}
+

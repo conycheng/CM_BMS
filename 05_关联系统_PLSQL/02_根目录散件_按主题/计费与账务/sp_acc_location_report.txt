@@ -1,0 +1,90 @@
+--北京多种经营销售报表,某个营业点的
+--create by kevin 1998.05.13
+--last modify by kevin 1998.08.03
+
+CREATE OR REPLACE PROCEDURE sp_acc_location_report
+(v_site        IN  VARCHAR2,
+ v_b_date      IN  VARCHAR2,
+ v_e_date      IN  VARCHAR2,
+ v_flag        IN  VARCHAR2, 
+ v_err_code      OUT VARCHAR2,
+ v_err_desc      OUT VARCHAR2 )
+IS 
+  ls_acc_sto_id    VARCHAR2(10);
+  ls_model_code    VARCHAR2(15);
+  ls_model_desc    VARCHAR2(30);
+  ls_serial_no     VARCHAR2(25);
+  li_qty           NUMBER(5);
+  ld_out_price     NUMBER(7,2);
+  ld_in_price      NUMBER(7,2);
+  ld_loss_fee      NUMBER(7,2);
+  ld_all_fee       NUMBER(7,2);
+  ls_com_id        VARCHAR2(3);
+  ls_com_name      VARCHAR2(50);
+  ls_err_code      VARCHAR2(1);
+  ls_err_desc      VARCHAR2(100);
+  ls_tran_type     VARCHAR2(10);
+  ls_tran_id       VARCHAR2(2);
+
+  CURSOR C_ACC IS
+     Select acc_sto_id,s.model_code,serial_no,qty,out_price,a.pcom_id,s.sub_tran_type 
+     From sto_acc_tran s,acc_model a
+     Where s.model_code=a.model_code and flag='C' and sale_type=v_flag and location=v_site
+           and tran_date>=TO_DATE(v_b_date,'yyyy.mm.dd') and 
+               tran_date<=TO_DATE(v_e_date,'yyyy.mm.dd') and 
+            sub_tran_type in ('41','42','43','4B','4C'); 
+
+ 
+BEGIN
+    OPEN C_ACC;
+    LOOP
+       FETCH c_acc INTO ls_acc_sto_id,ls_model_code,ls_serial_no,li_qty,ld_out_price,ls_com_id,ls_tran_id;
+       EXIT WHEN c_acc%NOTFOUND;
+       ls_err_code :='1';
+       ls_err_desc :='select descript into ls_model_desc From model fail';
+       select descript into ls_model_desc From model where model_type='A' and model_code=ls_model_code;
+       ls_err_code :='1';
+       ls_err_desc :='select pcom_name into ls_com_name from product_com fail';
+       select pcom_name into ls_com_name from product_com where pcom_id=ls_com_id;
+       ls_err_code :='1';
+       ls_err_desc :='select disp_price into ld_in_price From acc_price fail';    
+       select disp_price into ld_in_price From acc_price where model_code=ls_model_code;
+       ls_err_code :='1';
+       ls_err_desc :='select amount into :ld_all_fee from acc_pay_tran_rela a,acc_pay p fail'||ls_acc_sto_id;    
+       select amount into ld_all_fee from acc_pay_tran_rela a,acc_pay p
+       where a.acc_pay_id=p.acc_pay_id and a.acc_sto_id=ls_acc_sto_id;
+       
+       ld_loss_fee :=ld_all_fee/li_qty - ld_in_price;
+       ls_err_code :='1';
+       if ls_tran_id='41' then
+          ls_tran_type :='售出';
+       elsif ls_tran_id='42' then
+          ls_tran_type :='丢货';
+       elsif ls_tran_id='43' then
+          ls_tran_type :='换出';
+       elsif ls_tran_id='4A' then
+          ls_tran_type :='领入';
+       elsif ls_tran_id='4B' then
+          ls_tran_type :='退入';
+       elsif ls_tran_id='4C' then
+          ls_tran_type :='换入';
+       end if;
+       ls_err_desc :='INSERT INTO acc_sale_report fail';    
+       INSERT INTO acc_sale_report(report_date,flag,descript,model_code,unit_price,
+                                   qty,sale_price,in_price,loss_price,pcom_name,tran_type,tran_site)
+       VALUES(v_b_date||'--'||v_e_date,v_flag,ls_model_desc,ls_model_code,
+              ld_out_price,li_qty,ld_all_fee,ld_in_price,ld_loss_fee,ls_com_name,ls_tran_type,v_site);
+    
+    END LOOP;
+    CLOSE C_ACC;
+    COMMIT;
+    ls_err_code :='0';
+    v_err_code :=ls_err_code;
+EXCEPTION
+      WHEN OTHERS THEN
+      ROLLBACK;
+      v_err_code :=ls_err_code;
+      v_err_desc :=ls_err_desc;
+   
+END;
+/

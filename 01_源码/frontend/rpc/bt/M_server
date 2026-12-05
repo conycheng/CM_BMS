@@ -1,0 +1,2 @@
+cc -o btserver btserver.c bt_svc.c bt_xdr.c
+echo btserver made!

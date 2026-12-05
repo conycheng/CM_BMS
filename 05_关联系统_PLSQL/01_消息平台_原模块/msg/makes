@@ -1,0 +1,8 @@
+#!/bin/sh
+for var in $@
+do
+		echo "Begin complier $var ....."
+		make -f $var
+		make clean -f $var
+		echo "Complier $var End....."
+done

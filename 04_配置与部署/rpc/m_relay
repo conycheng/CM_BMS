@@ -1,0 +1,2 @@
+cc -o btrelay btrelay.c bt_clnt.c bt_xdr.c
+echo btrelay made!

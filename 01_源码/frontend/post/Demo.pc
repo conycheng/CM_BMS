@@ -1,0 +1,83 @@
+/*
+ *  stat.pc 
+ *
+ */
+
+#include <stdio.h>
+#include <string.h>
+
+
+/* Define constants for VARCHAR lengths. */
+#define     UNAME_LEN      20
+#define     PWD_LEN        40
+
+/* Declare variables.  No declare section is
+   needed if MODE=ORACLE. */
+VARCHAR     username[UNAME_LEN];  /* VARCHAR is an Oracle-supplied struct */
+varchar     password[PWD_LEN];    /* varchar can be in lower case also. */
+
+
+
+/* Include the SQL Communications Area.
+   You can use #include or EXEC SQL INCLUDE. */
+#include <sqlca.h>
+
+
+/* Declare error handling function. */
+void sql_error();
+
+main()
+{
+
+
+  /* EXEC SQL DECLARE ld_sysdate DATE;*/
+    char temp_char[32];
+/* Connect to ORACLE--
+ * Copy the username into the VARCHAR.
+ */
+
+/* Set the length component of the VARCHAR. */
+    strncpy((char *) username.arr, "BMS", UNAME_LEN);
+    username.len = strlen((char *) username.arr);
+
+/* Copy the password. */
+    strncpy((char *) password.arr, "BMS", PWD_LEN);
+    password.len = strlen((char *) password.arr);
+
+/* Register sql_error() as the error handler. */
+    EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE error--\n");
+
+/* Connect to ORACLE.  Program will call sql_error()
+ * if an error occurs when connecting to the default database.
+ */
+    EXEC SQL CONNECT :username IDENTIFIED BY :password;
+
+    printf("\nConnected to ORACLE as user: %s\n", username.arr);
+
+  /* EXEC SQL select sysdate into ld_sysdate from dual;*/
+
+/* Disconnect from ORACLE. */
+    EXEC SQL COMMIT WORK RELEASE;
+    printf("\nDisconnect.\n");
+    exit(0);
+}
+
+
+void
+sql_error(msg)
+char *msg;
+{
+    char err_msg[128];
+    int buf_len, msg_len;
+
+    EXEC SQL WHENEVER SQLERROR CONTINUE;
+
+    printf("\n%s\n", msg);
+    buf_len = sizeof (err_msg);
+    sqlglm(err_msg, &buf_len, &msg_len);
+    printf("%.*s\n", msg_len, err_msg);
+
+    EXEC SQL ROLLBACK RELEASE;
+    exit(1);
+}
+

@@ -1,0 +1,5 @@
+var v_code varchar2(10);
+
+execute sp_msg_filter('测试信息过滤，包括法轮功都不让发。',:v_code);
+
+print v_code;

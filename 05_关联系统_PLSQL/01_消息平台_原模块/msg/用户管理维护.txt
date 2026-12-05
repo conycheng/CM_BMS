@@ -1,0 +1,71 @@
+(1) 安装java环境
+(2) 安装Tomcat的jsp环境
+(3) 在Tomcat中开发
+(4) 用户管理目录结构
+(5) 用户管理维护
+
+(1) 首先安装java环境，双击j2sdk1_3_0-win.exe即可， 比如安装在 C:\jdk1.3  , 然后要配置环境变量 windows2000桌面右键<我的电脑>, 属性/高级/环境变量  上下2中环境变量最好都设一样
+例：  JAVA_HOME   C:\JDK1.3
+      CLASSPATH   .;c:\jdk1.3\jre\lib\rt.jar;c:\jdk1.3\lib\tools.jar;c:\jdk1.3\lib\dt.jar
+
+classpath的第一个点一定要有
+
+在dos窗口中 用   java 回车  
+                 javac 回车
+                 java -version 回车
+验证java环境是否装好。
+
+(2) 安装Tomcat的jsp环境
+    将jakarta-tomcat-4.0.1.zip 解压， 如：c:\jakarta-tomcat-4.0 
+    
+    配置环境变量   CATALINA_HOME    c:\jakarta-tomcat-4.0
+
+
+在dos窗口进入 C:\jakarta-tomcat-4.0\bin 
+然后启动jsp server:  startup 回车
+    停止jsp server:  shutdown 回车  
+
+用ie浏览     http://localhost:8080/
+             http:// ip_address:8080/
+
+(3) 在Tomcat中开发
+自己的应用要放在 C:\jakarta-tomcat-4.0\webapps 下面，是一个目录结构，如:
+
+ C:\jakarta-tomcat-4.0\webapps\infoums
+
+ infoums下面除了jsp文件外一定有一个子目录WEB-INF,而WEB-INF下一定有配置文件web.xml
+
+  infoums |---- WEB-INF |----web.xml
+          |             |---- ...
+          |
+          |
+          |---- login.jsp
+          |---- a.jsp
+          |---- b.jsp
+          |---- ...
+
+
+用ie浏览     http://localhost:8080/infoums/login.jsp
+
+(4) 用户管理目录结构    
+    用户管理严格按照jsp应用的目录结构。
+    
+    C:\jakarta-tomcat-4.0\webapps\infoums\WEB-INF\classes 下面是辅助类，
+    ---------------------------------------------------------------------
+    C:\jakarta-tomcat-4.0\webapps\infoums\WEB-INF\classes\java
+    C:\jakarta-tomcat-4.0\webapps\infoums\WEB-INF\classes\jdbc
+    C:\jakarta-tomcat-4.0\webapps\infoums\WEB-INF\classes\oracle
+          这些是下载的oracle驱动
+    ----------------------------------------------------------------------
+    C:\jakarta-tomcat-4.0\webapps\infoums\WEB-INF\classes\test\infobean.java 连接数据库
+    C:\jakarta-tomcat-4.0\webapps\infoums\WEB-INF\classes\test\executeSP.java 调用存储过程
+    ----------------------------------------------------------------------
+    
+    所有jsp页面全部在C:\jakarta-tomcat-4.0\webapps\infoums 下面
+    C:\jakarta-tomcat-4.0\webapps\infoums\includefile 定义了菜单，在此文件中可以知道文件与菜单的对应关系。
+    C:\jakarta-tomcat-4.0\webapps\infoums\checkuser 01~ 03 这些文件是权限控制
+
+(5) 用户管理维护
+    将infoums拷入任何jsp server的用户应用目录即可。 在tomcat中是webapps目录,即：
+                   C:\jakarta-tomcat-4.0\webapps\infoums
+    最常出现的问题是数据库的连接问题。先查看数据库有没有起来，然后检查infobean.java文件，看ip是否更改。
