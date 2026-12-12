@@ -1,0 +1,1 @@
+regsvr32 prn1.ocx

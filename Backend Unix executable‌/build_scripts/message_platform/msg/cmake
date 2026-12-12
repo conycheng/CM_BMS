@@ -1,0 +1,3 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+proc SQLCHECK=FULL USERID=editor/wlyph INCLUDE=./ INCLUDE=$ORACLE_HOME/precomp/public INAME=com_server.pc 
+cc -I./ -I$ORACLE_HOME/precomp/public -L$ORACLE_HOME/lib -lclntsh -lpthread com_server.c -o com_server 

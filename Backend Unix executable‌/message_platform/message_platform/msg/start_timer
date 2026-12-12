@@ -1,0 +1,9 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+###################################
+#98.03.06 add by Jonson to ensure only one timer process exsit
+###################################
+#98.03.06 by Jonson
+ps -ef|grep timer | cut -b 10-15 > temp.out
+kill_job temp.out
+nohup timer 1>/dev/null 2>/dev/null &
+

@@ -1,0 +1,83 @@
+﻿category_en,category_zh,original_path,new_path,extension,confidence,evidence,created,creator,modifier,sha256,size
+bank_transaction,银行交易,bt/bt_xdr.o,bank_transaction/bt/bt_xdr.o,.o,中,文件名/路径：bt_xdr.o,,,,59d75f957022224d73eaaa1f0df41de78008999ba917b44334cdf6f0f24ba65f,1136
+bank_transaction,银行交易,bt/btrelay,bank_transaction/bt/btrelay,,中,文件名/路径：btrelay,,,,457b5d55d9541cfad3b7eed2cb53ea8cd60790eb67876f2e8eebb82589737354,24576
+bank_transaction,银行交易,bt/btrelay.o,bank_transaction/bt/btrelay.o,.o,中,文件名/路径：btrelay.o,,,,4ef12a536111e421cb228f9525c14fbd408713a09035e4d53ca7519a86ed384f,2824
+bank_transaction,银行交易,bt/btserver,bank_transaction/bt/btserver,,高,For asking transaction,,,,759da54d7b03b7e2d1b9e5f6b32d5f6baee3d5dbce9f1dfeb4a73cdd4c5f1d1a,24576
+bank_transaction,银行交易,bt/btserver.o,bank_transaction/bt/btserver.o,.o,高,For asking transaction,,,,c872138743d716db2e51f65056c0614051dc5187c2af2b3236b11f65e46fa37f,1336
+bank_transaction,银行交易,post/bt/bt_xdr.o,bank_transaction/post/bt/bt_xdr.o,.o,中,文件名/路径：bt_xdr.o,,,,59d75f957022224d73eaaa1f0df41de78008999ba917b44334cdf6f0f24ba65f,1136
+bank_transaction,银行交易,post/bt/btrelay,bank_transaction/post/bt/btrelay,,中,文件名/路径：btrelay,,,,457b5d55d9541cfad3b7eed2cb53ea8cd60790eb67876f2e8eebb82589737354,24576
+bank_transaction,银行交易,post/bt/btrelay.o,bank_transaction/post/bt/btrelay.o,.o,中,文件名/路径：btrelay.o,,,,4ef12a536111e421cb228f9525c14fbd408713a09035e4d53ca7519a86ed384f,2824
+bank_transaction,银行交易,post/bt/btserver,bank_transaction/post/bt/btserver,,高,For asking transaction,,,,759da54d7b03b7e2d1b9e5f6b32d5f6baee3d5dbce9f1dfeb4a73cdd4c5f1d1a,24576
+bank_transaction,银行交易,post/bt/btserver.o,bank_transaction/post/bt/btserver.o,.o,高,For asking transaction,,,,c872138743d716db2e51f65056c0614051dc5187c2af2b3236b11f65e46fa37f,1336
+bank_transaction,银行交易,rpc/bt/btrelay,bank_transaction/rpc/bt/btrelay,,中,文件名/路径：btrelay,,,,457b5d55d9541cfad3b7eed2cb53ea8cd60790eb67876f2e8eebb82589737354,24576
+bank_transaction,银行交易,rpc/bt/btrelay.o,bank_transaction/rpc/bt/btrelay.o,.o,中,文件名/路径：btrelay.o,,,,4ef12a536111e421cb228f9525c14fbd408713a09035e4d53ca7519a86ed384f,2824
+bank_transaction,银行交易,rpc/bt/btserver,bank_transaction/rpc/bt/btserver,,高,For asking transaction,,,,759da54d7b03b7e2d1b9e5f6b32d5f6baee3d5dbce9f1dfeb4a73cdd4c5f1d1a,24576
+bank_transaction,银行交易,rpc/bt/btserver.o,bank_transaction/rpc/bt/btserver.o,.o,高,For asking transaction,,,,c872138743d716db2e51f65056c0614051dc5187c2af2b3236b11f65e46fa37f,1336
+build_scripts,构建与启动脚本,bt/m_relay,build_scripts/bt/m_relay,,高,文件名/路径：m_relay,,,,db8c813c0f68c2f93a80b7b651e5cbfd99d12a68fb4c57d144185ff8973214ca,130
+build_scripts,构建与启动脚本,bt/m_server,build_scripts/bt/m_server,,高,文件名/路径：m_server,,,,b878ebc731c85a9f845262314de7e1bf64d674edabb1d1449da0b1cae71ff356,132
+build_scripts,构建与启动脚本,message_platform/msg/cmake,build_scripts/message_platform/msg/cmake,,高,文件名/路径：cmake,,,,c5a073f59062507d3d2c745ec391e3e8cedeb361add01ae30319c72b650f7649,282
+build_scripts,构建与启动脚本,message_platform/msg/makes,build_scripts/message_platform/msg/makes,,高,文件名/路径：makes,,,,a78b50804e471cc6b8898d00596e17763a6552fa79cecc2d8cfec9547c20e5f1,212
+build_scripts,构建与启动脚本,message_platform/msg/pcmake,build_scripts/message_platform/msg/pcmake,,高,文件名/路径：pcmake,,,,09fdc4e2c419ac3906848694364341b3f396c11bb642d24c88905ee3984b2eb2,268
+build_scripts,构建与启动脚本,plmake,build_scripts/plmake,,高,文件名/路径：plmake,,,,c72a775a88f2f562d48ebc56724a12ad444cfc91122c3be73429a0067cbc7940,189
+build_scripts,构建与启动脚本,post/bt/m_relay,build_scripts/post/bt/m_relay,,高,文件名/路径：m_relay,,,,db8c813c0f68c2f93a80b7b651e5cbfd99d12a68fb4c57d144185ff8973214ca,130
+build_scripts,构建与启动脚本,post/bt/m_server,build_scripts/post/bt/m_server,,高,文件名/路径：m_server,,,,b878ebc731c85a9f845262314de7e1bf64d674edabb1d1449da0b1cae71ff356,132
+build_scripts,构建与启动脚本,post/plmake,build_scripts/post/plmake,,高,文件名/路径：plmake,,,,c72a775a88f2f562d48ebc56724a12ad444cfc91122c3be73429a0067cbc7940,189
+build_scripts,构建与启动脚本,post/post_str,build_scripts/post/post_str,,中,文件名/路径：post_str,,,,9a5f484f9a0f4c4c5066cc0b89a491188d0604c965dc7b3586befd2c8cba9fa3,176
+build_scripts,构建与启动脚本,post/proc.mk,build_scripts/post/proc.mk,.mk,高,"$Header: proc.mk.pp 1.16 94/09/30 13:36:54 hkurup Osd<unix> $ proc.mk.pp；proc.mk - Command file for ""make"" to compile and load Pro*C 2.0 programs.",,,,0dd12796748b62d13903dca7b14cc62cc674ac7711db6d9f220a4e0bdd29af70,7220
+build_scripts,构建与启动脚本,post_str,build_scripts/post_str,,高,文件名/路径：post_str,,,,9a5f484f9a0f4c4c5066cc0b89a491188d0604c965dc7b3586befd2c8cba9fa3,176
+build_scripts,构建与启动脚本,proc.mk,build_scripts/proc.mk,.mk,高,"$Header: proc.mk.pp 1.16 94/09/30 13:36:54 hkurup Osd<unix> $ proc.mk.pp；proc.mk - Command file for ""make"" to compile and load Pro*C 2.0 programs.",,,,0dd12796748b62d13903dca7b14cc62cc674ac7711db6d9f220a4e0bdd29af70,7220
+database_access,数据库访问,back_proc.o,database_access/back_proc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,1db5ca0c74db1cb0fc0bada82c8042eb0c163d53061d231454056600459e3f71,20672
+database_access,数据库访问,bt/bt_svc.o,database_access/bt/bt_svc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,6edfe5814353a358082ba0abd53bc671e7e252f7c98ee54475452930213f8b69,5136
+database_access,数据库访问,bt_server.o,database_access/bt_server.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,8a50c00852bc5ff54be71e165d3817250bcf70beaff175e7c679db4f38296936,22872
+database_access,数据库访问,bt_svc.o,database_access/bt_svc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,77c65f0d7efe1e9a8bbd5aa2ef2746c0e69fd53541da6d45a04877aa298b380c,22376
+database_access,数据库访问,post.new,database_access/post.new,.new,中,"SQL_CRSR；The program connects to ORACLE, declares and opens a cursor,",,,,a55f929da6a2350acb415e93ded6b976d8a62e093846fe77ccb452d2cbdbba12,25226
+database_access,数据库访问,post/back_proc.o,database_access/post/back_proc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,1db5ca0c74db1cb0fc0bada82c8042eb0c163d53061d231454056600459e3f71,20672
+database_access,数据库访问,post/bt/bt_svc.o,database_access/post/bt/bt_svc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,6edfe5814353a358082ba0abd53bc671e7e252f7c98ee54475452930213f8b69,5136
+database_access,数据库访问,post/bt_server.o,database_access/post/bt_server.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,8a50c00852bc5ff54be71e165d3817250bcf70beaff175e7c679db4f38296936,22872
+database_access,数据库访问,post/bt_svc.o,database_access/post/bt_svc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,77c65f0d7efe1e9a8bbd5aa2ef2746c0e69fd53541da6d45a04877aa298b380c,22376
+database_access,数据库访问,post/post,database_access/post/post,,中,"SQL_CRSR；The program connects to ORACLE, declares and opens a cursor,",,,,673319c5649a7db39487f7d42fad58acb6e0c0dc9a45c6c95b57e37d9d78cde2,4014080
+database_access,数据库访问,post/post.new,database_access/post/post.new,.new,中,"SQL_CRSR；The program connects to ORACLE, declares and opens a cursor,",,,,a55f929da6a2350acb415e93ded6b976d8a62e093846fe77ccb452d2cbdbba12,25226
+database_access,数据库访问,post/post_mupp,database_access/post/post_mupp,,中,"SQL_CRSR；The program connects to ORACLE, declares and opens a cursor,",,,,71805a2b2e9d8411514b4a634a3969dcfbc1fa2d56eccbd75523bf00230df07b,4153344
+database_access,数据库访问,post/post_mupp.o,database_access/post/post_mupp.o,.o,中,"SQL_CRSR；The program connects to ORACLE, declares and opens a cursor,",,,,69606b6c7745e6557635fd2c46550126d61b54a5fe121072bc4bda6546116391,103152
+database_access,数据库访问,post/run_sql.o,database_access/post/run_sql.o,.o,高,SQL_CRSR；run_sql.pc,,Jonson,,5b0492db4847bde65eeae1d7cac163afdb70d1eedaf79d9dc7a72abbd07f01c6,9040
+database_access,数据库访问,post/server.o,database_access/post/server.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,2c0f4fedfae27d3e25656b6b92dfd22742c40437f2baaaf81b8bf04329414918,24128
+database_access,数据库访问,rpc/back_proc.o,database_access/rpc/back_proc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,1db5ca0c74db1cb0fc0bada82c8042eb0c163d53061d231454056600459e3f71,20672
+database_access,数据库访问,rpc/bt/bt_svc.o,database_access/rpc/bt/bt_svc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,6edfe5814353a358082ba0abd53bc671e7e252f7c98ee54475452930213f8b69,5136
+database_access,数据库访问,rpc/bt_server.o,database_access/rpc/bt_server.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,8a50c00852bc5ff54be71e165d3817250bcf70beaff175e7c679db4f38296936,22872
+database_access,数据库访问,rpc/bt_svc.o,database_access/rpc/bt_svc.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,77c65f0d7efe1e9a8bbd5aa2ef2746c0e69fd53541da6d45a04877aa298b380c,22376
+database_access,数据库访问,rpc/run_sql.o,database_access/rpc/run_sql.o,.o,高,SQL_CRSR；run_sql.pc,,Jonson,,5b0492db4847bde65eeae1d7cac163afdb70d1eedaf79d9dc7a72abbd07f01c6,9040
+database_access,数据库访问,rpc/server.o,database_access/rpc/server.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,2c0f4fedfae27d3e25656b6b92dfd22742c40437f2baaaf81b8bf04329414918,24128
+database_access,数据库访问,run_sql.o,database_access/run_sql.o,.o,高,SQL_CRSR；run_sql.pc,,Jonson,,5b0492db4847bde65eeae1d7cac163afdb70d1eedaf79d9dc7a72abbd07f01c6,9040
+database_access,数据库访问,server.o,database_access/server.o,.o,高,"SQL_CRSR；EXEC SQL WHENEVER SQLERROR DO sql_error(""ORACLE error--"");",,,,2c0f4fedfae27d3e25656b6b92dfd22742c40437f2baaaf81b8bf04329414918,24128
+message_platform,消息平台,message_platform/ecomm/rel_net_pagenum,message_platform/message_platform/ecomm/rel_net_pagenum,,高,文件名/路径：rel_net_pagenum,,,,872616fca8dabd7c7537846ef65a34dc5cb27be39803e834cb1b0ad94a85282e,4096000
+message_platform,消息平台,message_platform/ips/webpaging,message_platform/message_platform/ips/webpaging,,高,g difficulty. <!-- Written by George xu. --> <p> </p> null stnid  pageno pagertype title msg passwd ,,George xu. --,,4586ac4878abc014ffe7c71e986bd538eba6d0ecb5e0c5b174623f8419fe2775,55331
+message_platform,消息平台,message_platform/msg/com_server,message_platform/message_platform/msg/com_server,,中,文件名/路径：com_server,,,,553dbdf8726f485a0696124d73e647604d148e203a570fe6ee2706b8113b5537,73797
+message_platform,消息平台,message_platform/msg/com_server.sh,message_platform/message_platform/msg/com_server.sh,.sh,中,文件名/路径：com_server.sh,,,,57972da1b50061eeb5a18e1db1a25ca388025094b4f5c7a090b240638d35f6c3,155
+message_platform,消息平台,message_platform/msg/msgtolog.sh,message_platform/message_platform/msg/msgtolog.sh,.sh,高,文件名/路径：msgtolog.sh,,,,75c491dfaf5d5bf6e173eaa55d8623ec8aa7452b087d3437f9a08c61f7ba3aae,430
+message_platform,消息平台,message_platform/msg/serial,message_platform/message_platform/msg/serial,,高,文件名/路径：serial,,,,7e3f0b47d8295da7fba884536a9bb4ce6810c1290945c85ea312efca13e144e6,73796
+message_platform,消息平台,message_platform/msg/start_timer,message_platform/message_platform/msg/start_timer,,中,文件名/路径：start_timer,,,,74b195577f88ada4866ff5ac86d4847350386ae61fdfbd48606052c0eacddc32,333
+message_platform,消息平台,message_platform/relay/relay_new,message_platform/message_platform/relay/relay_new,,高,文件名/路径：relay_new,,,,6c7677e7f84b6882069b26a7366a345e0db3ca7d34a0bbcccf4694d95dd9dae2,26280
+message_platform,消息平台,message_platform/vms/vantive_trans,message_platform/message_platform/vms/vantive_trans,,高,文件名/路径：vantive_trans,,,,4c4f5eccb476540895dd70f63b8a0aeccbfe95bcbeaf931f3a7e9652759579d5,3899392
+paging_delivery,寻呼投递,post.pc.new,paging_delivery/post.pc.new,.new,高,文件名/路径：post.pc.new,,,,59bed6037c8b348fd00e2bbc52a514469879b5172653c14e0fd327dd9f9ead37,19269
+paging_delivery,寻呼投递,post/clnt.o,paging_delivery/post/clnt.o,.o,高,文件名/路径：clnt.o,,,,db6ed5f55fd2f71ea3c6132bfb0b7790556709a797cac5ea1b15dc3c69a6e3f9,2648
+paging_delivery,寻呼投递,post/core,paging_delivery/post/core,,高,文件名/路径：core,,,,96aab7e9f37561ec4ec2a0a4d6934fa3240a3d9116426e6237358bd6119ea9d3,860160
+paging_delivery,寻呼投递,post/pcctmp.cud,paging_delivery/post/pcctmp.cud,.cud,高,文件名/路径：pcctmp.cud,,,,abb97c4b7a579a53c1d91fc8e4933c800a5b44962f726c2030e03bb21337afd4,382
+paging_delivery,寻呼投递,post/post.pc.new,paging_delivery/post/post.pc.new,.new,高,文件名/路径：post.pc.new,,,,59bed6037c8b348fd00e2bbc52a514469879b5172653c14e0fd327dd9f9ead37,19269
+paging_delivery,寻呼投递,post/post_ctc,paging_delivery/post/post_ctc,,中,fetches the data that is BMS-application sending to paging system.；Then send the data to the Stratus Paging system according async_hook,,,,af4707589fb220f10ce94905591d01a427fc01c42f7a2ecbe3f78ac41278e9aa,4022272
+paging_delivery,寻呼投递,post/post_q,paging_delivery/post/post_q,,高,文件名/路径：post_q,,,,82b0a7106cfc2779d04aa45d60858cfe8bce695b1f682aee920bff43291c0c87,131072
+paging_delivery,寻呼投递,post/que_rpc,paging_delivery/post/que_rpc,,高,文件名/路径：que_rpc,,,,640d6a5d247f7eeed053df47812ca873ef65a279e9f2751716367b77f6d5289a,114688
+paging_delivery,寻呼投递,post/server.pc.0223,paging_delivery/post/server.pc.0223,.0223,高,文件名/路径：server.pc.0223,,,,ed33595d4a9d5a15f4949fabf816c23481e789aae29291c3dce4b4052a608323,8429
+paging_delivery,寻呼投递,post/server.pc.0807,paging_delivery/post/server.pc.0807,.0807,高,文件名/路径：server.pc.0807,,,,ae1e51f8230835c693afefbba91b8f65ec3428400cb640727ab70096475c58b6,7872
+paging_delivery,寻呼投递,post_q,paging_delivery/post_q,,高,文件名/路径：post_q,,,,82b0a7106cfc2779d04aa45d60858cfe8bce695b1f682aee920bff43291c0c87,131072
+queue_processing,队列处理,que_rpc,queue_processing/que_rpc,,中,文件名/路径：que_rpc,,,,640d6a5d247f7eeed053df47812ca873ef65a279e9f2751716367b77f6d5289a,114688
+rpc_interfaces,RPC 接口,bt/bt_clnt.o,rpc_interfaces/bt/bt_clnt.o,.o,中,Default timeout can be changed using clnt_control(),,,,e5fa10b873e55f28a65e2e32203d466c7d7046dd7222cc868a9f315ee4187474,1608
+rpc_interfaces,RPC 接口,data_clnt.o,rpc_interfaces/data_clnt.o,.o,高,Default timeout can be changed using clnt_control(),,,,67ca1c09e44977b305821b1afc5f62142285947a8022a541462aed469f7c55ca,4664
+rpc_interfaces,RPC 接口,post/bt/bt_clnt.o,rpc_interfaces/post/bt/bt_clnt.o,.o,中,Default timeout can be changed using clnt_control(),,,,e5fa10b873e55f28a65e2e32203d466c7d7046dd7222cc868a9f315ee4187474,1608
+rpc_interfaces,RPC 接口,post/data_clnt.o,rpc_interfaces/post/data_clnt.o,.o,高,Default timeout can be changed using clnt_control(),,,,67ca1c09e44977b305821b1afc5f62142285947a8022a541462aed469f7c55ca,4664
+rpc_interfaces,RPC 接口,rpc/bt/bt_clnt.o,rpc_interfaces/rpc/bt/bt_clnt.o,.o,高,Default timeout can be changed using clnt_control(),,,,e5fa10b873e55f28a65e2e32203d466c7d7046dd7222cc868a9f315ee4187474,1608
+rpc_interfaces,RPC 接口,rpc/bt/bt_xdr.o,rpc_interfaces/rpc/bt/bt_xdr.o,.o,中,文件名/路径：bt_xdr.o,,,,59d75f957022224d73eaaa1f0df41de78008999ba917b44334cdf6f0f24ba65f,1136
+rpc_interfaces,RPC 接口,rpc/clnt.o,rpc_interfaces/rpc/clnt.o,.o,高,文件名/路径：clnt.o,,,,db6ed5f55fd2f71ea3c6132bfb0b7790556709a797cac5ea1b15dc3c69a6e3f9,2648
+utilities,工具与通用,clnt.o,utilities/clnt.o,.o,低,文件名/路径：clnt.o,,,,db6ed5f55fd2f71ea3c6132bfb0b7790556709a797cac5ea1b15dc3c69a6e3f9,2648
+utilities,工具与通用,pcctmp.cud,utilities/pcctmp.cud,.cud,低,文件名/路径：pcctmp.cud,,,,abb97c4b7a579a53c1d91fc8e4933c800a5b44962f726c2030e03bb21337afd4,382
+utilities,工具与通用,server.pc.0223,utilities/server.pc.0223,.0223,低,文件名/路径：server.pc.0223,,,,ed33595d4a9d5a15f4949fabf816c23481e789aae29291c3dce4b4052a608323,8429
+utilities,工具与通用,server.pc.0807,utilities/server.pc.0807,.0807,低,文件名/路径：server.pc.0807,,,,ae1e51f8230835c693afefbba91b8f65ec3428400cb640727ab70096475c58b6,7872

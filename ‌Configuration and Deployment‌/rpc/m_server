@@ -1,0 +1,3 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+cc -o btserver btserver.c bt_svc.c bt_xdr.c
+echo btserver made!

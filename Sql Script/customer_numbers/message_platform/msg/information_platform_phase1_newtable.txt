@@ -1,0 +1,1255 @@
+*(2).服务类别表。*/
+DROP TABLE m_sertype CASCADE CONSTRAINTS;
+CREATE TABLE m_sertype  --new
+(
+    ser_type    VARCHAR2(6)    not null,
+    descript        VARCHAR2(50)  not null,
+    serviceid       varchar2(10),
+    msg_flag    VARCHAR2(1),
+    pay_type	varchar2(1),  //D--包月 I--按条记费
+    prepay_price number(7,2),    //按条记费费率或包月时》优惠条数时的费率
+    sin_price             NUMBER(7,2),  //包月费用
+    free_num			number(3),   //优惠条数
+    call_msg        varchar2(100),
+    sendtime		date,
+    com_id		varchar2(10),
+    table_name        VARCHAR(40),
+    fee_type		varchar2(3)     //BMS的费用类型
+);
+ALTER TABLE m_sertype
+        ADD (CONSTRAINT m_sertype_pk
+                PRIMARY KEY (ser_type));
+/*
+TABLESPACE cmis
+STORAGE (INITIAL 50K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0);
+
+ALTER TABLE m_sertype ADD( CONSTRAINT m_sertype_pk PRIMARY KEY (ser_type) USING INDEX TABLESPACE index1
+            STORAGE (INITIAL 50K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0) )
+           MODIFY ( descript NOT NULL);
+*/
+/*
+说明:
+    (1).pay_type为付费类别代码
+    (2).descript为类别名称
+    (3).prepay_price 是以次为单位的费率或包月时》优惠条数的费率
+    (4).msg_flag服务标识,是否可用于征定和点播 Y-可以 N-不可以
+    (5).sin_price是服务单价 以月为单位
+        (6).call_msg是申请该服务时的出柯语,告诉用户已开通该服务
+        (7).table_name是该服务对应的表名
+        （8）.sendtime 该信息的发送时间
+*/
+
+/*(6).用户级别表*/
+DROP TABLE m_level CASCADE CONSTRAINTS;
+CREATE TABLE m_level
+(
+    user_level    VARCHAR2(2) ,
+    descript    VARCHAR2(50)
+)
+TABLESPACE cmis
+STORAGE (INITIAL 500K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0);
+ALTER TABLE m_level ADD (CONSTRAINT m_level_user_level_pk PRIMARY KEY(user_level)
+                USING INDEX TABLESPACE index1
+                STORAGE (INITIAL 500K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0))
+            MODIFY ( descript NOT NULL);
+/*
+说明:
+    (1).user_level为用户的组别
+    (2).descript为描述
+    本记录已经定下来
+*/
+--本记录已经定下来
+INSERT INTO m_level(user_level,descript) VALUES('01','系统管理员级');
+
+/*(8).用户表*/
+DROP TABLE m_user CASCADE CONSTRAINTS;
+CREATE TABLE m_user
+(
+    user_id     VARCHAR2(8),
+    name        VARCHAR2(20),
+    passwd         VARCHAR2(8),
+    status         VARCHAR2(1),
+    user_level     VARCHAR2(2),
+        city_id         VARCHAR2(7),
+    user_group    VARCHAR2(1)
+)
+TABLESPACE cmis
+STORAGE (INITIAL 500K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0);
+ALTER TABLE m_user MODIFY(user_group NOT NULL);
+ALTER TABLE m_user ADD (CONSTRAINT  m_user_id_pk PRIMARY KEY(user_id)
+                USING INDEX TABLESPACE index1
+                STORAGE (INITIAL 500K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0) ,
+                  CONSTRAINT m_user_user_level_fk FOREIGN KEY(user_level) REFERENCES m_level(user_level),
+                  CONSTRAINT m_user_user_group_fk FOREIGN KEY(user_group) REFERENCES m_group(user_group))
+                     MODIFY( passwd DEFAULT '888888' NOT NULL , status NOT NULL );
+/*
+说明:
+    (1).user_id 为用户登陆的英文名称.
+    (2).name 为用户的中文名称
+    (3).passwd为用户的密码,确省为'888888'
+    (4).status为用户状态,'A'表示正常,'s'表示停止
+    (5).user_level为用户组级别,暂定'01'为系统管理组
+    (6)user_group为用户类级别,暂定'5'为系统管理员级,'2'为编辑员级
+    (5).初始用户名称为'syb','系统管理员','syb'
+初始数据
+*/
+--本记录已经定下来
+INSERT INTO m_user(user_id,name,passwd,status,user_level,user_group)
+     VALUES('syb','系统管理员','syb','A','01','5');
+
+/*(9).地区编码表*/
+DROP TABLE m_area CASCADE CONSTRAINTS;
+CREATE TABLE m_area
+(
+    area_id        VARCHAR2(4),
+    descript        VARCHAR2(50)
+)
+ TABLESPACE cmis
+STORAGE (INITIAL 500K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0);
+ALTER TABLE m_area ADD (CONSTRAINT m_area_pk PRIMARY KEY(area_id)
+                USING INDEX TABLESPACE index1
+                STORAGE (INITIAL 500K NEXT 50K  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0))
+                  MODIFY(descript NOT NULL);
+
+/*
+m_city
+*/
+drop table m_city;
+  create table m_city
+  (city_id    varchar2(7) not null,
+   sort_id    varchar2(4),    --用于排序
+   descript   varchar2(30)
+   ) tablespace cmis
+storage (initial 500K next 10K minextents 1 maxextents 121 pctincrease 0);
+
+/*
+m_callmsg
+*/
+drop table m_callmsg;
+ create table m_callmsg        --kevin modify 01/4/29点播
+   ( call_id      varchar2(10)  not null,   --sequence pk by m_call_id
+     com_id      varchar2(8) ,
+     passwd      varchar2(6) ,    --add kevin 01.7.1
+     call_type    varchar2(1)   not null,     --B bms出柯 S socket 通过网关出柯
+     term_flag   varchar2(1)   not null,     -- P Pager    M mobile
+     stn_id    varchar2(7),
+     user_no   varchar2(11) ,  --当stn_id=null时为手机号或当termflag='M'时为手机号
+     msg_type  varchar2(6),  --做以后统计或记费用
+     content    varchar2(200),  --发送内容
+     due_flag   varchar2(1),  --N 未处理  Y--成功处理   E--出错
+     pay_flag   varchar2(1),  --N 不付费   Y--需付费
+     due_date   date,
+     memo      varchar2(50)  )  tablespace cmis
+storage (initial 5M next 100K minextents 1 maxextents 121 pctincrease 0);
+ALTER TABLE m_callmsg
+        ADD (CONSTRAINT m_callmsg_pk
+                PRIMARY KEY (call_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 2M NEXT 500K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+/*
+m_cust   客户资料表  modify kevin 01/12/06
+*/
+
+drop table m_cust;
+create table m_cust
+(cust_id    varchar2(8)  not null,     --pk
+ name       varchar2(20) ,
+ alias      varchar2(11)  not null,    --别名  用于客户登陆WEB用 new
+ passwd     varchar2(6)   not null,
+ sex        varchar2(2),
+ cert_no    varchar2(20) ,   --身份证号
+ voice      varchar2(20) , --//语音信箱
+ card_id    varchar2(10) , --//储值卡号
+ tel_no     varchar2(15) , --联系电话
+ ser_type_list varchar2(100),  --服务列表
+ open_date  date,
+ status     varchar2(1) , --//A/S
+ due_date   date ,    --//保留用
+ amount     number(7,2),  --//
+ com_id     varchar2(8),
+ city_id    varchar2(7),   --所属地区 如东莞,深圳 m_city table
+memo        varchar2(30)
+) ;
+ALTER TABLE m_cust
+        ADD (CONSTRAINT m_cust_pk
+                PRIMARY KEY (cust_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 10M NEXT 5M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+--new table
+create table m_football_info     --客户服务表(足球通)
+(cust_id   varchar2(10)   not null,
+ ser_type  varchar2(3)    not null,   --//服务类型，可用于记费和做程序处理 m_sertype
+ debit_type varchar2(1)   not null,   --付费类型  I（以次记费）D（以月记费）
+ term_flag  varchar2(1),  --// P/M/U  U--联通
+ stn_id     varchar2(7),
+ user_no    varchar2(12),  --//传呼号或手机号码
+ langauage  varchar2(1) ,  --语言选择 C(国语) G(粤语)
+ status     varchar2(1)  ,  --A/S
+ due_date   date,
+ memo       varchar2(40)
+);
+
+ALTER TABLE m_football_info
+        ADD (CONSTRAINT m_footballinfo_pk
+                PRIMARY KEY (cust_id,ser_type));
+
+create table m_info_send      --足球通发送信息表
+(ser_type    varchar2(3)   not null,
+ language    varchar2(1)   not null,
+ content     varchar2(150)
+ );
+
+ create table m_info_service     --普通发信息服务
+(cust_id   varchar2(10)   not null,
+ ser_type  varchar2(3)    not null,   --//服务类型，可用于记费和做程序处理 m_sertype
+ debit_type varchar2(1)   not null,   --付费类型  I（以次记费）D（以月记费）
+ status     varchar2(1)  ,  --A/S
+ due_date   date,
+ memo       varchar2(40)
+);
+ALTER TABLE m_info_service
+        ADD (CONSTRAINT m_infoservice_pk
+                PRIMARY KEY (cust_id,ser_type));
+/*
+交易 m_sertran
+*/
+drop table m_sertran;
+create table m_sertran
+(tran_id      varchar2(10)   not null ,
+cust_id       varchar2(10)  not null,
+tran_type   varchar2(2),      --01开户  02 交费 03 扣款 04 修改资料
+descript    varchar2(50),   ---交易描述修改内容
+user_id     varchar2(8),       --USER（客户）/BMS（我司用户做的交易）
+card_id    varchar2(10),
+tran_date  date,
+memo   varchar2(20)
+) tablespace cmis
+storage (initial 5M next 10M minextents 1 maxextents 121 pctincrease 0);
+ALTER TABLE m_sertran
+        ADD (CONSTRAINT m_sertran_pk
+                PRIMARY KEY (tran_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 2M NEXT 5M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+
+
+
+m_custid_seq
+*/
+Drop sequence m_custid_seq;
+CREATE SEQUENCE m_custid_seq
+    START WITH 10000000
+    MAXVALUE 99999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+
+/*
+
+/*
+m_msglog   log文件
+*/
+ drop table m_msglog;
+   create table m_msglog            --log 文件
+  (call_id    varchar2(10),
+   stn_id      varchar2(7),
+   user_no    varchar2(11),
+   msg_type   varchar2(6),
+   sys_id      varchar2(1),
+   content     varchar2(2000),
+   due_date    date,    ----信息发布时间
+   due_flag    varchar2(1),  //Y-成功  N--失败
+   com_id      varchar2(10),
+   memo       varchar2(50)) tablespace cmis
+storage (initial 50M next 10M minextents 1 maxextents 121 pctincrease 0);
+ALTER TABLE m_msglog
+        ADD (CONSTRAINT m_msglog_pk
+                PRIMARY KEY (call_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 10M NEXT 5M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+/* modify kevin 01/12/06 */
+drop table m_company;
+create table m_company
+(com_id      varchar2(8)   not null,
+ name        varchar2(50)  not null,
+ alias       varchar2(11)  ,      --//别名 可用于以后WEB供用户登陆用 new
+ passwd      varchar2(6)   not null,
+ status      varchar2(1)    ,  --//A-正常 S--暂停
+ debit_type  varchar2(1)    ,  --//D--月结用户 I--即时付费用户
+ service_type varchar2(10)  ,  --//特殊处理标志  new  如透传等
+ cust_type    varchar2(1)   ,  --kevin+03/4/3 用户类型 m_datadict R--润迅直接用户 Z-直销员 D-代理人 U-代理人直接用户
+ address     varchar2(50)   ,
+ tel_no      varchar2(15)   ,
+ fax_no      varchar2(15)   ,
+ com_gsmno   varchar2(11)   , --联系人手机号码kevin+03/04/01
+ email_add   varchar2(50)   ,
+ commucator   varchar2(20)    ,
+ bank_account  varchar2(20) ,
+ deposit      number        ,  --kevin+03/3/25 押金
+ fee_plan     varchar2(2)   ,  --kevin+03/3/25 记费规则 m_feeplan
+ install_fee  number        ,
+ port_fee     number        ,
+ info_fee     number        ,
+ amount       number        ,
+ productor    varchar2(50)  ,
+ start_date   date          ,
+ end_date     date          ,
+ term         varchar2(50)  ,
+ agent_id     varchar2(6)   , --kevin+03/3/25 代理人
+ manager      varchar2(20)  , --kevin+03/4/1 帐号管理人
+ mgr_gsmno    varchar2(11)  , --kevin+03/4/1 管理人员手机号码
+ priority     varchar2(1)   ,  --优先级 kevin+ 03/3/29
+ opr          varchar2(8)   ,
+ tran_date    date          ,
+ city_id      varchar2(7)   ,   --发展客户的地点 m_city
+ com_gsmno    varchar2(11) ,
+ memo         varchar2(30)
+ );
+ALTER TABLE m_company
+        ADD (CONSTRAINT m_company_pk
+                PRIMARY KEY (com_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 1M NEXT 100K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+/*     new table kevin+ 2001.12.13    */
+
+create table m_order_pffw
+(gsm_no       varchar2(11) not null,
+ type         varchar2(3)  not null,  --DXL 短信量
+ com_id       varchar2(8)  not null,
+ tran_date    date
+ );
+ALTER TABLE m_order_pffw
+        ADD (CONSTRAINT m_order_pffw_pk
+                PRIMARY KEY (gsm_no,type) USING INDEX TABLESPACE index1
+                      );
+
+drop table m_cminfo;
+create table m_cminfo      //润讯内部公告等信息到手机服务
+(cust_id    varchar2(8)    not null,
+ ser_type  varchar2(3)    not null,   ////服务类型，可用于记费和做程序处理 m_sertype
+ debit_type varchar2(1)   not null,   //付费类型  I（以次记费）D（以月记费）
+ term_flag  varchar2(1),  //// P/M/U  U//联通
+ stn_id     varchar2(7),
+ user_no    varchar2(12),  ////传呼号或手机号码
+ unit_code  varchar2(2),  //公司单位
+ item_id    varchar2(2),  //信息类型
+ ulevel_id  varchar2(10), //享受信息级别 留用
+ send_starttime varchar2(6),  //发送开始时间 如9:30  18:10
+ send_endtime   varchar2(6),  //发送结束时间 kevin add 2002.1.14
+ status     varchar2(1)  ,  //A/S
+ due_date   date,
+ memo       varchar2(40)
+);
+ALTER TABLE m_cminfo
+        ADD (CONSTRAINT m_cminfo_pk
+                PRIMARY KEY (cust_id ,ser_type,unit_code));
+
+                 /*  USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 2M NEXT 500K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0)); */
+drop table m_cmunit_item;
+create table m_cmunit_item
+(unit_code    varchar2(2)  not null,   //单位代码
+ item_id      varchar2(2)  not null,   //信息类型
+ belong_id    varchar2(1)  ,           //单位隶属于哪个公司
+ descript     varchar2(40) ,           //描述
+ sort         varchar2(2)              //排序
+ );
+ALTER TABLE m_cmunit_item
+        ADD (CONSTRAINT m_cmunititem_pk
+                PRIMARY KEY (unit_code,item_id));
+
+drop table m_cmbelong;
+create table m_cmbelong
+(belong_id    varchar2(1)    not null,         //公司代码
+ descript     varchar2(40) ,           //公司名称
+ sort         varchar2(2)              //排序
+ );
+ALTER TABLE m_cmbelong
+        ADD (CONSTRAINT m_cmbelong_pk
+                PRIMARY KEY (belong_id));
+insert into m_cmbelong values('A','润迅集团','10');
+insert into m_cmbelong values('B','信息通信','11');
+insert into m_cmbelong values('C','电话商务','12');
+insert into m_cmbelong values('D','润迅概念','13');
+insert into m_cmbelong values('E','信息技术','14');
+insert into m_cmbelong values('F','润迅网通','15');
+commit;
+
+
+
+drop table m_mailinfo;
+create table m_mailinfo      //润讯内部邮件信息到手机服务
+(cust_id    varchar2(8)    not null,
+ ser_type  varchar2(3)    not null,   ////服务类型，可用于记费和做程序处理 m_sertype
+ debit_type varchar2(1)   not null,   //付费类型  I（以次记费）D（以月记费）
+ term_flag  varchar2(1),  //// P/M/U  U//联通
+ stn_id     varchar2(7),
+ user_no    varchar2(12),  ////传呼号或手机号码
+ email_name  varchar2(40),  //邮箱名 hong.kaicheng
+ email_passwd    varchar2(8),  //邮箱密码
+ email_item_no  varchar2(10), //分类  留用
+ send_starttime varchar2(6),  //发送开始时间 如9:30  18:10
+ send_endtime   varchar2(6),  //发送结束时间    kevin add 2002.1.14
+ allow_mailaddr varchar2(500), //允许提醒的邮件帐号,分号分割 如hong.kaicheng;su.mengping
+ status     varchar2(1)  ,  //A/S
+ due_date   date,
+ memo       varchar2(40)
+);
+ALTER TABLE m_mailinfo
+        ADD (CONSTRAINT m_mailinfo_pk
+                PRIMARY KEY (cust_id ,ser_type));
+
+drop table m_intimemsg;
+create table m_intimemsg            //公司公告等信息存储表
+(unit_code   varchar2(2)   not null,
+ level_id    varchar2(10),
+ item_id     varchar2(2) ,
+ type_desc   varchar2(16),
+ kind_desc   varchar2(26),
+ path        varchar2(90),
+ file_name   varchar2(40),
+ file_date   date,
+ file_no     varchar2(35),
+ title       varchar2(170));
+ ALTER TABLE m_intimemsg
+        ADD (CONSTRAINT m_intimemsg_pk
+                PRIMARY KEY (title));
+
+/* kevin add 2002.1.21 for visa info */
+--1）用户定制表
+CREATE TABLE m_visa (
+	gsm_no		varchar2(11) NOT NULL,
+	group_no	varchar2(13) NOT NULL,
+	open_date	date,
+	status		char(1),
+	city_id		varchar2(7),
+	user_id		varchar2(8)
+) STORAGE (initial 200K next 200K
+  minextents 1 maxextents 121 pctincrease 0);
+
+ALTER TABLE m_visa ADD (CONSTRAINT m_visa_pk  PRIMARY KEY (gsm_no,group_no)
+  USING INDEX TABLESPACE index1
+   STORAGE(initial 100K next 200K
+  minextents 1 maxextents 121 pctincrease 0));
+
+   --2）证件信息表
+CREATE TABLE m_visa_info (
+	group_no	varchar2(13) NOT NULL,
+	visa_type	varchar2(10) NOT NULL,
+	visa_info	varchar2(20),
+	due_result	varchar2(20),
+	tran_date	date)
+STORAGE (INITIAL 200K NEXT 200K MINEXTENTS 1 MAXEXTENTS 121 PCTINCREASE 0);
+
+ALTER TABLE m_visa_info ADD(CONSTRAINT m_visa_info_uk
+  UNIQUE (group_no,visa_type,visa_info,due_result)
+  USING INDEX TABLESPACE index1
+   STORAGE(initial 200K next 400K
+   minextents 1 maxextents 121pctincrease 0));
+  -- 3）全球通号段表
+      create table m_gsmno
+      (gsm_no  varchar2(7),
+       flag  varchar2(10));
+       ALTER TABLE m_gsmno
+        ADD (CONSTRAINT m_gsmno_pk
+                PRIMARY KEY (gsm_no));
+
+--2002.3.19kevin+交管信息
+create table m_jiaotong
+(cust_id     varchar2(10)  not null,
+ ser_type    varchar2(3)   not null,
+ debit_type  varchar2(1)   not null,
+ term_flag   varchar2(1),
+ stn_id      varchar2(7),
+ user_no     varchar2(11)  not null,
+ status      varchar2(1),
+ name        varchar2(40),
+ sex         varchar2(1), --F 男，M女
+ company     varchar2(40),
+ department  varchar2(20),
+ mail_addr   varchar2(40),
+ tel_no      varchar2(15),
+ fax_no      varchar2(15),
+ zip_code    varchar2(8),
+ address     varchar2(40),
+ car_no      varchar2(20), --车牌号码
+ carno_color varchar2(1),  --车牌颜色 车牌颜色： 蓝色A 黄色B	黑色C 摩托车牌D
+ driver_no   varchar2(20) ,--驾驶证号
+ exam_date   varchar2(10)        , --年审有效期2002.05
+ punish      varchar2(1),     --违章处罚通知 Y选，N未选
+ punish_total varchar2(1),    --驾驶员违章积分通知 Y/N
+ car_check    varchar2(1),    --车辆季/年检通知 Y/N
+ driver_exam  varchar2(1),   --驾驶证年审通知 Y/N/
+ car_manage   varchar2(1),   --交通管制通知 Y/N
+ traffic      varchar2(1),   --实时交通堵塞情况通知  Y/N
+ buy_car      varchar2(1),  --购车信息 Y/N
+ repair_car   varchar2(1),  --维修信息
+ gasstation   varchar2(1),  --加油站优惠信息 Y/N
+ inursance    varchar2(1), --车辆保险信息  Y/N
+ customer     varchar2(1), --客源信息 Y/N
+ memo         varchar2(20)
+ );
+ ALTER TABLE m_jiaotong
+        ADD (CONSTRAINT m_jiaotong_pk
+                PRIMARY KEY (cust_id));
+
+
+--福建天气预报
+CREATE TABLE xmiuser(
+	user_no			varchar2(11) not null,
+	opendate		date,
+	city_id			varchar2(7),
+	status			varchar2(1),  //状态A/S
+	user_id			varchar2(8)
+) TABLESPACE cmis
+STORAGE(initial 50K next 100K minextents 1 maxextents 121 pctincrease 0);
+
+ALTER TABLE xmiuser ADD(CONSTRAINT pk_userid
+PRIMARY KEY (user_no) USING INDEX TABLESPACE index1
+STORAGE (INITIAL 10K NEXT 200K MINEXTENTS 1
+MAXEXTENTS 121 PCTINCREASE 0));
+
+CREATE TABLE xmiinfor(
+	inforid			varchar2(10) not null,
+	inforcontent	varchar2(200) ,
+	ser_type		varchar2(6),
+	intime			date,
+	sendflag		char(1),
+	CONSTRAINT fk_xmitype_typeid FOREIGN KEY (ser_type)
+	REFERENCES m_sertype(ser_type)
+) TABLESPACE cmis
+STORAGE(initial 50K next 100K minextents 1 maxextents 121 pctincrease 0);
+
+ALTER TABLE xmiinfor ADD(CONSTRAINT pk_inforid
+PRIMARY KEY (inforid) USING INDEX TABLESPACE index1
+STORAGE (INITIAL 50K NEXT 50K MINEXTENTS 1
+MAXEXTENTS 121 PCTINCREASE 0));
+
+CREATE TABLE xmisub(
+	subid			varchar2(10) not null,
+	user_no			varchar2(11) ,
+	ser_type		varchar2(6),
+	ordertime		varchar2(10) default sysdate
+) TABLESPACE cmis
+STORAGE(initial 50K next 100K minextents 1 maxextents 121 pctincrease 0);
+
+ALTER TABLE xmisub ADD(CONSTRAINT pk_subid
+PRIMARY KEY (subid) USING INDEX TABLESPACE index1
+STORAGE (INITIAL 50K NEXT 200K MINEXTENTS 1
+MAXEXTENTS 121 PCTINCREASE 0));
+
+CREATE TABLE xmisub_log(
+	subid			varchar2(10) not null,
+	user_no			varchar2(11) ,
+	ser_type		varchar2(15),
+	ordertime		date default sysdate
+) TABLESPACE cmis
+STORAGE(initial 2M next 500K minextents 1 maxextents 121 pctincrease 0);
+
+ALTER TABLE xmisub_log ADD(CONSTRAINT pk_subidlog
+PRIMARY KEY (subid) USING INDEX TABLESPACE index1
+STORAGE (INITIAL 2M NEXT 500K MINEXTENTS 1
+MAXEXTENTS 121 PCTINCREASE 0));
+
+
+create table xmi_userno  //号段与城市对应表
+(	gsm_no  	varchar2(7)  ,
+        city_id		varchar2(7),
+        aera_id		varchar2(7)
+);
+ALTER TABLE xmi_userno ADD(CONSTRAINT pk_xmiuserno
+PRIMARY KEY (gsm_no) );
+create table m_settle(
+	gsm_no		varchar2(11)   not null,
+	settle_months	varchar2(7)    not null,
+	ser_type	varchar2(6)    ,
+	fee_type	varchar2(3),
+	msg_num		number(5),
+	amount		number(7,2),
+	settle_date	date,
+	city_id		varchar2(7)
+)TABLESPACE cmis
+STORAGE(initial 500K next 100K minextents 1 maxextents 121 pctincrease 0);
+
+ALTER TABLE m_settle ADD(CONSTRAINT pk_settle
+PRIMARY KEY (gsm_no,settle_months,ser_type) USING INDEX TABLESPACE index1
+STORAGE (INITIAL 500K NEXT 100K MINEXTENTS 1
+MAXEXTENTS 121 PCTINCREASE 0));
+
+CREATE SEQUENCE seq_xmiinfor
+    START WITH 1
+    MAXVALUE 9999999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 2;
+
+CREATE SEQUENCE seq_xmisub
+    START WITH 1
+    MAXVALUE 9999999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 2;
+
+--kevin+ 2002/8/9 为新网关建上行接口表和下行费用参数表
+create table m_moinfo
+(info_id           varchar2(8)   not null,  --pk sequence seq_infoid
+ service_type	   varchar2(10) not null,   --业务类型
+ content	varchar2(50)    not null,   --上行内容
+ source_no	varchar2(20)     ,	--源号码
+ dest_no	varchar2(20)     ,      --目的号码
+ due_flag	varchar2(1)      ,      --处理标志 N 待处理 Y 成功处理 E 处理错误
+ opr_date	date		,       -- 上行填入时间
+ memo		varchar2(20)              --备注 or when due_flag=E then write reason
+ )TABLESPACE cmis
+STORAGE(initial 5M next 500K minextents 1 maxextents 121 pctincrease 0);
+
+ALTER TABLE m_moinfo ADD(CONSTRAINT pk_m_moinfo
+PRIMARY KEY (info_id) USING INDEX TABLESPACE index1
+STORAGE (INITIAL 500K NEXT 100K MINEXTENTS 1
+MAXEXTENTS 121 PCTINCREASE 0));
+
+CREATE SEQUENCE seq_infoid
+    START WITH 1
+    MAXVALUE 99999999
+    INCREMENT BY 1
+    CYCLE
+CACHE 2;
+
+/* for example
+ -----------------------------------------------------------------------------
+ service_type   content     source_no      dest_no   due_flag  opr_date   memo
+ ---------------------------------------------------------------------------------
+ ZQ             ZQ MM       [REDACTED_MOBILE]     9580        N   2002-8-9 10:20:00
+
+ */
+create table m_sertype_parm
+(ser_type   varchar2(6)   not null,   --业务类型
+ fee_type   varchar2(2)   not null,   -- 收费类型
+ fee_value  number(7,2),              -- 收费值
+ fee_object varchar2(1),              --代收费标志 Y-移动代收费 B-BMS收费 N--后台结算 当为Y时一定要填service_id
+ mo_flag    varchar2(1) ,              -- MO 标识
+ service_id varchar2(6)                --代收费的业务代码 m_servicetype
+ );
+ ALTER TABLE m_sertype_parm ADD(CONSTRAINT pk_sertype_parm_pk
+PRIMARY KEY (ser_type) USING INDEX TABLESPACE index1
+);
+ /*  注释
+   fee_type :
+
+     01	Free Charge; 对"计费用户号码"免费
+     02	Charge by message quantities; 对"计费用户号码"按条计信息费
+     03	Charge monthly by SP; 对"计费用户号码"按包月收取信息费
+     04	Charge by Max limit; 对"计费用户号码"的信息费封顶
+     05	Charge by SP; 对"计费用户号码"的收费是由SP实现
+
+   fee_object : P 收个人费用  S 收SP费用
+
+   mo_flag  :
+      0-MO点播引起的第一条MT消息；
+      1-MO点播引起的非第一条MT消息；
+      2-非MO点播引起的MT消息；
+      3-系统反馈引起的MT消息。
+
+ 返回给新平台的参数sp_callmsg_parm
+ userflag(1)+infocode(1)+sertype(6)+feetype(2)+moflag(1)+feevalue(6)
+ userflag: 0--接入网关的用户需指定特殊的路由  1--使用默认网关
+ infocode : G--国标码，B-BIG 5码 D--二进制码
+ sertype :业务代码
+ feetype:
+      0 "短消息类型"为"发送"，对"计费用户号码"不计信息费，此类话单仅用于核减SP对称的信道费
+      1	对"计费用户号码"免费
+      2	对"计费用户号码"按条计信息费
+      3	对"计费用户号码"按包月收取信息费
+      4	对"计费用户号码"的收费是由SP实现
+ moflag:
+      0-MO点播引起的第一条MT消息；
+      1-MO点播引起的非第一条MT消息；
+      2-非MO点播引起的MT消息；
+      3-系统反馈引起的MT消息。
+ feevalue:费用
+      */
+
+ /* 端口的结算 kevin+ 2002.9.11 */
+drop table m_portsettle_daily;
+ Create table m_portsettle_daily
+ (com_id      varchar2(8) not null,
+  ser_type    varchar2(6) ,          --kevin+ 03/4/4
+  com_type    varchar2(10),    //是否透传
+  ser_type_desc    varchar2(50) not null,
+  port_id     varchar2(20) not null,
+  report_date date,
+  amount       number)TABLESPACE cmis
+STORAGE(initial 5M next 500K minextents 1 maxextents 121 pctincrease 0);
+
+drop table m_portsettle_month;
+ Create table m_portsettle_month
+ (com_id      varchar2(8) not null,
+  com_type    varchar2(10),
+  ser_type    varchar2(6) ,          --kevin+ 03/4/4
+  ser_type_desc    varchar2(50) not null,
+  port_id     varchar2(20) not null,
+  settle_month varchar2(7),
+  amount       number)TABLESPACE cmis
+STORAGE(initial 5M next 500K minextents 1 maxextents 121 pctincrease 0);
+
+drop table m_port
+Create table m_port
+(port_id    varchar2(20)  not null,
+ call_type  varchar2(1)   not null,
+ term_flag  varchar2(1)   not null,
+ descript   varchar2(50)
+ );
+
+ALTER TABLE m_port ADD(CONSTRAINT pk_m_port
+PRIMARY KEY (port_id) USING INDEX TABLESPACE index1
+STORAGE (INITIAL 100K NEXT 500K MINEXTENTS 1
+MAXEXTENTS 121 PCTINCREASE 0));
+
+
+--kevin+ table for game 2002/10/10
+create table g_receiveinfo
+(user_no            	varchar2(11)  not null,
+ service_type		varchar2(10)   not null,  //业务类型
+ sub_service		varchar2(10),              //子业务类型
+ act_code		varchar2(20),               //用户上行操作码
+ intime			date                       //写入时间
+ );
+
+ALTER TABLE g_receiveinfo ADD(CONSTRAINT pk_g_receiveinfo
+PRIMARY KEY (user_no));
+
+create table g_service
+(service_type  varchar2(10)  not null,
+ descript 	varchar2(20) not null,
+ mult_flag	varchar2(1),                     //是否多级交互业务 Y-游戏业务 D-订阅业务 J-交互调查
+ memu_flag	varchar2(1),                       //是否需发送菜单 Y-需要，N-不需要 	S-分类菜单
+ split_flag	number(1),                        //分拆输入的位数，从右边数起
+ fee_flag   varchar2(1),                      //对应记费代码原则 M-对多个记费代码，由g_service_mult来定；S-对一个代码，本表中ser_type
+ menu	        varchar2(200),                    //需发送的菜单
+ ser_type	varchar2(10) ,                      //对应的业务代码,2003/4/14改为代收费代码，意义同service_id
+ alias         varchar2(10)                   //kevin+ 03/4/9
+ );
+ALTER TABLE g_service ADD(CONSTRAINT pk_g_service
+PRIMARY KEY (service_type));
+
+INSERT INTO g_service VALUES (
+	'ZQ',
+	'足球信息业务',
+	'N',
+	'N',
+0);
+INSERT INTO g_service VALUES (
+	'DY',
+	'信息订阅业务',
+	'N',
+	'Y',
+0);
+INSERT INTO g_service VALUES (
+	'YX',
+	'游戏类业务',
+	'Y',
+	'Y',
+0);
+INSERT INTO g_service VALUES (
+	'YXA',
+	'猜乐透',
+	'Y',
+	'N',
+1);
+commit work;
+
+create table g_service_menu
+( service_type        varchar2(10)  not null,
+  port_id							varchar2(20)  not null,
+  menu1								varchar2(140) not null,
+  menu2								varchar2(140)
+  );
+ALTER TABLE g_service_menu add (CONSTRAINT pk_gservicemenu
+PRIMARY KEY (service_type,port_id));
+alter table g_service_menu add constraint fk_servicetype_servicemenu foreign key(service_type) references g_service(service_type);
+alter table g_service_menu add constraint fk_portid_servicemenu foreign key(port_id) references m_port(port_id);
+
+create table g_service_mult
+( service_type        varchar2(10)  not null,
+  port_id							varchar2(20)  not null,
+  service_id								varchar2(10) not null
+  );
+ALTER TABLE g_service_mult add (CONSTRAINT pk_gservicmult
+PRIMARY KEY (service_type,port_id));
+alter table g_service_mult add constraint fk_servicetype_servicemult foreign key(service_type) references g_service(service_type);
+alter table g_service_mult add constraint fk_portid_servicemult foreign key(port_id) references m_port(port_id);
+
+drop table g_subservice;
+create table g_subservice
+(sub_service  varchar2(10)  not null,
+ descript 	varchar2(20) not null,
+ service_type   varchar2(10)  not null,                  //所属业务类
+ company_id	varchar2(5),                  //子业务所属公司
+ ser_type 	varchar2(6),                  //收费的费用类型
+ disp_flag	varchar2(1)                   //菜单显示标志
+ );
+ALTER TABLE g_subservice ADD(CONSTRAINT pk_g_subservice
+PRIMARY KEY (sub_service,service_type));
+
+create table g_gamecompany
+(company_id 	varchar2(5)  not null,
+ descript	varchar2(20)  not null,
+ memo		varchar2(20),
+ ipaddress varchar2(30),
+ portid   varchar2(10)
+ );
+ALTER TABLE g_gamecompany add (CONSTRAINT pk_g_gamecompany
+PRIMARY KEY (company_id));
+
+
+--end+
+
+--2002/10/23 add by kevin for filter key word
+create table m_filter
+(content    varchar2(50)  not null,
+ a_date    date
+ );
+
+ --2002/12/16 add by kevin for investigate
+ create table g_dcinfo
+(gsm_no 	varchar2(11)  not null,
+ act_code	varchar2(20)  not null,
+ tran_date	date  ,
+ memo		varchar2(20)
+ );
+
+--2003/2/24 add by kevin for 信息平台业务代码与代收费业务代码对应
+create table m_servicetype     --代收费业务代码表
+(   service_id		varchar2(6)  not null, --代收费业务代码
+    descript		varchar2(50) not null,--业务代码描述
+    debit_type		varchar2(1)  not null,--收费类型 D--月费 I-次费 F--免费
+    fee_object		varchar2(1)  not null,--代收费方 U--联通 M-移动 L--小灵通
+    fee			number(7,2)          , --费用以分为单位
+    flag     varchar2(1)         ,是否还有详细收费信息Y-有，N-没有 if Y then m_servicetype_det
+    memo		varchar2(20)            --备注
+);
+ALTER TABLE m_servicetype add (CONSTRAINT pk_servicetype
+PRIMARY KEY (service_id,fee_object));
+
+create table m_servicetype_det
+( service_id   varchar2(6)  not null,
+  port_id      varchar2(20) not null,
+  debit_type   varchar2(1) not null, --收费类型 D--月费 I-次费 F--免费
+  fee						number(7,2)
+  );
+ALTER TABLE m_servicetype_det add (CONSTRAINT pk_servicetype
+PRIMARY KEY (service_id,port_id));
+alter table m_servicetype_det add constraint fk_serviceid_servicedet foreign key(service_id) references m_servicetype(service_id);
+alter table m_servicetype_det add constraint fk_portid_servicedet foreign key(port_id) references m_port(port_id);
+
+
+--2003/3/4 add by kevin for 特殊游戏使用
+create table g_msgcontent    --存放下发短信菜单
+(id         varchar2(2)  not null,    --菜单顺序号
+ content    varchar2(100) not null,   --菜单内容
+ act_code   varchar2(10)  not null,   --所属游戏代码
+ end_flag   varchar2(1)  ,   --结束标志 N/Y
+ memo	    varchar2(20)
+ );
+ALTER TABLE g_msgcontent add (CONSTRAINT pk_msgcontent
+PRIMARY KEY (id,act_code));
+
+create table g_action     --用户输入情况表
+(gsm_no         varchar2(11)  not null,    --用户号码
+ act_num        varchar2(2),
+ act_code       varchar2(10),
+ msgcontent    varchar2(100) ,
+ memo	    varchar2(20)
+ );
+
+create table g_msginfo     --发送信息组合对应表
+(id         varchar2(2)  not null,    --用户号码
+ act_num        varchar2(2),
+ act_code       varchar2(10),
+ msgcontent    varchar2(100) ,
+ memo	    varchar2(20)
+ );
+ ALTER TABLE g_msginfo add (CONSTRAINT pk_msginfo
+PRIMARY KEY (id,act_code));
+
+--kevin+03/03/10非批发业务使用
+CREATE TABLE p_SmsSwitch
+(sid      	varchar2(10)  not null,
+vsp_id      varchar2(10)  not null,  --add kevin 03/5/21 for 前置机
+sourceno	varchar2(21)  not null,
+targetno	varchar2(21)  not null,
+sendcontent	varchar2(4000) not null,
+smscenterid	varchar2(10),
+data_type	varchar2(12),
+ifencode  varchar2(1) default '0',  --kevin+ 03/6/5
+service_id varchar2(10),     --kevin+ 03/6/5
+mobile_vendor	varchar2(23),
+mobile_model	varchar2(16),
+servicetype	varchar2(20),
+encodetype	varchar2(2),
+feeno		varchar2(21),
+feetype		varchar2(10),
+feevalue	number,
+moflag		varchar2(1),
+sendflag	varchar2(1),
+intime		date default sysdate,
+fee_user_type	varchar2(1),
+delivery   number  default 0
+)STORAGE (INITIAL 10M NEXT 2M  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0);
+ALTER TABLE p_SmsSwitch ADD( CONSTRAINT p_smsswitch_pk PRIMARY KEY (sid) USING INDEX TABLESPACE cmis
+                          STORAGE (INITIAL 2M NEXT 500K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+CREATE TABLE p_SmsSwitch_log
+(sid      	varchar2(10)  not null,
+vsp_id      varchar2(10)  not null,
+sourceno	varchar2(21)  not null,
+targetno	varchar2(21)  not null,
+sendcontent	varchar2(4000) not null,
+smscenterid	varchar2(10),
+data_type	varchar2(12),
+ifencode  varchar2(1) default '0',  --kevin+ 03/6/5 是否对smscontent压缩 0-不压缩 1-压缩
+service_id varchar2(10),     --kevin+ 03/6/5  对应记费代码
+mobile_vendor	varchar2(23),
+mobile_model	varchar2(16),
+servicetype	varchar2(20),
+encodetype	varchar2(2),
+feeno		varchar2(21),
+feetype		varchar2(10),
+feevalue	number,
+moflag		varchar2(1),
+sendflag	varchar2(1),
+intime		date,
+fee_user_type	varchar2(1),
+delivery   number
+)STORAGE (INITIAL 10M NEXT 2M  MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0);
+ALTER TABLE p_SmsSwitch_log ADD( CONSTRAINT p_smsswitch_log_pk PRIMARY KEY (sid) USING INDEX TABLESPACE cmis
+                          STORAGE (INITIAL 2M NEXT 500K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+CREATE SEQUENCE sid_seq
+    START WITH 1
+    MAXVALUE 9999999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+--end+
+
+--kevin+ 03/3/25 信息平台改造
+create table m_comport       --上下行端口表
+(com_id          varchar2(8)   not null,
+ mo_flag	varchar2(2)    not null,  --MO上行 MT下行
+ term_flag	varchar2(1)            ,  --U/M
+ port_id        varchar2(20)            ,
+ ser_type       varchar2(6)
+ );
+ALTER TABLE m_comport
+        ADD (CONSTRAINT m_comport_pk
+                PRIMARY KEY (com_id,mo_flag,term_flag,port_id) USING INDEX TABLESPACE index1);
+
+ create table m_feeplan   --记费套餐
+ ( fee_plan    varchar2(2)  not null,
+   descript    varchar2(20),
+   fee_flag    varchar2(1),             --D 包月 I 记次
+   base_fee    number,
+   lg_num      number,                  --超量
+   fee_rule    varchar2(1),             --超量记费原则 Y表示超过lg_num时，所有短信量*fee_rate,N表示只是增量部分*fee_rate
+   fee_rate    number
+ );
+ALTER TABLE m_feeplan
+        ADD (CONSTRAINT m_feeplan_pk
+                PRIMARY KEY (fee_plan) USING INDEX TABLESPACE index1);
+
+create table m_agent    //--代理人表
+(agent_id            varchar2(6) not null,
+ passwd              varchar2(6) not null,
+ name                varchar2(30) not null,
+ status              varchar2(1),
+ address             varchar2(50),
+ email_add           varchar2(50),
+ tel_no              varchar2(20),   //--手机号码
+ debit_type          varchar2(1),    //--D/I
+ deposit             number,         //--押金
+ info_fee            number,        //--费率
+ amount              number,        // --余额
+ start_date          date,
+ end_date            date,
+ open_date           date,
+ user_id             varchar2(8),
+ fee_plan            varchar2(2),
+ memo                varchar2(30)
+);
+
+--结算表
+create table m_debit
+(debit_id    varchar2(8)  not null,
+ com_id      varchar2(8)  not null,
+ debit_type  varchar2(1)  not null, --D 月结 I 一次性费用
+ settle_flag varchar2(1)          , --Y 已结 N-未结
+ settle_date date                 , --结算日期
+ amount      number,
+ debit_date   date                ,--结算月
+ user_id      varchar2(8),
+ city_id      varchar2(7),
+ tran_date    date
+ );
+ALTER TABLE m_debit
+        ADD (CONSTRAINT m_debit_pk
+                PRIMARY KEY (debit_id) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 2M NEXT 500K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+drop table m_debit_det;
+create table m_debit_det
+(debit_id    varchar2(8)   not null,
+ fee_type      varchar2(3)   not null,  --m_sertype's ser_type
+ unit_fee     number(7,2),
+ unit          varchar2(4),
+ qty           number(5),
+ fee        number(7,2),
+ disc_fee      number(7,2),
+ memo          varchar2(40)
+);
+ CREATE SEQUENCE m_debitid_seq
+    START WITH 1
+    MAXVALUE 99999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+
+/* 收费表  m_receipt  */
+drop table m_receipt;
+create table m_receipt
+(receipt_no      varchar2(8)  not null,   --pk
+ com_id         varchar2(8)  not null,
+ pay_type        varchar2(1)   not null,  --C现金  K--预付费卡
+ amount           number(7,2)  ,
+ pay_no          varchar2(10),              --预付费卡号或支票号
+ flag             varchar2(1),    --C 成功 V 作废
+ tran_date        date,
+ city_id          varchar2(7),
+ user_id          varchar2(8),
+ memo             varchar2(40)
+);
+ALTER TABLE m_receipt
+        ADD (CONSTRAINT m_receipt_pk
+                PRIMARY KEY (receipt_no) USING INDEX TABLESPACE index1
+                      STORAGE (INITIAL 2M NEXT 500K
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+drop table m_receipt_det;
+create table m_receipt_det
+(receipt_no    varchar2(8)   not null,
+ fee_type      varchar2(3)   not null,  --m_sertype's ser_type
+ unit_fee     number(7,2),
+ unit          varchar2(4),
+ qty           number(5),
+ amount        number(7,2),
+ disc_fee      number(7,2),
+ memo          varchar2(40)
+);
+
+
+/*
+m_receiptno_seq
+*/
+Drop sequence m_receiptno_seq;
+CREATE SEQUENCE m_receiptno_seq
+    START WITH 1
+    MAXVALUE 99999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+
+/*
+
+
+
+Create table m_mot_log    --交互式业务上下行LOG
+( sid		varchar2(8)  not null,
+  vsp_id	varchar2(10) ,
+  gsm_no	varchar2(15) ,
+  mo_flag	varchar2(2) ,
+  act_code	varchar2(20),
+  ser_type	varchar2(6) ,
+  service_id	varchar2(6) ,
+  content	varchar2(140),
+  port_id		varchar2(20),
+  tran_date	date  default sysdate,
+  memo		varchar2(20)
+  );
+ ALTER TABLE m_mot_log
+        ADD (CONSTRAINT m_motlog_pk
+                PRIMARY KEY (sid) USING INDEX TABLESPACE index1
+               STORAGE (INITIAL 30M NEXT 3M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+CREATE SEQUENCE m_motsid_seq
+    START WITH 1
+    MAXVALUE 99999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+
+
+Create table m_action_log    --上行包月业务记录
+(
+  gsm_no	varchar2(15) ,
+  service_type	varchar2(10),   --操作码
+  service_id	varchar2(6) ,
+  port_id		varchar2(20),
+  tran_date	date  default sysdate,
+  status    varchar2(1),   --A/S
+  modify_date date
+  );
+ ALTER TABLE m_action_log
+        ADD (CONSTRAINT m_action_log_pk
+                PRIMARY KEY (gsm_no,service_type) USING INDEX TABLESPACE index1
+               STORAGE (INITIAL 5M NEXT 3M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+Create table m_action_log    --上行包月业务记录
+(
+  gsm_no	varchar2(15) ,
+  service_type	varchar2(10),   --操作码
+  service_id	varchar2(6) ,
+  port_id		varchar2(20),
+  tran_date	date  default sysdate,
+  status    varchar2(1),   --A/S
+  modify_date date
+  );
+ ALTER TABLE m_action_log
+        ADD (CONSTRAINT m_action_log_pk
+                PRIMARY KEY (gsm_no,service_type) USING INDEX TABLESPACE index1
+               STORAGE (INITIAL 5M NEXT 3M
+                         MINEXTENTS 1  MAXEXTENTS 121 PCTINCREASE 0));
+
+
+create table m_receive_settle_daily  --代收费分摊结算日报
+(vsp_id 	varchar2(10)  ,
+ ser_type	varchar2(6),
+ service_id	varchar2(6),
+ port_id	varchar2(20),
+ amount		number,
+ report_date	date
+ )TABLESPACE cmis
+STORAGE(initial 5M next 500K minextents 1 maxextents 121 pctincrease 0);
+
+create table m_receive_settle_month  --代收费分摊结算月报
+(vsp_id 	varchar2(10)  ,
+ ser_type	varchar2(6),
+ service_id	varchar2(6),
+ port_id	varchar2(20),
+ amount		number,
+ settle_month	varchar2(7)
+ )TABLESPACE cmis
+STORAGE(initial 5M next 500K minextents 1 maxextents 121 pctincrease 0);
+
+create table m_datadict    --数据字典表
+(type       varchar2(20)    not null,
+ code       varchar2(10)    not null,
+ descript   varchar2(30)  ,
+ sort       varchar2(2)
+ );
+  ALTER TABLE m_datadict
+        ADD (CONSTRAINT m_datadict_pk
+                PRIMARY KEY (type,code) USING INDEX TABLESPACE index1
+               );
+
+--end
+--kevin+ 2003.4.28 为调查业务
+create table d_question
+(question_id		varchar2(6)  not null,
+ question				varchar2(140) not null,
+ end_flag				varchar2(1)           , --结束标志  B--开始 N--中间 E--结束
+ service_type		varchar2(10)           --调查操作码 g_service
+ );
+  ALTER TABLE d_question
+        ADD (CONSTRAINT d_question_pk
+                PRIMARY KEY (question_id) USING INDEX TABLESPACE index1 );
+
+create table d_answer
+(question_id		varchar2(6)  not null,
+ right_ans			varchar2(6)  not null,    --正确答案
+ ans_round			varchar2(20)         ,    --答案范围
+ right_menu			varchar2(140)        ,    --正确答案后的回复
+ error_menu			varchar2(140)             --错误答案后的回复
+ );
+  ALTER TABLE d_answer
+        ADD (CONSTRAINT d_answer_pk
+                PRIMARY KEY (question_id) USING INDEX TABLESPACE index1 );
+
+create table d_action
+(gsm_no			 varchar2(11)  not null,
+ question_id varchar2(6)   ,
+ service_type  varchar2(10),
+ sourceno			varchar2(10),
+ rans_num			number,                --答对题数
+ eans_num			number,                 --答错题数
+ tran_date    date
+ );
+   ALTER TABLE d_action
+        ADD (CONSTRAINT d_action_pk
+                PRIMARY KEY (gsm_no,service_type) USING INDEX TABLESPACE index1 );
+create sequence seq_question
+    START WITH 100000
+    MAXVALUE 999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+
+create table m_service_port   --某公司对应的包月业务
+(service_type      varchar2(10) not null,  --业务操作码
+ descript					varchar2(20),
+ port_id          varchar2(20),
+ s_type						varchar2(2),   --ZZ增值业务，YX 游戏业务
+ act_code         varchar2(10)    --取消时的操作码
+);
+   ALTER TABLE m_service_port
+        ADD (CONSTRAINT m_service_port_pk
+                PRIMARY KEY (service_type,port_id) USING INDEX TABLESPACE index1 );
+drop table m_service_cancel;
+create table m_service_cancel
+(cancel_id          varchar2(8) not null,
+ gsm_no             varchar2(15) not null,
+ destno             varchar2(15),
+ company_id         varchar2(5),
+ content						varchar2(100),
+ ipaddress          varchar2(30),
+ portid             varchar2(20),
+ due_flag						varchar2(1),    --N/Y
+ due_date           date
+ );
+   ALTER TABLE m_service_cancel
+        ADD (CONSTRAINT m_service_cancel_pk
+                PRIMARY KEY (cancel_id) USING INDEX TABLESPACE index1 );
+create sequence seq_cancelid
+    START WITH 1
+    MAXVALUE 99999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;
+--end+
+--kevin+ 03/6/24
+drop table m_receive_delivery;
+create table m_receive_delivery
+(sid    varchar2(15)  not null,
+ msg_status  varchar2(50),
+ error_code  varchar2(50),
+ tran_date   date
+ )TABLESPACE cmis
+STORAGE(initial 5M next 500K minextents 1 maxextents 121 pctincrease 0);
+
+ Create table m_mwfee_send_log    --包月用户发送记费信息记录表
+( gsm_no	varchar2(15) ,
+  service_type	varchar2(10),   --操作码
+  port_id		varchar2(20),
+  tran_date	date  default sysdate,  --发送时间
+  settle_month    varchar2(7),     --结算月
+  status    varchar2(1),   --S 成功 F失败
+  flag      varchar2(10)   --首发/补发
+  )TABLESPACE cmis
+STORAGE(initial 5M next 500K minextents 1 maxextents 121 pctincrease 0);;
+
+--end+
+

@@ -1,0 +1,16 @@
+Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+
+This repository is a read-only historical archive of the BMS (Pager / GSM
+business support system) developed by China Motion between 1995 and 2003.
+The first-party source code, database scripts, configuration, documentation
+and preserved build artifacts are kept for retrieval, research and forensic
+reference only.
+
+All rights are reserved. No license, express or implied, is granted by this
+file or by the presence of the source code in this repository. No part of the
+first-party material may be used, copied, modified, distributed, or sublicensed
+without prior written permission from the copyright holder.
+
+Third-party components (Oracle, PowerBuilder runtime, Digital Unix toolchain,
+RPC libraries, and the like) retain their own original licenses and notices.
+See NOTICE for details.

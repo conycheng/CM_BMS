@@ -1,0 +1,38 @@
+珠海呼叫中心发柯软件
+1：功能
+   登录  发柯      查台（最近5条）   参数设置（连接信息平台的用户名和密码）
+2:出柯连接和格式
+  连接到：[REDACTED_IP]   端口9910 (可设置 )
+  格式：   info_id#user_id#passwd#flag#user_no#msgtype#content#
+3:出柯后的信息存于本地数据库以备结算和查台
+  create table m_calllog
+  (call_id    varchar2(8)   not null,
+   login_id   varchar2(8)    not null,
+   user_id    varchar2(8)    not null,
+   calling_no varchar2(20)   ,
+   called_no  varchar2(20)   ,
+   call_date  date,
+   content    varchar2(200),
+   memo       varchar2(20)
+   );
+   ALTER TABLE m_calllog
+        ADD (CONSTRAINT m_calllog_pk
+                PRIMARY KEY (call_id));
+  CREATE SEQUENCE m_callid_seq
+    START WITH 1
+    MAXVALUE 99999999
+    INCREMENT BY 1
+    NOCYCLE
+CACHE 3;  
+
+4：登录验证和存储
+   sp_call_info
+  输入格式: type + content 
+  if type = 'L' then   --login
+     content = "loginid#passwd#"            
+  else type ='S' Then  --save info
+     content = "loginid#user_id#calling_no#called_no#content#
+  end if          
+  
+  输出格式：0--成功
+           其他--错误

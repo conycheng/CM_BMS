@@ -1,0 +1,4 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+INSERT INTO CUSTOMER VALUES ('002280618','E','0005','0005','03-NOV-95','01-NOV-95', 1,1);
+INSERT INTO CUSTOMER VALUES ('002283090','E','0006','0006','04-NOV-95','02-NOV-95', 2,2);
+/

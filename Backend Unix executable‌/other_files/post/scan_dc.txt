@@ -1,0 +1,11 @@
+SQL> select * from scan where scan_type = 'D' and scan_sub_type = 'C';
+
+SCAN_TIME          STN_    PAGE_NO S S PAG_VALUE  BMS_VALUE                     
+------------------ ---- ---------- - - ---------- ----------                    
+09-OCT-96          A        200183 D C 112341     1800001                       
+09-OCT-96          A        204212 D C 1026837    1009683                       
+09-OCT-96          A        207408 D C 1022452    1018429                       
+10-OCT-96          A        290992 D C 110993     1902224                       
+10-OCT-96          5522      62939 D C 144867     1213241                       
+
+SQL> spool off

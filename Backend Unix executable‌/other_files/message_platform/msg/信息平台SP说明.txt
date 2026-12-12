@@ -1,0 +1,109 @@
+信息平台SP说明
+1：sp_callmsg_parm
+  ascom_id          in   varchar2,     
+  aspasswd          in   varchar2,     
+  as_termflag       in   varchar2,
+  as_stnid          in   varchar2,
+  as_userno         in   varchar2,
+  as_msgtype        in   varchar2,
+  as_payflag        in   varchar2,
+  as_flag           out  varchar2,
+  as_respcode       out  varchar2,
+  
+  as_flag is: userflag(1)+infocode(1)+sertype(6)+feetype(2)+moflag(1)+feevalue(6)
+  该SP供中间件的db2mob.svc调用完成参数的取值
+  userflag: 0--接入网关的用户需指定特殊的路由  1--使用默认网关
+ infocode : G--国标码，B-BIG 5码 D--二进制码
+ sertype :业务代码
+ feetype:
+      0 "短消息类型"为"发送"，对"计费用户号码"不计信息费，此类话单仅用于核减SP对称的信道费
+      1	对"计费用户号码"免费
+      2	对"计费用户号码"按条计信息费
+      3	对"计费用户号码"按包月收取信息费
+      4	对"计费用户号码"的收费是由SP实现
+ moflag:
+      0-MO点播引起的第一条MT消息；
+      1-MO点播引起的非第一条MT消息；
+      2-非MO点播引起的MT消息；
+      3-系统反馈引起的MT消息。
+ feevalue:费用，以分计
+ 
+ 2：sp_callmsg_pay
+  ascom_id          in   varchar2,     
+  aspasswd          in   varchar2,     
+  as_termflag     in   varchar2,
+  as_stnid        in   varchar2,
+  as_userno       in   varchar2,
+  as_msgtype      in   varchar2,
+  as_payflag      in   varchar2,
+  as_flag         out  varchar2,
+  as_respcode     out  varchar2
+  该SP供[REDACTED_IP]上的发送进程调用，完成对发送信息的检查，计费（没有真正用）等。
+  
+  3：sp_check_input
+  v_gsmno      IN   VARCHAR2,
+  v_actcode    IN   VARCHAR2,
+  v_socketstr  OUT  VARCHAR2,
+  v_menu       OUT  VARCHAR2,
+  v_comid      OUT  VARCHAR2,
+  v_respcode   OUT  VARCHAR2
+  该SP供中间件default.svc使用，用来检查客户输入的上行信息是否对，如果不对，发送一个下行信息给客户。
+  
+  4：sp_cmis_proc
+       as_input_string     IN   varchar2,
+       as_ret_str		 OUT  varchar2
+    该SP给[REDACTED_IP]的sf_server 9910调用完成信息的接收和处理，处理完的数据放入m_callmsg 中待处理。
+    as_input_string :    
+info_id#user_id#passwd#flag#user_no#msgtype#content
+    as_ret_str:
+    info_id#user_no#return_no
+    info_id   10位长，与该项请求信息一致
+    user_no   用户账号
+    return_no 返回信息：0   成功 ；  
+                    -1  系统错误或在客户表中找不到该客户信息
+                    -2  用户状态不是Active
+                    -3  用户账户金额不够
+                    -4  用户服务期限已到    
+                    -5  用户请求信息不完整
+                    -6  用户账号和密码不符
+  相应项的说明参看相应文档。
+  
+  5：sp_cmis_proc_batch
+     as_input_string     IN   varchar2,
+     as_ret_str		 OUT  varchar2
+     该SP给[REDACTED_IP]的info_server 8000调用完成批量信息的接收和处理，一次可以接收100个用户号码发同样的信息。
+     处理完后的数据放入m_callmsg中待发送。
+     参数同sp_cmis_proc，只是user_no可以多个，之间逗号分割。
+  
+  6：sp_get_game_info
+  v_gsmno      IN   VARCHAR2,
+  v_actcode    IN   VARCHAR2,
+  v_socketstr  OUT  VARCHAR2,
+  v_menu       OUT  VARCHAR2,
+  v_comid      OUT  VARCHAR2,
+  v_respcode   OUT  VARCHAR2
+  该SP 供中间件default.svc调用完成游戏业务的逻辑处理。
+  
+  7：sp_get_dc_info
+  v_gsmno      IN   VARCHAR2,
+  v_actcode    IN   VARCHAR2,
+  v_socketstr  OUT  VARCHAR2,
+  v_menu       OUT  VARCHAR2,
+  v_comid      OUT  VARCHAR2,
+  v_respcode   OUT  VARCHAR2
+  该SP 供中间件cmdc.svc,cmdcany.svc调用，完成调查的业务逻辑处理。
+  
+  8：sp_msglog_bak
+  该SP完成将2个月前的信息从m_msglog表移到m_msglog2表中。在process/timer.ini的每晚1:30分执行。
+  
+  9：sp_send_callmsg
+  该SP 完成从将发送完成的信息从m_callmsg到m_msglog表移动数据，crontab每5分钟执行一次。
+  
+  10：sp_portsettle_daily
+  该SP完成对每个发送端口流量的统计，每晚执行一次，/PROCESS/TIMER。INI
+  
+  11：sp_portsettle_month
+   该SP完成对每个发送端口流量的统计，每月执行一次，/PROCESS/TIMER。INI
+  
+
+

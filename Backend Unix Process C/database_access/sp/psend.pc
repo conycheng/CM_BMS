@@ -1,0 +1,308 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
+#include <sys/types.h>
+#include <sys/socket.h>
+#include <sys/errno.h>
+#include <netinet/in.h>
+#include <netdb.h>
+#include <string.h>
+#include <time.h>
+#include <stdio.h>
+#include <signal.h>
+#include <stdlib.h>
+#include <fcntl.h>
+#include <sqlca.h>
+#include <stdlib.h>
+#include <sqlcpr.h>
+
+#define UNAME_LEN      20 
+#define PWD_LEN        40 
+ 
+typedef char asciiz[PWD_LEN]; 
+
+/*
+EXEC SQL TYPE asciiz IS STRING(40) REFERENCE; 
+*/
+EXEC SQL TYPE asciiz IS CHARZ(40) REFERENCE;
+asciiz     username; 
+asciiz     password; 
+
+char       row_id[19];
+char       gsm_no[16];
+char       message[200];
+char       flag_old[2];
+char       flag_new[2];
+char       flag_novalid[2];
+char       start_date[22];
+char       end_date[22];
+short      ind_message, ind_start, ind_end;
+char       message_id[4];
+
+int 			sockfd;
+int                     logfd;
+
+/* Declare function to handle unrecoverable errors. */ 
+void 
+sql_error(msg) 
+char *msg;
+{ 
+    char err_msg[512];
+    size_t buf_len, msg_len;
+
+    EXEC SQL WHENEVER SQLERROR CONTINUE;
+
+   write(logfd, "\n", 1);
+   write(logfd, msg, strlen(msg));
+
+/* Call sqlglm() to get the complete text of the
+ * error message.
+ */
+    buf_len = sizeof (err_msg);
+    sqlglm(err_msg, &buf_len, &msg_len);
+     write(logfd, err_msg, strlen(err_msg));   
+
+    EXEC SQL ROLLBACK RELEASE;
+    exit(1);
+} 
+
+void perror0(errmsg)
+char *errmsg;
+{
+	time_t ltime;
+        char * tmps;
+
+	time(&ltime);
+	printf("%s     %s error\n",ctime(&ltime), errmsg);
+        tmps = ctime(&ltime);
+        
+        write(logfd, tmps, strlen(tmps));
+        write(logfd, errmsg, strlen(errmsg));
+        write(logfd, "\n", 1); 
+} 
+
+void pmessage(msg)
+char *msg;
+{
+	time_t ltime;
+        char *tmps;
+
+	time(&ltime);
+	printf("%s     %s\n",ctime(&ltime), msg);
+        tmps = ctime(&ltime);
+        write(logfd, tmps, strlen(tmps));
+        write(logfd, msg, strlen(msg));
+        write(logfd,"\n", 1);
+
+}
+
+main(int argc, char **argv) 
+{ 
+	struct sockaddr_in	serveraddr;
+	struct hostent		*he;
+	int			n;
+	char			*serverhost = "cmsz12581";
+	struct hostent          *serverhostp;
+        time_t                  t_start, t_end, t_now;
+        struct tm               *tm_se;
+        int                     messageid;
+        char                    buffer[1024];
+        int                     port=2808 ;
+ 
+        if (argc == 2)
+                port = atoi(argv[1]);
+
+ 	if (argc>2) {
+		serverhost = argv[2];
+                port = atoi(argv[1]);
+	}
+        if (port == 0)
+               port = 2808;
+
+        logfd = open("psend.log", O_RDWR|O_CREAT, 0666);
+
+        if (logfd < 0){
+		perror0("Log File Opened ");
+		exit(1);
+	}
+
+	
+	/* Create a socket for the communications */
+	if ((sockfd = socket(AF_INET, SOCK_STREAM, 0)) < 0) {
+		perror0("socket_create");
+		exit(1);
+	}
+
+	bzero((char *) &serveraddr, sizeof(struct sockaddr_in));
+	serveraddr.sin_family      = AF_INET;
+
+	if ((serverhostp = gethostbyname(serverhost)) ==
+	    (struct hostent *)NULL) {
+            if( (serveraddr.sin_addr.s_addr =
+                   inet_addr("[REDACTED_IP]"))==INADDR_NONE){
+                   perror0("Get Host IP");
+                   exit(2);
+              }
+	}else{
+	   bcopy(serverhostp->h_addr, (char *)&(serveraddr.sin_addr.s_addr),
+			  serverhostp->h_length);
+        }
+	serveraddr.sin_port        = htons(port);
+
+	/* Now connect to the server */
+	if (connect(sockfd, &serveraddr, sizeof(serveraddr)) < 0) {
+		perror0("connect");
+		exit(2);
+	}
+        pmessage("connect to smpp queue");
+    
+/* Connect to ORACLE. */ 
+    strcpy(username, "__SET_AT_DEPLOY__"); 
+    strcpy(password, "__SET_AT_DEPLOY__"); 
+    strcpy(flag_new, "1");
+    strcpy(flag_old, "0");
+    strcpy(flag_novalid, "2");
+ 
+    EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE Error--");
+ 
+    EXEC SQL CONNECT :username IDENTIFIED BY :password; 
+    pmessage("Connected to ORACLE"); 
+ 
+    EXEC SQL DECLARE salespeople CURSOR FOR 
+        SELECT SMS_GSM_NO.ROWID,SMS_GSM_NO.GSM_NO,
+               SMS_MESSAGE.MESSAGE,SMS_GSM_NO.FLAG,
+               TO_CHAR(SMS_GSM_NO.START_DATE, 'YYYY MM DD HH24 MI SS'),
+               TO_CHAR(SMS_GSM_NO.END_DATE ,'YYYY MM DD HH24 MI SS'),
+               SMS_GSM_NO.MESSAGE_ID
+               FROM SMS_GSM_NO,SMS_MESSAGE
+               WHERE SMS_GSM_NO.FLAG=:flag_old AND  
+                     SMS_GSM_NO.MESSAGE_ID=SMS_MESSAGE.MESSAGE_ID
+			   ORDER BY SMS_GSM_NO.MESSAGE_ID;
+ 
+    while(1)
+    {
+	   /* Open the cursor. */
+      EXEC SQL OPEN salespeople; 
+
+
+      for (;;) 
+      { 
+
+	EXEC SQL WHENEVER NOT FOUND DO break; 
+        
+        EXEC SQL FETCH salespeople INTO :row_id,:gsm_no, 
+                       :message INDICATOR :ind_message, :flag_old, 
+                       :start_date INDICATOR :ind_start, 
+                       :end_date INDICATOR :ind_end, :message_id;
+
+
+        /*message null, omit it and make a flag*/
+        if (ind_message == -1) 
+	{
+	    EXEC SQL WHENEVER NOT FOUND continue; 
+	    EXEC SQL UPDATE sms_gsm_no SET FLAG=:flag_novalid
+                  WHERE ROWID=:row_id AND FLAG=:flag_old;
+            EXEC SQL COMMIT WORK;
+            continue;
+	}
+
+        messageid = atoi(message_id);
+        if (messageid > 10) 
+        {
+           /*For public message, if no valid date, omit it and make a flag*/
+           if (ind_start==-1 || ind_end == -1)
+	   {
+	     EXEC SQL WHENEVER NOT FOUND continue; 
+	     EXEC SQL UPDATE sms_gsm_no SET FLAG=:flag_novalid 
+                 WHERE ROWID=:row_id AND FLAG=:flag_old;
+              EXEC SQL COMMIT WORK;
+              continue;
+           }
+
+           time(&t_now);
+           tm_se = localtime(&t_now);
+           /*0:00-8:00, 12:00-14:00, 22:00-24:00, stop sending public message*/
+           if ((tm_se->tm_hour>=0 && tm_se->tm_hour<8) ||
+               (tm_se->tm_hour>=12 && tm_se->tm_hour<14) ||
+               (tm_se->tm_hour>=22 && tm_se->tm_hour<24))
+               continue;
+  
+          sscanf(start_date, "%d %d %d %d %d %d", 
+                 &tm_se->tm_year, &tm_se->tm_mon, 
+                 &tm_se->tm_mday, &tm_se->tm_hour,
+                 &tm_se->tm_min,  &tm_se->tm_sec);
+
+           tm_se->tm_year-=1900;
+           tm_se->tm_mon-=1;
+           t_start = mktime(tm_se);
+
+	   sscanf(end_date, "%d %d %d %d %d %d", 
+                 &tm_se->tm_year, &tm_se->tm_mon, 
+                 &tm_se->tm_mday, &tm_se->tm_hour,
+                 &tm_se->tm_min,  &tm_se->tm_sec); 
+         
+           tm_se->tm_year-=1900;
+           tm_se->tm_mon-=1;
+           t_end = mktime(tm_se);
+
+           if ((t_start == (time_t)-1) || (t_end == (time_t)-1))
+               /*maketime failed, try again later*/
+               continue;
+        
+           printf("t_start is %s\n",ctime(&t_start));
+           printf("t_end is %s\n", ctime(&t_end));
+           printf("t_now is %s\n", ctime(&t_now));
+           printf("1 %f 2 %f \n", difftime(t_start, t_now), difftime(t_now, t_end));
+
+           if (!( (difftime(t_start, t_now) <0 ) && (difftime(t_now, t_end) < 0) ))
+  	   {
+              if (difftime(t_end, t_now) < 0)
+               {
+	          /*invlalid time, omit it and make a flag*/
+	          EXEC SQL WHENEVER NOT FOUND continue; 
+	          EXEC SQL UPDATE sms_gsm_no SET FLAG=:flag_novalid
+                   WHERE ROWID=:row_id AND FLAG=:flag_old;
+                  EXEC SQL COMMIT WORK;
+                  continue;
+              }
+	   }
+        }
+
+         sprintf(buffer, "G1258           %-15s%s", gsm_no, message);
+
+        pmessage(buffer);
+
+	if (send(sockfd, buffer, strlen(buffer), 0) < 0) {
+		perror0("send to SMPP");
+		exit(1);
+	}
+
+	/* receive info */
+        if ((n = recv(sockfd, buffer, 1023, 0 )) < 0) {
+		perror0("recv from SMPP");
+		exit(1);
+	}
+	buffer[n] = '\0';
+        printf("n=%d\n",n);
+
+        pmessage(buffer);
+	if ((buffer[0]=='0') &&(buffer[1]=='0') ) {
+	    EXEC SQL WHENEVER NOT FOUND continue; 
+	    EXEC SQL UPDATE sms_gsm_no SET FLAG=:flag_new WHERE ROWID=:row_id AND FLAG=:flag_old;
+            EXEC SQL COMMIT WORK;
+	} else
+	    break;
+        }
+	  /*wait for a minute*/
+         sleep(10); 
+	
+         /* Close the cursor. */
+      EXEC SQL CLOSE salespeople; 
+    }
+ 
+    EXEC SQL COMMIT WORK RELEASE; 
+    close(sockfd);
+    close(logfd);
+    exit(0); 
+} 
+
+
+

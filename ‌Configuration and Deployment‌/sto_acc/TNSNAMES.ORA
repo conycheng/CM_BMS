@@ -1,0 +1,232 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+dgdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP]) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = dgdbs)
+    )
+  )
+
+hndbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP]) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = csdbs)
+    )
+  )
+
+sgdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP]) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = sgdbs)
+    )
+  )
+
+qydbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP]) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = qydbs)
+    )
+  )
+
+
+gzdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzdbs)
+    )
+  )
+
+gz12 =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzdbs)
+    )
+  )
+
+gz14 =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzdbs)
+    )
+  )
+
+hzdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = hzdbs)
+    )
+  )
+
+sddbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = sddbs)
+    )
+  )
+
+fsdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = fsdbs)
+    )
+  )
+
+szdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = szdbs)
+    )
+  )
+
+zjdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = zjdbs)
+    )
+  )
+
+oracle8i =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP]) 
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = gzsun)
+    )
+  )
+
+zsdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = zsdbs)
+    )
+  )
+
+jxdbs =
+  (DESCRIPTION =
+    (ADDRESS_LIST =
+      (ADDRESS =
+        (COMMUNITY = TCP_COMM)
+        (PROTOCOL = TCP)
+        (HOST = [REDACTED_IP])
+        (PORT = 1521)
+      )
+    )
+    (CONNECT_DATA =
+      (SID = jxdbs)
+    )
+  )
+
+###################### V1 CONNECT STRINGS #################
+#v1szdbs = T:192.5.10.89:szdbs
+#v1gzdbs = T:192.5.10.89:gzdbs
+#v1hkdbs = T:192.5.10.89:hkdbs
+

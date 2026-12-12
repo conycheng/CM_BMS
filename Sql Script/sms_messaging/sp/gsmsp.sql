@@ -1,0 +1,26 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+@g_f_gst
+@g_f_grm
+@g_f_gidd
+@g_f_gss
+@g_post
+@g_recup
+@g_delop
+@g_opfee
+@g_sfeein
+@g_mdupdt
+@g_post_r
+@g_assure
+@g_stop
+@g_latef
+@g_hstop
+@g_findel
+@g_delrec
+@g_mdfee
+@g_revmd
+@g_opupdt
+@g_settle
+@g_month
+@g_autord
+@g_autowf
+@g_autopy

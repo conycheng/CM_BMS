@@ -1,0 +1,386 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+/*   ***************************************8
+     * 该过程被119.237的info_server 8000进程调用
+     * 完成多个（100）手机号吗一次性接收处理
+     * 格式为info_id#user_id#passwd#flag#user_no1,user_no2,...#msgtype#content
+     * modify kevin 2002.3.15  限制可以批量出科的帐号,productor包含bat可以批量发柯
+     * modify kevin 2002.5.29  支持福建联通
+     * modify kevin 2002.7.18  支持广东CDMA
+     ****************************************** */
+
+Create Or Replace Procedure sp_cmis_proc_batch
+
+
+(
+     as_input_string     IN   varchar2,
+     as_ret_str		 OUT  varchar2
+)
+IS
+     this_string     varchar2(4096);
+     posi_1          number(12);
+     posi_2          number(12);
+     posi_3          number(12);
+     posi_4          number(12);
+     posi_5          number(12);
+     posi_6          number(12);
+
+cursor  get_com_info(cur_com_id varchar2,cur_com_passwd varchar2) is
+  	select status,debit_type,info_fee,amount,end_date,productor,rowid from m_company
+	  where com_id = cur_com_id and passwd = cur_com_passwd;
+
+cursor get_cust_info(cur_cust_id varchar2,cur_cust_passwd varchar2 ) is
+  	select status,due_date,amount,rowid  from m_cust
+	  where cust_id = cur_cust_id and passwd = cur_cust_passwd;
+
+     this_term_flag  	 m_callmsg.term_flag%TYPE;   --P/M/U (U ADDED BY KLW)
+     this_stn_id     	 m_callmsg.stn_id%TYPE;  --call machine stnid
+     this_user_no    	 m_callmsg.user_no%TYPE;  --call machine pagerno
+     this_content    	 m_callmsg.content%TYPE;
+     this_user_id    	 varchar2(10);    -- company_id or cust_id
+     this_passwd     	 varchar2(6);    -- company passwd or cust passwd
+     this_input_str  	 varchar2(4096);  -- stn_id-user_no or mobile number
+     this_time		 varchar2(100);
+     this_info_str	 varchar2(20);
+     v_userno        varchar2(4096);
+     this_calltype       varchar2(1) DEFAULT 'S';
+
+     ret_com_status  	 m_company.status%TYPE;
+     ret_com_debit_type  m_company.debit_type%TYPE;
+     ret_com_end_date	 m_company.end_date%TYPE;
+     ret_com_amount	 m_company.amount%TYPE;
+     ret_com_info_fee	 m_company.info_fee%TYPE;
+
+     ret_cust_status  	 m_cust.status%TYPE;
+     ret_cust_due_date	 m_cust.due_date%TYPE;
+     ret_cust_amount	 m_cust.amount%TYPE;
+
+     ret_rowid	     	  varchar2(18);
+     flag		            varchar2(10);
+     this_time_ymd	    varchar2(20);
+     this_time_hms	    varchar2(20);
+     require_time	      date;
+     as_ret_code	      varchar2(10);
+     this_sinprice       varchar2(7);
+     this_msgtype        varchar2(6);
+     v_count             number;
+     v_length            number;
+     v_temp              number;
+     v_num               number;
+     v_checkusernum	 number;
+     v_dot               varchar2(10);
+     v_user_no           varchar2(4096);
+     v_productor         m_company.productor%TYPE;  --add kevin 2002.3.15
+     v_conflag           varchar2(10); --add mpsky 2002-04-23
+
+ begin
+     v_num              := 0;
+     this_string	:= rtrim(ltrim(as_input_string));
+
+     posi_1		:= instrb(this_string,'#',1,1);
+     posi_2		:= instrb(this_string,'#',1,2);
+     posi_3		:= instrb(this_string,'#',1,3);
+     posi_4		:= instrb(this_string,'#',1,4);
+     posi_5		:= instrb(this_string,'#',1,5);
+     posi_6		:= instrb(this_string,'#',1,6);
+
+     this_info_str	:= substrb(this_string,1,posi_1-1);
+     this_user_id	:= substrb(this_string,posi_1+1,posi_2-posi_1-1);
+     this_passwd  	:= substrb(this_string,posi_2+1,posi_3-posi_2-1);
+     this_term_flag	:= substrb(this_string,posi_3+1,posi_4-posi_3-1);
+     this_input_str 	:= substrb(this_string,posi_4+1,posi_5-posi_4-1);
+     --this_time    	:= substrb(this_string,posi_5+1,posi_6-posi_5-1);
+     this_msgtype       := substrb(this_string,posi_5+1,posi_6-posi_5-1);
+     this_content	:= substrb(this_string,posi_6+1,lengthb(this_string)-posi_6 - 1);
+     v_conflag := substrb(this_content,1,3);
+
+
+
+--kevin + 2002-7-19
+     if (substr(v_conflag,3,1) = '#' ) then
+        this_content	:= substrb(this_string,posi_6+1+3,lengthb(this_string)-posi_6 - 1);
+     end if;
+ --end+
+
+     if this_term_flag = 'P' then
+       this_stn_id	:= substrb(this_input_str,1,instrb(this_input_str,'-',1,1)-1);
+       this_user_no	:= substrb(this_input_str,instrb(this_input_str,'-',1,1)+1,lengthb(this_input_str)-instrb(this_input_str,'-',1,1));
+     else
+       this_stn_id	:= 'null';
+       v_userno := rtrim(ltrim(this_input_str));
+       v_length     := length(v_userno);
+       v_count      := 1;
+       v_temp       := 0;
+       while v_count <= v_length loop
+	       v_dot := substr(v_userno,v_count,1);
+	       if v_dot = ',' then
+	          v_temp := v_temp +1;
+	       end if;
+	       v_count :=v_count +1;
+       end loop;
+     end if ;
+
+     if this_user_id = '' or this_user_id is null or
+      	this_passwd = '' or this_passwd is null or
+	      this_term_flag = '' or this_term_flag is null  or
+        this_stn_id = '' or this_stn_id is null or
+        v_userno = '' or v_userno is null or
+        this_content = '' or this_content is null then
+  	    as_ret_code := '-5';
+	      as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	      return;
+     end if ;
+
+     flag := substrb(this_user_id,1,1);
+
+     if flag = '1' then  --cust info
+       open get_cust_info(this_user_id,this_passwd);
+       fetch get_cust_info into ret_cust_status,ret_cust_due_date,ret_cust_amount,ret_rowid;
+       if get_cust_info%NOTFOUND = TRUE then
+  	      as_ret_code := '-1';
+	        as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	        close get_cust_info;
+  	      return ;
+       end if;
+       close get_cust_info;
+       if ret_cust_status != 'A' then
+	        as_ret_code := '-2';
+      	  as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	        return;
+       end if;
+       --if ret_cust_amount < 0.1 then //modified by klw 12.20
+	  --as_ret_code := '-3';   --amount is not enough;
+	  --as_ret_str  := this_info_str||'#'||this_input_str||'#'||as_ret_code;
+	  --return;
+    --end if;
+       if ret_cust_due_date < sysdate then
+	        as_ret_code := '-4';   --time is over;
+	        as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	        return;
+       end if;
+     end if;
+
+     if flag = '8' then --company info
+       open get_com_info(this_user_id,this_passwd);
+       fetch get_com_info into ret_com_status,ret_com_debit_type,
+			       ret_com_info_fee,ret_com_amount,
+				     ret_com_end_date,v_productor,ret_rowid;
+       if get_com_info%NOTFOUND = TRUE then
+        	as_ret_code := '-1';
+        	as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+        	close get_com_info;
+        	return ;
+       end if;
+       close get_com_info;
+       --add mpsky 2002-04-23
+       if instr(v_productor, 'bat')<=0 then    -- is bat allow send batch msg
+	        as_ret_code := '-2';
+          as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+       	  return;
+       end if;
+       if substr(v_conflag,1) = 'MW#' and instr(v_productor, 'mw')<=0 then    -- is mw allow send msg to mw gateway
+	        as_ret_code := '-2';
+          as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+       	  return;
+       end if;
+       --kevin add 2002.5.29 for fujian BBQ
+       if substr(v_conflag,1) = 'FU#' and instr(v_productor, 'fu')<=0 then    -- is fu allow send msg to fu gateway
+	  as_ret_code := '-2';
+          as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+       	  return;
+       end if;
+       if substr(v_conflag,1) = 'CU#' and instr(v_productor, 'cu')<=0 then    -- is fu allow send msg to fu gateway
+	  as_ret_code := '-2';
+          as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+       	  return;
+       end if;
+
+       --kevin end
+       if substr(v_conflag,1) = 'SL#' and instr(v_productor, 'sl')<=0 then    -- is mw allow send msg to sl gateway
+	        as_ret_code := '-2';
+          as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+       	  return;
+       end if;
+       --end mpsky
+       if ret_com_status != 'A' then
+	        as_ret_code := '-2';
+      	  as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+      	  return;
+       end if;
+       if ret_com_debit_type = 'I' and  ret_com_amount < ret_com_info_fee  then
+	        as_ret_code := '-3';   --amount is not enough;
+       	  as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	        return;
+       end if;
+       if (ret_com_debit_type='D' and ret_com_end_date='') or (ret_com_debit_type='D' and ret_com_end_date is null) then
+	        as_ret_code := '-4';   --time is over;
+	        as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	        return;
+       end if;
+       if ret_com_debit_type = 'D' and ret_com_end_date < sysdate then
+	        as_ret_code := '-4';   --time is over;
+	        as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	        return;
+       end if;
+     end if;
+
+     if flag != '8' and flag != '1'  then -- not cust or company
+	      as_ret_code := '-6';   -- information is not correct.
+	      as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+	      return;
+     end if;
+
+--kevin+ 2002.5.30
+     --if this_user_id = '80000150' or this_user_id='80000051' or this_user_id='80000052'or this_user_id='80000056' or this_user_id='80000057' or this_user_id='80000058' or this_user_id='80000059' or this_user_id='80000060' then   --发福建其他信息
+     if this_user_id in ('80000150','80000152','80000051','80000052','80000056','80000057','80000058','80000059','80000060','80000121','80000122','80000124','80000125','80000129') then
+        this_msgtype :='FJINF';
+        v_conflag := 'FU#';
+     end if;
+
+
+     begin
+        select to_char(Nvl(prepay_price,0)*100) into this_sinprice from m_sertype
+        where ser_type=this_msgtype;
+     exception WHEN OTHERS THEN
+        this_sinprice :='0';
+        this_msgtype  :='A00';
+     end;
+-- end kevin
+     v_user_no := v_userno;
+     if this_time = '' or this_time is null then
+        while v_num <= v_temp loop
+           if v_num = v_temp then
+              this_user_no := v_user_no;
+           else
+              this_user_no := substr(v_user_no,1,instrb(v_user_no,',',1,1)-1);
+           end if;
+           --kevin+ 2002-7.21 限制只能是自营用户
+           if instr(v_productor, 'bat')<=0 then
+              select NVL(count(gsm_no),0) into v_checkusernum From xmi_userno where
+                 gsm_no= substrb(this_user_no,1,7) ;
+              if v_checkusernum <1 then
+ 	         as_ret_code := '-1';   -- user not found.
+	         as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+
+	         return;
+              end if;
+           end if;
+           --end +
+           IF substr(this_user_no,1,3) < '135' THEN
+              this_term_flag :='U';
+           ELSIF substr(this_user_no,1,1)='9' or substr(this_user_no,1,1)='6' THEN
+              this_term_flag :='H';  -- kevin+ 02/4/9
+           ELSE
+              this_term_flag :='M';
+           END IF;
+
+           if this_user_no is not null or this_user_no<>'' then
+              --add mpsky 2002-04-23
+              if this_term_flag ='H' and instr(v_productor, 'hk')<=0 then    -- is mw allow send msg to hk gateway
+	               as_ret_code := '-2';
+                 as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+                 return;
+              end if;
+
+              if  (substr(v_conflag,1) = 'MW#') then
+                   this_calltype :='M';
+              elsif (substr(v_conflag,1) = 'SL#') then
+                   this_calltype :='M';
+              elsif (substr(v_conflag,1) = 'FU#') and  (substrb(this_user_no,1,3)<>'133') then
+                   this_calltype :='F';
+              elsif (substr(v_conflag,1) = 'CU#') then
+                   this_calltype :='C';
+              elsif  (substrb(this_user_no,1,3)='133') then
+                   this_calltype :='C';
+              else
+                   this_calltype :='S';
+              end if;
+
+              --kevin+ 2002/9/4区分福建联通和深圳联通
+              if (substr(v_conflag,1) = 'SL#') and (this_msgtype = 'mmsq') then
+                 this_msgtype :='SLMM';
+              end if;
+              --end+
+              --kevin+ 2002/11/01 for zh
+              if this_user_id='80000085' and substrb(this_user_no,1,3)<'135' then
+                 this_calltype :='Z';
+              end if;
+              --end+
+
+              --kevin+为福建信息通发信息专门处理02/8/13
+             if this_user_id = '80000150' or this_user_id='80000051' or this_user_id='80000052'or this_user_id='80000056' or this_user_id='80000057' or this_user_id='80000058' or this_user_id='80000059' or this_user_id='80000060' then   --发福建其他信息
+                if substrb(this_user_no,1,3)< 135 then
+                   this_calltype :='F';  --所有联通包括CDMA的走福建端口
+                else
+                   this_calltype :='S';  --移动走深圳端口
+                end if;
+             end if;
+              --end+
+
+
+              insert into m_callmsg values (m_call_id.nextval,this_user_id,this_passwd,this_calltype,this_term_flag,this_stn_id,this_user_no,this_msgtype,this_content,'N','N',sysdate,'WEB');
+        end if;
+     	     v_user_no := substr(v_user_no,instrb(v_user_no,',',1,1)+1);
+	         v_num := v_num + 1;
+	      end loop;
+	      commit;
+       	as_ret_code := '00';
+	      as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+     else
+	      this_time_ymd := substrb(this_time,1,10);
+	      this_time_hms := substrb(this_time,12,8);
+	      while v_num <= v_temp loop
+           if v_num = v_temp then
+              this_user_no := v_user_no;
+           else
+              this_user_no := substr(v_user_no,1,instrb(v_user_no,',',1,1)-1);
+           end if;
+           IF substr(this_user_no,1,3) < '135' THEN
+              this_term_flag :='U';
+           ELSIF substr(this_user_no,1,1)='9' or substr(this_user_no,1,1)='6' THEN
+              this_term_flag :='H';  -- kevin+ 02/4/9
+           ELSE
+              this_term_flag :='M';
+           END IF;
+           if this_user_no is not null or this_user_no<>'' then
+              --add mpsky 2002-04-23
+              if this_term_flag ='H' and instr(v_productor, 'hk')<=0 then    -- is mw allow send msg to hk gateway
+	               as_ret_code := '-2';
+                 as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+                 return;
+              end if;
+
+ --kevin+ 2002-7-19
+               if  (substr(v_conflag,1) = 'MW#') then
+                   this_calltype :='M';
+              elsif (substr(v_conflag,1) = 'SL#') then
+                   this_calltype :='M';
+              elsif (substr(v_conflag,1) = 'FU#') and  (substrb(this_user_no,1,3)<>'133') then
+                   this_calltype :='F';
+              elsif (substr(v_conflag,1) = 'CU#') then
+                   this_calltype :='C';
+              elsif   (substrb(this_user_no,1,3)='133') then
+                   this_calltype :='C';
+              else
+                   this_calltype :='S';
+              end if;
+              insert into m_callmsg values (m_call_id.nextval,this_user_id,this_passwd,this_calltype,this_term_flag,this_stn_id,this_user_no,this_msgtype,this_content,'N','N',sysdate,'WEB');
+ --end+
+         end if;
+           v_user_no := substr(v_user_no,instrb(v_user_no,',',1,1)+1);
+	         v_num := v_num + 1;
+	      end loop;
+	      commit;
+     	  as_ret_code := '00';
+	      as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+      end if;
+
+     commit;
+     return;
+
+  EXCEPTION WHEN OTHERS THEN
+     rollback;
+     as_ret_code := '-1';
+     as_ret_str  := this_info_str||'#'||'#'||as_ret_code;
+     return ;
+end sp_cmis_proc_batch;
+/

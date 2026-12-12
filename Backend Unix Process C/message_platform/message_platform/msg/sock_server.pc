@@ -1,0 +1,918 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
+#include "msocket.h"
+#include "tty.h"
+#include <sqlca.h>
+#include <sqlda.h>
+#include <sqlcpr.h>
+#define MAXLENGTH 1024
+#define STARTLOG "start_log"
+#define MSGLOG   "message_log"
+#define ININAME "serial.ini"
+
+EXEC SQL BEGIN DECLARE SECTION;
+VARCHAR username[20];
+VARCHAR password[20];
+VARCHAR servers[20];
+EXEC SQL END DECLARE SECTION;
+EXEC SQL INCLUDE SQLCA;
+char * Get_Sql_Error_String()
+{
+        sqlca.sqlerrm.sqlerrmc[sqlca.sqlerrm.sqlerrml]=0;
+        return (char *)sqlca.sqlerrm.sqlerrmc;
+}
+
+int Get_Sql_No()
+{
+        return (int)sqlca.sqlcode;
+}
+
+int Ora_Login(char *user,char *pass,char *source)
+{
+        strcpy(username.arr,user);
+        strcpy(password.arr,pass);
+        username.len=strlen(username.arr);
+        password.len=strlen(password.arr);
+        strcpy(servers.arr,source);
+        servers.len=strlen(servers.arr);
+        EXEC SQL CONNECT :username IDENTIFIED BY :password USING :servers;
+        return Get_Sql_No();
+}
+
+pthread_mutex_t prod_cons_mutex=PTHREAD_MUTEX_INITIALIZER;
+pthread_cond_t prod_cons_cond=PTHREAD_COND_INITIALIZER;
+pthread_mutex_t read_ini_mutex=PTHREAD_MUTEX_INITIALIZER;
+struct timespec outtime={4,0};
+#define LOCKPC pthread_mutex_lock(&prod_cons_mutex)
+#define UNLOCKPC pthread_mutex_unlock(&prod_cons_mutex)
+#define LOCKINI pthread_mutex_lock(&read_ini_mutex)
+#define UNLOCKINI pthread_mutex_unlock(&read_ini_mutex)
+
+#define SENDCOND pthread_cond_signal(&prod_cons_cond)
+/*#define SENDCOND pthread_cond_broadcast(&prod_cons_cond)*/
+#define WAITCOND pthread_cond_wait(&prod_cons_cond,&prod_cons_mutex)
+#define WAITTIMECOND pthread_cond_timedwait(&prod_cons_cond,&prod_cons_mutex,\
+		&outtime)
+#define LOCKPCp(x) pthread_mutex_lock(x)
+#define UNLOCKPCp(x) pthread_mutex_unlock(x)
+#define SENDCONDp(x) pthread_cond_signal(x)
+#define WAITCONDp(x,y) pthread_cond_wait(x,y)
+#define OUTTIME 5 
+#define MAXSIZES 200
+extern pthread_mutex_t glo_mutex;
+extern pthread_mutex_t glo_mutex_write_file;
+extern pthread_mutex_t sock_mutex;
+int comfd=-1,fd=-1;
+char buf[MAXLENGTH+100]={0,};
+char MSGlog[80]={0,};
+char STARTlog[80]={0,};
+char INIname[80]={0,};
+char dbuser[20]={0,};
+char dbpass[20]={0,};
+char dbserver[20]={0,};
+char port[6]={0,};
+typedef struct socknode socknode;
+typedef struct INI INI;
+typedef struct DATA DATA;
+typedef struct RING RING;
+typedef struct enca enca;
+typedef struct SERVER SERVER;
+struct SERVER
+{
+	int sfd;
+	char ip[20];
+	unsigned short int port;
+};
+struct enca
+{
+	pthread_mutex_t *mutex;
+	pthread_cond_t *cond;
+};
+socknode *fdarr=NULL;
+/*RING Ring;*/
+SERVER server[MAXSIZES];
+/*struct INI ini[MAXSIZES];*/
+struct termios oldts;
+struct socknode
+{
+	socknode *prev;
+	socknode *next;
+	int fd;
+	char cricle[10];
+	char ip[20];
+	unsigned short int port;
+};
+struct DATA
+{
+	char status[3];
+	char date[7];
+	char in_time[7];
+	char re_time[7];
+	char st_time[7];
+	char circle[7];
+	char posPhone[15];
+	char pasPhone[15];
+};
+struct INI
+{
+	char circle[7];
+	char ip[20];
+	short int port;
+};
+struct RING
+{
+	char *head;
+	char *tail;
+	char *begin;
+	char *end;
+	char buf[MAXLENGTH];
+};
+struct INI arr[200]={{0,0,0},};
+int ReadCONF(char *filename)
+{
+	FILE *file;
+	char tmp[101]={0,},name[20]={0,},str[80]={0,};
+	file=fopen(filename,"r");
+	if (file==NULL){
+		file=fopen("./serial.conf","r");
+		if (file==NULL){
+			PRINT("Read serial.conf file failed");
+			return (FAILURE);
+		}
+	}
+	memset(INIname,0,sizeof(INIname));
+	memset(MSGlog,0,sizeof(MSGlog));
+	memset(STARTlog,0,sizeof(STARTlog));
+	memset(dbuser,0,sizeof(dbuser));
+	memset(dbpass,0,sizeof(dbpass));
+	memset(dbserver,0,sizeof(dbserver));
+	while(fgets(tmp,100,file)!=NULL){
+		if (tmp[0]=='#' ||tmp[0]=='!')
+			continue;
+		sscanf(tmp,"%s %s",name,str);
+		if (strcmp(name,"INIFILE")==0)
+			strcpy(INIname,str);
+		if (strcmp(name,"MSGLOG")==0)
+			strcpy(MSGlog,str);
+		if (strcmp(name,"STARTLOG")==0)
+			strcpy(STARTlog,str);
+		if (strcmp(name,"DBUSER")==0)
+			strcpy(dbuser,str);
+		if (strcmp(name,"DBPASS")==0)
+			strcpy(dbpass,str);
+		if (strcmp(name,"DBSERVER")==0)
+			strcpy(dbserver,str);
+		if (strcmp(name,"LPORT")==0)
+			strcpy(port,str);
+		memset(tmp,0,101);
+		memset(name,0,20);
+		memset(str,0,80);
+	}
+	if (strlen(INIname)==0)
+		strcpy(INIname,ININAME);
+	if (strlen(MSGlog)==0)
+		strcpy(MSGlog,MSGLOG);
+	if (strlen(STARTlog)==0)
+		strcpy(STARTlog,STARTLOG);
+	if (strlen(dbserver)==0)
+		strcpy(dbserver,"");
+	if (strlen(port)==0)
+		strcpy(port,"6666");
+	fclose(file);
+	return (SUCCESS);
+}
+INI ReadINI(char *circle)
+{
+	FILE *file;
+	INI opt;
+	int count=0;
+	char tmp[101];
+	memset(tmp,0,101);
+	memset(&opt,0,sizeof(INI));
+	/*memset((char *)ini,0,sizeof(INI)*MAXSIZES);*/
+	file=fopen(INIname,"r+");
+	if (!file){
+		Logfile("Read INI file faild",MSGlog);
+		return opt;
+	}
+	while(fgets(tmp,100,file)!=NULL){
+		if (tmp[0]=='#')
+			continue;
+		if (tmp[0]=='!'){
+			sscanf(tmp,"%s %s",MSGlog,STARTlog);
+			continue;
+		}		
+		memset(&opt,0,sizeof(INI));
+		sscanf(tmp,"%s %s %d",opt.circle,opt.ip,&opt.port);
+		if (strcmp(circle,opt.circle)==0){
+			fclose(file);
+			return opt;
+		}
+		/*ini[count]=opt;
+		//count++;*/
+	}
+	memset(&opt,0,sizeof(INI));
+	fclose(file);
+	return opt;
+}
+int GetINI()
+{
+	FILE *file;
+	int count=0;
+	char tmp[101],err[200]={0,};
+	memset(tmp,0,101);
+	/*memset((char *)ini,0,sizeof(INI)*MAXSIZES);*/
+
+	file=fopen(INIname,"r+");
+	if (!file){
+		sprintf(err,"Read %s INI file failed",INIname);
+		Logfile(err,MSGlog);
+		return -1;
+	}
+	LOCKINI;
+	memset((char *)arr,0,sizeof(arr));
+	while(fgets(tmp,100,file)!=NULL){
+		if (tmp[0]=='#')
+			continue;
+		if (tmp[0]=='!'){
+			sscanf(tmp,"%s %s",MSGlog,STARTlog);
+			continue;
+		}		
+		sscanf(tmp,"%6s %19s %6d",arr[count].circle,arr[count].ip,&arr[count].port);
+		if (strlen(arr[count].circle)==0||strlen(arr[count].ip)==0||arr[count].port<=0)
+			memset((char *)&arr[count],0,sizeof(INI));
+		else
+			count++;
+	}
+	fclose(file);
+	UNLOCKINI;
+	return 1;
+}
+INI Lookup(char *circle)
+{
+	INI opt={0,0,0};
+	int count=0;
+	/*memset((char *)ini,0,sizeof(INI)*MAXSIZES);*/
+	LOCKINI;
+	for (;count<=200 && arr[count].port>0;count++){
+		if (strcmp(circle,arr[count].circle)==0){
+			UNLOCKINI;
+			return arr[count];
+		}
+	}
+	UNLOCKINI;
+	return opt;
+}
+int LookUpCon(char *ip,unsigned short int port)
+{
+	socknode *tmp;
+	int i=0;
+	LOCKS;
+	if (!fdarr){
+		UNLOCKS;
+		return -1;
+	}
+	memset((char *)server,0,sizeof(SERVER)*MAXSIZES);
+	for (i=0,tmp=fdarr;i<MAXSIZES && tmp!=NULL;tmp=tmp->next,i++)
+	{
+		server[i].sfd=tmp->fd;
+		server[i].port=tmp->port;
+		strcpy(server[i].ip,tmp->ip);
+	}
+	for (tmp=fdarr;tmp!=NULL;tmp=tmp->next){
+		if (strcmp(tmp->ip,ip)==0,tmp->port==port){
+			UNLOCKS;
+			return (tmp->fd);
+		}
+	}
+	UNLOCKS;
+	return -2;
+}
+int DeleteSocket(int sfd)
+{
+	int i=0;
+	socknode *tmp,*pretmp;
+	LOCKS;
+	if (!fdarr){
+		UNLOCKS;
+		return (FAILURE);
+	}
+	for (pretmp=tmp=fdarr;tmp!=NULL;tmp=tmp->next,i=1){
+	/*	if (tmp==fdarr && tmp->next==NULL)
+		{
+			if (tmp->fd==sfd){
+				free((void *)tmp);
+				fdarr=NULL;
+			}
+			else{
+				UNLOCKS;
+				return (SUCCESS);
+			}
+		}
+		if (sfd!=tmp->fd && tmp->next!=NULL){
+			tmp=tmp->next;
+			if (i!=0)
+				pretmp=pretmp->next;
+		}*/
+		if (sfd==tmp->fd){
+		/*	pretmp->next=tmp->next;*/
+			Shutdown(tmp->fd,2);
+			Close(tmp->fd);
+			tmp->fd=-1;
+		/*	free((void *)tmp);*/
+			UNLOCKS;
+			return (SUCCESS);
+		}
+	}
+	UNLOCKS;
+	return (FAILURE);
+}
+			
+void AddArray(socknode *newfd)
+{
+	socknode *tmp;
+	LOCKS;
+	if (fdarr==NULL){
+		fdarr=newfd;
+		UNLOCKS;
+		return ;
+	}
+	for (tmp=fdarr;tmp->next!=NULL;tmp=tmp->next)
+		;
+	tmp->next=newfd;
+	UNLOCKS;
+}
+void DeleteArray()
+{
+	socknode *tmp;
+	LOCKS;
+	for (tmp=NULL;fdarr!=NULL;tmp=NULL){
+		tmp=fdarr;
+		fdarr=fdarr->next;
+		Shutdown(tmp->fd,2);
+		Close(tmp->fd);
+		free((void *)tmp);
+	}
+	UNLOCKS;
+}	
+int WriteRing(RING &Ring char *bufs,int len)
+{
+	int length=-1,tmplen=-1,spacelen=-1,offset=0;
+/*	length=strlen(bufs);
+//	if (length<len)
+//		return -1;*/
+	if (len<=0)
+		return -2;
+loop:	
+	LOCKPC;
+	if ((Ring.tail==Ring.end-1 && Ring.head==Ring.begin)||\
+		(Ring.tail<Ring.head &&Ring.tail+1==Ring.head))
+	{
+		WAITCOND;
+		UNLOCKPC;
+		goto loop;
+	}
+	if (Ring.tail>=Ring.head){
+		if ((spacelen=(Ring.head-Ring.begin+Ring.end-Ring.tail))>len){
+			if ((tmplen=(Ring.end-Ring.tail))>len){
+				strncpy(Ring.tail,bufs+offset,len);
+				Ring.tail=Ring.tail+len;
+			}
+			else{
+				strncpy(Ring.tail,bufs+offset,tmplen);
+				Ring.tail=Ring.begin;
+				strncpy(Ring.tail,bufs+tmplen+offset,len-tmplen);
+				Ring.tail=Ring.tail+(len-tmplen);
+			}
+			SENDCOND;	
+		}	
+		else {
+			/*add by hj*/
+			if (spacelen>1){
+				if (Ring.head==Ring.begin){
+					strncpy(Ring.tail,bufs+offset,spacelen-1);
+					Ring.tail=Ring.end-1;
+				}
+				else{
+					tmplen=Ring.end-Ring.tail;
+					strncpy(Ring.tail,bufs+offset,tmplen);
+					
+					strncpy(Ring.begin,bufs+offset+tmplen,spacelen-1-tmplen);
+					Ring.tail=Ring.head-1;
+				}
+				len=len-(spacelen-1);
+				offset=offset+spacelen-1;
+			}	
+				SENDCOND;				
+	/*			sleep(2);*/
+				WAITCOND;
+				UNLOCKPC;
+				goto loop;
+/*			}
+			WAITCOND;
+			UNLOCKPC;
+			goto loop;*/
+		}
+	}
+	else{
+		if ((spacelen=(Ring.head-Ring.tail))>len){
+			strncpy(Ring.tail,bufs+offset,len);
+			Ring.tail=Ring.tail+len;
+			SENDCOND;
+		}
+		else {
+			if (spacelen>1)
+			{
+				strncpy(Ring.tail,bufs+offset,spacelen-1);
+				Ring.tail=Ring.head-1;
+				offset=offset+spacelen-1;
+				len=len-(spacelen-1);
+			}
+				SENDCOND;
+/*				sleep(2);*/
+				WAITCOND;
+				UNLOCKPC;
+				goto loop;
+/*			}
+//			WAITCOND;
+//	i		UNLOCKPC;
+//			goto loop;*/
+		}
+	}
+	UNLOCKPC;
+	return len;
+}
+int ReadRing(RING &Ring char *bufs,int length,void *arg)
+{
+	unsigned int len=-1,tmplen=-1,factlen=-1;
+	char tmpbuf[MAXLENGTH]={0,};
+	if (length<0)
+		return (FAILURE);
+	if (length==0)
+		return 0;
+label:	
+	LOCKPC;
+	
+	if (Ring.tail==Ring.head){
+		WAITCOND;
+		UNLOCKPC;
+		goto label;
+	}
+	else {
+		if (Ring.tail<Ring.head){
+			len=Ring.end-Ring.head;
+			tmplen=Ring.tail-Ring.begin;
+			if (length<=len+tmplen){
+				if (len>=length){
+					strncpy(bufs,Ring.head,length);
+					if (len==length)
+						Ring.head=Ring.begin;
+					else Ring.head=Ring.head+length;
+				}
+				else{
+					strncpy(bufs,Ring.head,len);
+					strncpy(bufs+len,Ring.begin,length-len);
+					Ring.head=Ring.begin+length-len;
+				}
+				factlen=length;
+			}
+			else{
+				factlen=len+tmplen;
+				strncpy(bufs,Ring.head,len);
+				if (tmplen>0)
+					strncpy(bufs+len,Ring.begin,tmplen);
+				Ring.head=Ring.tail;
+			}
+		}
+		else{
+			len=Ring.tail-Ring.head;
+			if (len>=length){
+				factlen=length;
+				strncpy(bufs,Ring.head,length);
+				Ring.head=Ring.head+length;
+			}
+			else{
+				factlen=len;
+				strncpy(bufs,Ring.head,len);
+				Ring.head=Ring.tail;
+			}
+		}
+	}
+	SENDCOND;
+	UNLOCKPC;
+	bufs[factlen]=0;
+	return factlen;	
+}
+void sig_term(int sig)
+{
+	SetAttr(fd,&oldts);
+	UNLOCKS;
+	DeleteArray();
+	Shutdown(fd,2);
+	Close(fd);
+	PRINT("Exit success....");
+	Logfile("Exit success....",STARTlog);
+	exit(0);
+}	
+void sig_pipe(int sig)
+{
+	Logfile("Receive SIGPIPE signal",MSGlog);
+}
+void sig_hup(int sig)
+{
+/*	ReadINI(NULL);*/
+	Logfile("Recv HUP",MSGlog);
+}
+void sig_reload(int sig)
+{
+/*	ReadINI(NULL);*/
+	Logfile("Recv HUP",MSGlog);
+        if (ReadCONF("/etc/serial.conf")>=0)
+		Logfile("re-read serial.conf success",MSGlog);
+	else
+		Logfile("re-read serial.conf failed",MSGlog);	
+	if (GetINI()>0){
+		Logfile("re-read INI success",MSGlog);
+	}
+	else
+		Logfile("re-read INI failed",MSGlog);
+}
+
+void help(char *name)
+{
+	printf("Usage :%s [tty] [daemon]",name);
+	printf("tty   :tty is ttyS[0-4]");
+	printf("daemon:put the program in the background,fg foreground");
+	return ;
+}
+
+int CreateSocket(char *ip,unsigned short int port)
+{
+	int sfd=-1;
+	sfd=Create(AF_INET,SOCK_STREAM,0);
+        if (sfd<0){
+		/*Logfile(GetErrorString(),MSGLOG);*/
+		return (FAILURE);							}
+        if (Connect(sfd,ip,port,AF_INET)!=0){
+                /*Logfile(GetErrorString(),MSGLOG);*/
+                Close(sfd);
+                return (FAILURE);
+        }
+	return sfd;
+}
+int SendData(char *,char *,unsigned short int);
+void *routine(void *arg)
+{
+	int len=-1,stringlen=-1,length=0,i,ii=0,iii=0,count=0;
+	char test[20]={0,},buffer[MAXLENGTH*2]={0,},bufdata[sizeof(DATA)*2+1],tmpbuf[MAXLENGTH+1]={0,},errstr[200]={0,},
+		status[3],dates[7],in_time[7],re_time[7],st_time[7],circle[7],posPhone[15],pasPhone[15];
+	DATA data;
+	INI  option;
+/*	signal(SIGHUP,sig_reload);*/
+	memset(bufdata,0,sizeof(DATA)*2+1);
+	while(1){
+		memset(buffer,0,MAXLENGTH*2);
+		stringlen=strlen(bufdata);
+		len=ReadRing(Ring,buffer+stringlen,MAXLENGTH,arg);
+		/*sprintf(test,"%d",len);
+		Logfile(test,MSGlog);
+		Logfile(buffer,MSGlog);*/
+		if (len<=0)
+			continue;
+		if (stringlen>0){
+			strncpy(buffer,bufdata,stringlen);
+			memset(bufdata,0,sizeof(DATA)*2+1);
+		}
+		for (i=length=0;i<len+stringlen;i++){
+			if (buffer[i]=='\n'){
+
+				memset(tmpbuf,0,MAXLENGTH+1);
+				if (i-length+1==sizeof(DATA)){
+					memset(&data,0,sizeof(DATA));
+					strncpy((char *)&data,buffer+length,sizeof(DATA));
+					data.circle[sizeof(data.circle)-1]=0;
+					data.pasPhone[sizeof(data.pasPhone)-1]=0;
+					for (iii=sizeof(data.pasPhone)-2;iii>=0;iii--){
+						if((data.pasPhone[iii]!='-') && (data.posPhone[iii]!='-'))
+							break;
+						if (data.pasPhone[iii]=='-')
+							data.pasPhone[iii]=0;
+						if(data.posPhone[iii]=='-')
+							data.posPhone[iii]=0;
+					}
+					if (data.pasPhone[0]!='1' ||data.pasPhone[1]!='3' ||strlen(data.pasPhone)!=11) 
+					{
+
+					/*	option=ReadINI(data.circle);*/
+						option=Lookup(data.circle);
+LOOP:
+						if (strlen(option.ip)>0)
+							SendData(data.posPhone,option.ip,option.port);			
+						else
+							Logfile("Not find this circle",MSGlog);	
+LOOP1:
+;					}
+					else{
+						sprintf(tmpbuf,"Omit %d byte(s)--",sizeof(DATA));
+						ii=strlen(tmpbuf);
+						strncpy(tmpbuf+ii,buffer+length,sizeof(DATA));
+						Logfile(tmpbuf,MSGlog);
+					}
+					memset(errstr,0,sizeof(errstr));
+					memset(status,0,sizeof(status));
+					memset(dates,0,sizeof(dates));
+					memset(in_time,0,sizeof(in_time));
+					memset(re_time,0,sizeof(re_time));
+					memset(st_time,0,sizeof(st_time));
+					memset(circle,0,sizeof(circle));
+					memset(posPhone,0,sizeof(posPhone));
+					memset(pasPhone,0,sizeof(pasPhone));
+					strncpy(status,data.status,sizeof(status)-1);
+					strncpy(dates,data.date,sizeof(dates)-1);
+					strncpy(in_time,data.in_time,sizeof(in_time)-1);
+					strncpy(re_time,data.re_time,sizeof(re_time)-1);
+					strncpy(st_time,data.st_time,sizeof(st_time)-1);
+					strncpy(circle,data.circle,sizeof(circle)-1);
+					strncpy(posPhone,data.posPhone,sizeof(posPhone)-1);
+					strncpy(pasPhone,data.pasPhone,sizeof(pasPhone)-1);
+				  	EXEC SQL EXECUTE
+						BEGIN
+						SP_1258(:status,:dates,:in_time,:re_time,:st_time,:circle,:posPhone,:pasPhone);
+						END;
+					END-EXEC;
+					if (sqlca.sqlcode!=0){
+						sprintf(errstr,"%s",Get_Sql_Error_String());
+						Logfile(errstr,MSGlog);
+						if (sqlca.sqlcode==-1)
+							continue;
+						if (sqlca.sqlcode==-3113 ||sqlca.sqlcode==-1041){
+							EXEC SQL ROLLBACK WORK RELEASE;
+							Ora_Login(dbuser,dbpass,dbserver);
+							if (sqlca.sqlcode<0){
+								Logfile("Reconnect failed!!",MSGlog);
+							}
+							else Logfile("Reconnect success!!",MSGlog);
+						}	
+					}
+					else
+						Logfile("Insert into Success!!",MSGlog);
+			/*		if (length>0){
+						sprintf(tmpbuf,"Invalidate data and throw it.%d byte(s) size--");
+						ii=strlen(tmpbuf);
+						strncpy(tmpbuf+ii,buffer,length);
+						Logfile(tmpbuf,MSGlog);
+					}
+					strcpy(bufdata,buffer+i+1);
+					break;*/
+				}
+				else{
+					/*length=i+1;
+					  if (length==len+stringlen){*/
+						sprintf(tmpbuf,"Invalidate data and throw it.%d bytes(s) size--",i-length+1);	
+
+						ii=strlen(tmpbuf);
+						strncpy(tmpbuf+ii,buffer+length,i-length+1);
+
+						Logfile(tmpbuf,MSGlog);
+					/*}*/
+				}
+
+				length=i+1;
+			}
+
+		}
+		if (i-length>=sizeof(DATA)){
+					/*if (i-length+1>=sizeof(DATA)){*/
+			sprintf(tmpbuf,"Invalidate data and throw it:%d byte(s)--%s",i-length+1,buffer+length);
+			Logfile(tmpbuf,MSGlog);
+		}
+
+		else if (i-length>0){
+			strcpy(bufdata,buffer+length);
+		}
+	}
+}
+int SendData(char *data,char *ip,unsigned short int port)
+{
+	int sfd=-1,len=-1,i=0;
+/*	static count=0;*/
+	char tmpdata[MAXLENGTH],tmpbuf[MAXLENGTH]={0,};
+	socknode *newSock=NULL;
+/*	signal(SIGPIPE,sig_pipe);*/
+/*	for (i=0;i<MAXSIZES && server[i].port>0 &&server[i].sfd>0;i++){
+		if (strcmp(server[i].ip,ip)==0 &&server[i].port==port){
+			if ((sfd=server[i].sfd)>0)
+				goto Begin;
+		}
+	}
+	count++;
+	sprintf(tmpbuf,"LOOKUPCON %d",count);
+	Logfile(tmpbuf,MSGLOG);
+	sfd=LookUpCon(ip,port);*/
+	if (sfd<0){
+		sfd=CreateSocket(ip,port);
+		if (sfd<0){
+			sprintf(tmpbuf,"!!FAILURE:Connect %s(%d) failed",ip,port);
+			Logfile(tmpbuf,MSGlog);
+			return (FAILURE);
+		}
+/*		newSock=malloc(sizeof(socknode));
+		if (!newSock){
+			Logfile("Call Malloc function failed",MSGlog);
+			Close(sfd);
+			return (FAILURE);
+		}*/
+		SetOutTime(sfd,OUTTIME,0,SO_RCVTIMEO);
+		SetOutTime(sfd,OUTTIME,0,SO_SNDTIMEO);
+/*		memset(newSock,0,sizeof(socknode));
+		//newSock->next=newSock->prev=NULL;
+		newSock->fd=sfd;
+		strcpy(newSock->ip,ip);
+		newSock->port=port;
+		AddArray(newSock);*/	
+		/*begin connect*/
+	}
+Begin:
+	len=Send(sfd,data,strlen(data),0);
+	if (len<0){
+		sprintf(tmpbuf,"!!FAILURE Send to Server:%s(%d)--%s",ip,port,GetErrorString());
+		Logfile(tmpbuf,MSGlog);
+/*		memset(&server,0,sizeof(SERVER)*MAXSIZES);
+		//DeleteSocket(sfd);
+		switch(errno){
+			case EBADF:
+			case ENOTSOCK:
+			case EPIPE:
+				memset(&server,0,sizeof(SERVER)*MAXSIZES);
+				DeleteSocket(sfd);
+				break;
+			default:
+		//		DeleteSocket(sfd);
+				break;
+		}*/
+	}
+	else{
+		sprintf(tmpbuf,"!!SUCCESS Send %d bytes to Server:%s(%d)--%s",len,ip,port,data);
+		Logfile(tmpbuf,MSGlog);
+		len=Recv(sfd,tmpdata,MAXLENGTH-1,0);
+		if (len<=0){
+/*//		memset(&server,0,sizeof(SERVER)*MAXSIZES);
+			//DeleteSocket(sfd);
+			if (len==0)
+				goto DeleteLable;
+			switch(errno){
+				case EBADF:
+				case ENOTSOCK:
+				case EPIPE:
+					memset(&server,0,sizeof(SERVER)*MAXSIZES);
+DeleteLable:				DeleteSocket(sfd);
+					break;
+				default:
+			//		DeleteSocket(sfd);
+					break;
+			}*/
+			sprintf(tmpbuf,"!!FAILURE Receive from Server:%s(%d)--Receive data failed",ip,port);
+			Logfile(tmpbuf,MSGlog);
+		}
+		else {
+			tmpdata[len]=0;
+			sprintf(tmpbuf,"!!SUCCESS Receive from Server:%s(%d)--%s",ip,port,tmpdata);
+			Logfile(tmpbuf,MSGlog);
+		}
+	}
+	Shutdown(sfd,2);
+	Close(sfd);
+}
+int main(int argc,char *argv[])
+{
+	char com[10],bg[10],tmpbuf[MAXLENGTH+200]={0,},rmip[20]={0,};
+	unsigned short rmport=-1;
+	pthread_t thread;
+	socknode *newfd;
+/*	enca sem;*/
+	struct termios ts;
+	fd_set rset;
+	int flag=0,count=0,i=0,tmpfd=-1,opts=-1;
+	DATA buffer;
+	INI option;
+/*	void (*sig)(int sigs);*/
+	if (getuid()!=0){
+		printf("Permission denied:run it as root!!");
+		return -4;
+	}
+	memset(&option,0,sizeof(INI));
+	memset(com,0,10);
+	memset(bg,0,10);
+	memset(buf,0,MAXLENGTH+100);
+	memset((char *)&buffer,0,sizeof(DATA));
+	if (ReadCONF("/etc/serial.conf")==FAILURE){
+		return -1;
+	}
+	if (GetINI()>0)
+		Logfile("read INI success!!",MSGlog);
+	else
+		Logfile("read INI failed!!",MSGlog);
+/*	sig=sig_hup;*/
+	if (argc>3)
+		help(argv[0]);
+	if (argc==2 && *(argv[1])=='?')
+		help(argv[0]);
+	if (argc==3 && strcmp(argv[2],"fg")==0)
+		;
+	else	go_daemon(argv[0],sig_hup);
+	signal(SIGTERM,sig_term);
+	signal(SIGPIPE,sig_pipe);
+	signal(SIGHUP,sig_reload);
+	PRINT("Beging Starting.....");
+	Logfile("Beging starting....",STARTlog);
+	if (argc==1)
+		strcpy(com,"ttyS1");
+	else
+		strcpy(com,argv[1]);
+	fd=Open_tty(com);
+	if (fd<0){
+		PRINT(GetErrorString());
+		PRINT("Start failed");
+		Logfile("Start failed",STARTlog);
+		return -1;
+	}	
+	GetAttr(fd,&ts);
+	oldts=ts;
+	ts.c_iflag|=(/**/IGNCR/**//*ICRNL*/|INPCK|IGNBRK|IGNPAR);
+/*	ts.c_iflag*/
+	ts.c_cflag|=(CREAD|CLOCAL);
+/*	ts.c_cflag&=~OPOST;*/
+	ts.c_lflag&=~ISIG;
+	SetAttr(fd,&ts);
+	PRINT("Start success");
+	Logfile("Start success",STARTlog);
+	Ring.head=Ring.tail=Ring.begin=&Ring.buf[0];
+	Ring.end=&Ring.buf[0]+MAXLENGTH;
+/*	sem.mutex=&prod_cons_mutex;
+	sem.cond=&prod_cons_cond;*/
+	memset((char *)server,0,sizeof(SERVER)*MAXSIZES);
+/*	memset((char *)ini,0,sizeof(INI)*MAXSIZES);
+	ReadINI(NULL);*/
+	Ora_Login(dbuser,dbpass,dbserver);
+	if (Get_Sql_No()!=0){
+		Logfile("Start failed:when connect __SET_AT_DEPLOY__;
+		Logfile(Get_Sql_Error_String(),MSGlog);
+/*		return -1;*/
+	}
+	fd=Create(AF_INET,SOCK_STREAM,0);
+ 	if (fd<0){
+		 Logfile(GetErrorString(),MSGlog);
+ 		Logfile("Start failed:when Create Listen socket",STARTlog);
+ 		return -1;
+ 	}
+ 	opts=1;
+ 	SetSocketOpt(fd,SOL_SOCKET,SO_REUSEADDR,(void *)&opts,sizeof(opts));
+ 	if((err=Bind(fd,ip,atoi(port),AF_INET))<0){
+ 		Logfile(GetErrorString(),MSGlog);
+ 		Logfile("Start failed:when Bind socket",STARTlog);
+ 		return -2;
+
+ 	}
+ 	Listen(fd,10);
+
+ 	Logfile("START SUCCESS",STARTlog);
+        SetOutTime(sfd,OUTTIME,0,SO_RCVTIMEO);
+        SetOutTime(sfd,OUTTIME,0,SO_SNDTIMEO);
+	while(1){
+ 		memset(rmip,0,20);
+ 		rmport=-1;
+ 		tmpfd=Accept(fd,rmip,&rmport);
+ 		if (tmpfd<0){
+ 			Logfile(GetErrorString(),MSGlog);
+ 			continue;
+ 		}
+ 		sprintf(tmpbuf,"REMOTE IP:%s(%d)",rmip,rmport);
+ 		Logfile(tmpbuf,MSGlog);
+ 		if (pthread_create(&thread,NULL,routine,(void *)tmpfd)!=0)
+			Logfile("Create Thread failed",MSGlog);
+	}
+	return 0;
+	
+/*	pthread_create(&thread,NULL,routine,(void *)&Ring);
+	while(1){
+		FD_ZERO(&rset);
+		FD_SET(fd,&rset);
+		flag=Select(fd+1,&rset,NULL,NULL,-1);
+		if (flag<0 &&errno==EINTR)
+			continue;
+		if (FD_ISSET(fd,&rset)){
+			memset(buf,0,MAXLENGTH);
+			
+			count=Recv_tty(fd,buf,MAXLENGTH-1);
+			if (count>0){
+				sprintf(tmpbuf,"Receive data %d byte(s) from tty*:",count);
+				strcat(tmpbuf,buf);
+				if (tmpbuf[strlen(tmpbuf)-1]=='\n')
+					tmpbuf[strlen(tmpbuf)-1]==0;
+				Logfile(tmpbuf,MSGlog);
+				
+				WriteRing(buf,count);
+			}
+		}
+	}		
+	return 0;*/
+}

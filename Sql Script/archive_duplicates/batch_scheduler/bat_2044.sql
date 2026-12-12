@@ -1,0 +1,125 @@
+-- Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+/**********************************************
+*    BAT_2044.SQL
+*    Created by: Jonson copied from bat_post.sql 
+* 98.01.19 Extract 6 digital page_no from 2004 
+           and add to 2044
+***********************************************/
+
+DROP TABLE bat_stnid_save;
+CREATE TABLE bat_stnid_save (
+  stnid VARCHAR2(4),
+  page_no NUMBER(8)
+);
+DROP TABLE bat_stnid_mon CASCADE CONSTRAINT;
+CREATE TABLE bat_stnid_mon (
+	curr     NUMBER(6),
+	success  NUMBER(6),
+	fail	  NUMBER(6)
+);
+INSERT INTO bat_stnid_mon VALUES(0,0,0);
+COMMIT;
+
+DROP TABLE bat_stnid_log CASCADE CONSTRAINT;
+CREATE TABLE bat_stnid_log (
+	post_date DATE,
+	stnid	 VARCHAR2(4),
+	page_no  NUMBER(7),
+        net_plan VARCHAR2(2),
+	respcode NUMBER(6),
+	resptext VARCHAR2(100)
+);
+
+TRUNCATE TABLE bat_stnid_save;
+
+INSERT INTO bat_stnid_save
+  SELECT stnid, page_no
+    FROM pag_ser_det
+    WHERE stnid = '2044';
+COMMIT;
+
+
+CREATE OR REPLACE PROCEDURE bat_stnid(
+      ai_respcode OUT NUMBER,
+      as_resptext OUT VARCHAR2
+) IS
+
+ls_stnid   VARCHAR2(4);
+ls_pageno  VARCHAR2(7);
+ls_netplan VARCHAR2(2);
+ls_debug   VARCHAR2(150);
+ls_temp    VARCHAR2(150);
+
+ln_curr	   NUMBER(6);
+ln_success NUMBER(6);
+ln_fail    NUMBER(6);
+ln_begin_page_no NUMBER(6);
+
+ln_respcode NUMBER(4);
+ls_resptext VARCHAR2(20);
+
+CURSOR c1 IS
+   SELECT stnid, page_no
+      FROM bat_stnid_save
+      ORDER BY stnid, page_no;
+BEGIN
+ls_debug := 'Select bat_stnid_log...';
+SELECT max(page_no) INTO ln_begin_page_no
+  FROM bat_stnid_log;
+
+ls_debug := 'Select bat_stnid_mon...';
+SELECT curr, success, fail 
+  INTO ln_curr, ln_success, ln_fail
+  FROM bat_stnid_mon;
+
+ls_debug := 'Open c1...';
+OPEN c1;
+<<LAB_1>>
+ls_debug := 'Fetch cursor c1...';
+FETCH c1 INTO ls_stnid, ls_pageno;
+
+if c1%NOTFOUND then    
+   CLOSE c1;    
+   ai_respcode := 0; 
+   ls_temp := 'Curr:'||to_char(ln_curr)||
+              ' Success:'||to_char(ln_success)||
+              ' Fail:'||to_char(ln_fail);
+   as_resptext := ls_temp;
+   return;
+end if;
+
+ls_debug := 'call sp_psot_write() ...'; --'call sp_post_modify() ...';
+begin
+/*
+   sp_post_modify(ls_stnid, ls_pageno, 'R', '', 
+     'POST', ln_respcode, ls_resptext);
+*/
+   sp_post_write(ls_stnid, ls_pageno, 'POST', ln_respcode, ls_resptext);
+
+exception
+   when others then
+     ln_respcode := -100;
+     ls_resptext := 'sp_post_write fail!'; --'sp_post_modify fail!';
+end;
+
+ln_curr := ln_curr + 1;
+if ln_respcode = 0 then
+   ln_success := ln_success + 1;
+else
+   ln_fail := ln_fail + 1;
+end if;
+ls_debug := 'Insert bat_stnid_log...';
+INSERT INTO bat_stnid_log 
+   VALUES(sysdate, ls_stnid, ls_pageno, ls_netplan, ln_respcode, ls_resptext);
+ls_debug := 'Update bat_stnid_mon...';
+UPDATE bat_stnid_mon 
+   SET curr = ln_curr, success = ln_success, fail = ln_fail;
+COMMIT;
+goto LAB_1;
+EXCEPTION
+   WHEN OTHERS THEN
+      ai_respcode := SQLCODE;
+      as_resptext := TO_CHAR(ln_begin_page_no) ||
+       ' Exception:'||ls_debug||to_char(ln_respcode)||ls_resptext;
+END;
+/

@@ -1,0 +1,7 @@
+# Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
+serial: serial.o
+	$(CC) -I./ -lpthread  -L./ serial.o -o serial
+serial.o: serial.c
+	$(CC) -I./ -c serial.c
+clean:
+	rm -irf *.o

@@ -1,0 +1,51 @@
+/* Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved. */
+/*********************************** 
+Roam_chk.pc
+ -- for 北京漫游每2分钟检查一次
+Author:	 Robert Lu
+Created: 98.07.31
+***********************************/
+
+#include <stdio.h>
+#include <sqlca.h>
+
+#define	TRUE 0
+#define FALSE 1
+
+void sql_error();
+static char buf1[100];
+
+void main(int argc, char **argv[])
+{
+  int	if_goto=FALSE;
+
+  system("echo Start ...");
+
+  /*EXEC SQL WHENEVER SQLERROR DO sql_error("ORACLE error--");*/
+  EXEC SQL CONNECT __SET_AT_DEPLOY__;
+  printf("Connected to ORACLE as user: &s\n", username);
+
+  while(! if_goto)
+  {
+	SLEEP(120);
+	EXEC SQL EXECUTE
+	BEGIN
+		sp_gsm_high_fee_inport;
+	END;
+	END-EXEC;
+  }
+
+}
+
+void sql_error(msg)
+char *msg;
+{
+    char err_msg[700];
+    int buf_len, msg_len;
+
+    EXEC SQL WHENEVER SQLERROR CONTINUE;
+
+    printf("\n%s\n", msg);
+    EXEC SQL ROLLBACK RELEASE;
+    exit(1);
+}

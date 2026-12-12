@@ -1,0 +1,30 @@
+关于移动办公二期及信息平台速度改进的实现
+一：速度改进
+1：实现方式  
+   信息通-------》message.com.cn的CGI------》db_cmis的sf_server 9910------>（sp_cmis_proc)--->m_callmsg
+2：CGI格式
+      webc#user_id#passwd#P/M#user_no#msgtype#content  <cr>
+3：改进以支持一次连接传送多个手机号码，手机号码之间与逗号（，）分隔，要兼容单个手机号码发送的要求
+4：分工
+   信息通和CGI的改进        苏蒙平
+   修改sf_server
+   修改sp_cmis_proc ,sp_sendin_callmsg1        朱红燕
+5：测试机上开发 es1dbs
+
+二：移动办公
+1：功能
+   信息的开关和定时发送，内部信息发送的权限控制，CHINA-MOTION的域验证
+2：表结构修改
+   m_cminfo 增加 send_starttime和send_endtime两字段来处理定时，varchar2(6)
+   m_cmmailinfo 增加send_starttime和send_endtime两字段来处理定时，varchar2(6)
+                增加allow_mailaddr来处理允许邮件通过提醒
+3：分工
+   界面修改，域验证，前台功能实现     朱红燕
+   信息定制发送的开关，定时发送的实现   樊光效
+   邮件发送开关，定时发送，过滤功能     苏蒙平
+   
+4：时间要求
+   1月14日----18日
+5：请各位按时间安排工作进度
+  
+           2002年1月14日                       
